@@ -1,0 +1,10 @@
+{
+  "name": "Slice Away!",
+  "short_name": "Slice Away",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#8ec9ff",
+  "theme_color": "#2f6fe0",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}

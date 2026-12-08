@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#2f6fe0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Slice Away!</title>
+<link rel="icon" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="gl"></canvas>
+  <canvas id="fx"></canvas>
+
+  <!-- in-game HUD (Game/Canvas/SafeArea/LevelUI) -->
+  <div id="hud" class="hud hidden">
+    <div class="hud-shadow"></div>
+    <div class="hud-top">
+      <div id="moves" class="moves">
+        <i class="mv-frame l"></i><i class="mv-frame r"></i>
+        <i class="mv-tab l"></i><i class="mv-tab r"></i>
+        <div class="mv-title tx">Moves</div>
+        <img class="mv-knife" src="assets/ui/knife.webp" alt="">
+        <div id="movesNum" class="mv-num tx">30</div>
+        <img class="mv-infico" src="assets/ui/Infinite_symbol.webp" alt="">
+        <div class="mv-inf"><i><b id="infFill"></b></i></div>
+      </div>
+      <button id="btnPause" class="ub btn-pause" aria-label="Pause"></button>
+    </div>
+    <div class="hud-bottom">
+      <i class="pb-side l"></i><i class="pb-side r"></i><i class="pb-mid"></i>
+      <i class="pb-grid l"></i><i class="pb-grid r"></i>
+      <div class="pbar"><div class="pbar-fill zero" id="progFill"></div><div class="pbar-text tx" id="progText">0%</div></div>
+      <div class="boosters" id="boosters"></div>
+    </div>
+    <div id="warn" class="warn tx">No Moves Left!</div>
+  </div>
+
+  <!-- home (Meta) -->
+  <div id="home" class="screen hidden">
+    <div class="pages"><div class="pages-track" id="pagesTrack">
+      <!-- PageShop -->
+      <div class="page shop">
+        <div class="page-bg"></div>
+        <div class="shop-scroll" id="shopList"></div>
+        <div class="shop-head"></div>
+        <div class="page-title tx">Shop</div>
+        <div class="counter coin"><img src="assets/ui/Texture_Coin_Home.webp" alt=""><span class="tx" data-coins>0</span></div>
+      </div>
+      <!-- PageHome -->
+      <div class="page homep">
+        <div class="home-bg" id="homeBg"></div>
+        <div class="saga" id="saga"></div>
+        <div class="home-shadow"></div>
+        <div class="counter coin"><img src="assets/ui/Texture_Coin_Home.webp" alt=""><span class="tx" id="coinNum" data-coins>0</span><button class="ub cadd" id="btnCoinAdd" aria-label="Shop"></button></div>
+        <button class="counter life" id="btnLife" aria-label="Lives"><img class="hico" src="assets/ui/Texture_Heart_Home.webp" alt=""><div class="lc tx r" id="lifeNum">5</div><div class="lt tx" id="lifeTime">Full</div></button>
+        <button id="btnSettings" class="ub btn-circle" aria-label="Settings"><img src="assets/ui/Texture_Settings_Icon.webp" alt=""></button>
+        <button id="btnPlay" class="ub btn-play gb silver"><i class="bg"></i><i class="fc"></i><span class="lb tx g" id="playLbl">Play</span></button>
+      </div>
+      <!-- PageLeaderboard -->
+      <div class="page lead">
+        <div class="page-bg"></div>
+        <div class="lead-head"></div>
+        <div class="page-title tx">Leaderboard</div>
+        <div class="soon tx">Coming Soon!</div>
+      </div>
+    </div></div>
+    <!-- NavigationBar -->
+    <div class="nav">
+      <i class="nav-hl" id="navHl"></i>
+      <button class="nav-btn" style="left:0"><div class="ni">
+        <img src="assets/ui/Texture_Navigation_Shop_Back.webp" style="width:calc(var(--u) * 160)" alt="">
+        <img src="assets/ui/Texture_Navigation_Shop_Coin_Back.webp" style="width:calc(var(--u) * 160)" alt="">
+        <img src="assets/ui/Texture_Navigation_Shop_Coin_Front.webp" style="width:calc(var(--u) * 160)" alt="">
+        <img src="assets/ui/Texture_Navigation_Shop_Base.webp" style="width:calc(var(--u) * 160)" alt="">
+        <img src="assets/ui/Texture_Navigation_Shop_Shutter.webp" style="width:calc(var(--u) * 160)" alt="">
+        <img src="assets/ui/Texture_Navigation_Shop_Awning.webp" style="width:calc(var(--u) * 160)" alt="">
+      </div><div class="nl tx">Shop</div></button>
+      <button class="nav-btn sel" style="left:calc(100% / 3)"><div class="ni"><img src="assets/ui/Texture_Navigation_Home_Icon.webp" style="width:calc(var(--u) * 181)" alt=""></div><div class="nl tx">Home</div></button>
+      <button class="nav-btn" style="left:calc(200% / 3)"><div class="ni"><img src="assets/ui/Texture_Navigation_Leaderboard.webp" style="width:calc(var(--u) * 153)" alt=""></div><div class="nl tx">Leaderboard</div></button>
+      <i class="nav-sep" style="left:calc(100% / 3 - var(--u) * 4.5)"></i><i class="nav-sep" style="left:calc(200% / 3 - var(--u) * 4.5)"></i>
+    </div>
+  </div>
+
+  <!-- boot loading -->
+  <div id="loading" class="screen">
+    <div class="load-bg"></div>
+    <div class="dots"><i></i><i></i><i></i></div>
+  </div>
+
+  <div id="popup" class="popup-layer hidden"></div>
+  <div id="banner" class="banner hidden"></div>
+  <!-- Loading_Slice: scene transition -->
+  <div id="trans"><div class="dots"><i></i><i></i><i></i></div></div>
+</div>
+<script src="vendor/planck.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
