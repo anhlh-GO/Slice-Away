@@ -1,3 +1,6 @@
 node_modules/
 .DS_Store
 __pycache__/
+tools/leveldesign/out/raw/
+tools/leveldesign/out/s_*.png
+tools/leveldesign/out/v3_chk*.png

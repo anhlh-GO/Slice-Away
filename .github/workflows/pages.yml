@@ -20,7 +20,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir _site
-          cp -r index.html css js data assets vendor icon.png manifest.webmanifest _site/
+          cp -r index.html compare.html css js data assets vendor icon.png manifest.webmanifest _site/
           touch _site/.nojekyll
           # cache-bust scripts/styles so players get the new build right away
           V=${GITHUB_SHA::8}

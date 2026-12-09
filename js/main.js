@@ -39,9 +39,19 @@ function levelTag(n, json) {
   if ((T.HardLevels || []).includes(n)) return 1;
   return json ? (json.tag || 0) : 0;
 }
+// level set: original (data/levels) or redesigned (data/levels_new, same slot -> file mapping).
+// Picked in the cheat popup (remembered), or forced with ?set=new / ?set=old.
+const SET_KEY = 'sliceaway_levelset';
+let LEVEL_SET = params.get('set') === 'new' ? 'levels_new' : params.get('set') === 'old' ? 'levels'
+  : (localStorage.getItem(SET_KEY) === 'levels_new' ? 'levels_new' : 'levels');
+function setLevelSet(set) { LEVEL_SET = set; try { localStorage.setItem(SET_KEY, set); } catch (e) { } }
 async function getLevel(n) {
-  const f = levelFile(n);
-  if (!levelCache.has(f)) levelCache.set(f, fetch(`data/levels/${f}.json`).then(r => r.json()));
+  const f = LEVEL_SET + '/' + levelFile(n);
+  if (!levelCache.has(f)) {
+    const src = params.get('src'); // dev: ?src=<path to a level json> overrides the level of every slot
+    const url = src ? src : `data/${f}.json`;
+    levelCache.set(f, fetch(url).then(r => r.ok ? r.json() : fetch(`data/levels/${levelFile(n)}.json`).then(r2 => r2.json())));
+  }
   return levelCache.get(f);
 }
 
@@ -144,6 +154,7 @@ async function startLevel(n, viaTransition = false) {
   const tag = levelTag(n, json);
   cur = { n, json, tag };
   game.load(json, tag);
+  game.setLevelLabel(LEVEL_SET === 'levels_new' ? `Level ${n} · NEW` : `Level ${n}`);
   $('hud').classList.remove('hidden');
   $('hud').className = 'hud ' + TAG_NAMES[tag];
   $('movesNum').textContent = game.moves; $('moves').className = 'moves';
@@ -206,20 +217,60 @@ const closeBtn = '<button class="ub pp-close" data-close aria-label="Close"></bu
 const genBtn = (id, label, y, cls = '') => `<button class="ub gb generic ${cls}" id="${id}" style="left:calc(50% - var(--u) * 316.5);width:calc(var(--u) * 633);height:calc(var(--u) * 189);top:calc(var(--u) * ${y})"><i class="bg"></i><i class="fc"></i><span class="lb tx ${cls === 'red' ? 'r' : 'g'}">${label}</span></button>`;
 
 function showSettings() {
-  const el = popup(`<div class="pp-head tx">Settings</div>${closeBtn}${settingsBox(200)}`, 700);
+  const el = popup(`<div class="pp-head tx">Settings</div>${closeBtn}${settingsBox(200)}${genBtn('sCheat', 'Cheat', 640)}`, 940);
   bindToggles(el);
   el.querySelector('[data-close]').onclick = () => { click(); hidePopup(true); };
+  el.querySelector('#sCheat').onclick = () => { click(); hidePopup(); showCheat(); };
+}
+
+// ---------- cheat: pick level set (original / new) + any level ----------
+const MAX_LEVEL = 350;
+function showCheat(fromPause = false) {
+  let set = LEVEL_SET, n = cur ? cur.n : save.level;
+  const el = popup(`<div class="pp-head tx">Cheat</div>${closeBtn}
+    <div class="ch-lbl tx" style="top:calc(var(--u) * 190)">Level set</div>
+    <div class="ch-seg" style="top:calc(var(--u) * 280)">
+      <button class="ub ch-opt" data-set="levels"><span class="tx">Bản gốc</span></button>
+      <button class="ub ch-opt" data-set="levels_new"><span class="tx">Bản mới</span></button>
+    </div>
+    <div class="ch-lbl tx" style="top:calc(var(--u) * 470)">Level</div>
+    <div class="ch-row" style="top:calc(var(--u) * 560)">
+      <button class="ub ch-step tx" data-d="-10">-10</button><button class="ub ch-step tx" data-d="-1">-1</button>
+      <input id="chN" class="ch-num" type="number" min="1" max="${MAX_LEVEL}" inputmode="numeric">
+      <button class="ub ch-step tx" data-d="1">+1</button><button class="ub ch-step tx" data-d="10">+10</button>
+    </div>
+    <div class="ch-info" id="chInfo" style="top:calc(var(--u) * 720)"></div>
+    ${genBtn('chPlay', 'Play', 820)}`, 1130);
+  const inp = el.querySelector('#chN');
+  const render = () => {
+    n = Math.max(1, Math.min(MAX_LEVEL, n | 0 || 1)); inp.value = n;
+    el.querySelectorAll('.ch-opt').forEach(b => b.classList.toggle('on', b.dataset.set === set));
+    const t = levelTag(n);
+    el.querySelector('#chInfo').textContent = `${set === 'levels_new' ? 'Bản mới' : 'Bản gốc'} · Level ${n}${t === 2 ? ' · Super Hard' : t === 1 ? ' · Hard' : ''}`;
+  };
+  el.querySelectorAll('.ch-opt').forEach(b => b.onclick = () => { click(); set = b.dataset.set; render(); });
+  el.querySelectorAll('.ch-step').forEach(b => b.onclick = () => { click(); n += +b.dataset.d; render(); });
+  inp.oninput = () => { const v = parseInt(inp.value); if (v > 0) { n = v; el.querySelectorAll('.ch-opt').forEach(b => b.classList.toggle('on', b.dataset.set === set)); } };
+  inp.onchange = render;
+  inp.onkeydown = e => { if (e.key === 'Enter') el.querySelector('#chPlay').click(); };
+  el.querySelector('[data-close]').onclick = () => { click(); hidePopup(true); if (fromPause) setTimeout(() => { game.paused = false; }, 150); };
+  el.querySelector('#chPlay').onclick = () => {
+    click(); render(); setLevelSet(set);
+    transition(() => startLevel(n, true));
+  };
+  render();
 }
 
 function showPause() {
   game.paused = true;
   const el = popup(`<div class="pp-head tx">Pause</div>${closeBtn}${settingsBox(207)}
-    ${genBtn('pResume', 'Continue', 614.5)}${genBtn('pQuit', 'Quit', 824.5, 'red')}`, 1124);
+    ${genBtn('pResume', 'Continue', 614.5)}${genBtn('pQuit', 'Quit', 824.5, 'red')}${genBtn('pCheat', 'Cheat', 1034.5)}`, 1334);
   bindToggles(el);
   const resume = () => { click(); hidePopup(true); setTimeout(() => { game.paused = false; }, 150); };
   el.querySelector('[data-close]').onclick = resume;
   el.querySelector('#pResume').onclick = resume;
   el.querySelector('#pQuit').onclick = () => { click(); hidePopup(); showQuit(); };
+  el.querySelector('#pCheat').onclick = () => { click(); hidePopup(); showCheat(true); };
 }
 
 // ---------- level win (full-screen LevelWin_Slice) ----------
