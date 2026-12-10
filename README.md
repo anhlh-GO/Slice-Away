@@ -7,6 +7,10 @@ No SDK / ads / analytics / IAP / mediation code is included.
 - **Physics:** planck.js (`vendor/planck.min.js`) — 2D, gravity −15, same board size and camera framing as the original.
 - **Levels:** all 350 original level files (`data/levels/*.json`); progression order and Hard/Super Hard tags from `order.json`.
 - **Mechanics:** slicing (mesh + collider split), moves, grinder, glass, moving platforms (linear/circle/points routes), seesaws, rotating arms, blade-proof edges, nails, metal, ice layers, bombs, bouncers, spawner pipes, snap groups.
+- **Bonus round (every 10 levels):** first wins bank their leftover moves as knives; after level 10/20/30… *Play Bonus* opens a
+  fruit-slicing round (free-drawn blade, combos, bombs, Crystal and Lightning fruit). Logic `js/bonus.js`, tuning `js/bonus-config.js`.
+  Coins fly into the wallet on every win and on the Bonus summary. Console: `__slice.startBonus(0)`.
+- **Level sets (Settings → Cheat):** original, redesigned, and the Falcon IDE set (`data/levels_ide`, levels 1–30).
 - **Audio / UI / FX:** original clips (`assets/audio`), sprites (`assets/ui`), BangoPro font.
 
 ## Run

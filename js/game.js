@@ -5,6 +5,7 @@ import { sliceGeometry, clipHalf, polyArea, hull2D, simplify, segHitsPoly, segX,
 import { sfx, haptic } from './audio.js';
 import { FX, img } from './fx.js';
 import { VFX } from './vfx.js';
+const U = p => p; // resource paths are served as is here
 
 const pl = window.planck;
 const V = (x, y) => pl.Vec2(x, y);
@@ -130,7 +131,7 @@ export class Game {
     const g = new THREE.Group();
     const PX = 0, PY = 3.301, PW = 6.845, PH = 14.839;
     const loader = new THREE.TextureLoader();
-    const tex = n => { const t = loader.load(`assets/ui/${n}.webp`); t.colorSpace = THREE.SRGBColorSpace; return t; };
+    const tex = n => { const t = loader.load(U(`assets/ui/${n}.webp`)); t.colorSpace = THREE.SRGBColorSpace; return t; };
     const plane = (w, h, mat, x, y, z) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), mat); m.position.set(x, y, z); g.add(m); return m; };
     // flat panel colour (01_Background _BaseColor) - extended so taller/wider screens stay covered
     plane(40, 60, new THREE.MeshBasicMaterial({ color: 0xc0dffe }), 0, PY + 15, BG_Z - 0.02);
@@ -220,10 +221,12 @@ export class Game {
     // walls + floor
     for (const sx of [-1, 1]) this.ground.createFixture(pl.Box(0.5, 45, V(sx * 3.75, 35), 0), { friction: 0.4 });
     this.ground.createFixture(pl.Box(6, 0.25, V(0, -4.25), 0), { friction: 0.6 });
+    this.buildWalls();
     this.moves = level.moveCount || 30;
     this.removedWeight = 0; this.totalWeight = 0;
-    this.time = 0; this.idleT = 0; this.state = 'play'; this.cuts = 0;
-    this.boosterMode = 0; this.infinite = 0; this.infiniteArmed = false; this.ninja = null; this.storms = [];
+    this.time = 0; this.idleT = 0; this.gainT = 0; this.lastProg = 0; this.state = 'play'; this.cuts = 0;
+    this.boosterMode = 0; this.infinite = 0; this.infiniteMax = INFINITE_TIME; this.infiniteArmed = false; this.ninja = null; this.storms = [];
+    this.mode = 'level'; this.bonus = null;
     for (const o of level.obstacles || []) this.addObstacle(o);
     for (const s of level.spawns || []) this.addItem(s);
     this.buildSnapGraph();
@@ -239,6 +242,26 @@ export class Game {
     w.on('pre-solve', c => this.mixMaterials(c));
     this.paused = false;
     this.emit();
+  }
+
+  // Bonus round: no floor, no obstacles, no goal. The BonusRound (bonus.js) set on this.bonus launches the fruit,
+  // takes every swipe and ends the round; the walls and the grinder stay.
+  loadBonus() {
+    this.clear();
+    this.level = { obstacles: [], spawns: [], routes: [] }; this.tag = 0;
+    this.setTag(0);
+    const w = this.world = new pl.World({ gravity: V(0, GRAVITY) });
+    this.ground = w.createBody();
+    for (const sx of [-1, 1]) this.ground.createFixture(pl.Box(0.5, 45, V(sx * 3.75, 35), 0), { friction: 0.4 });
+    this.buildWalls();
+    this.mode = 'bonus'; this.bonus = null;
+    this.moves = 0; this.removedWeight = 0; this.totalWeight = 0;
+    this.time = 0; this.idleT = 0; this.gainT = 0; this.lastProg = 0; this.state = 'play'; this.cuts = 0;
+    this.boosterMode = 0; this.infinite = 0; this.infiniteMax = INFINITE_TIME; this.infiniteArmed = false; this.ninja = null; this.storms = [];
+    this.vfxReady.then(() => this.preloadFx());
+    w.on('begin-contact', c => this.onContact(c));
+    w.on('pre-solve', c => this.mixMaterials(c));
+    this.paused = false;
   }
 
   emit() {
@@ -280,11 +303,12 @@ export class Game {
     if (!info) { console.warn('missing item', spec.key); return null; }
     const { v, q, sc, L, polys, area, depth } = info;
     const group = spec.itemGroup ?? 0;
-    const mats = v.mats.map(n => material(n));
+    const noMesh = !v.mats.length;
+    const mats = noMesh ? [bombMaterial()] : v.mats.map(n => material(n));
     const capMat = v.cap ? material(v.cap) : mats[0];
     mats.push(capMat);
     const obj = new THREE.Group();
-    const mesh = new THREE.Mesh(v.geom, mats);
+    const mesh = noMesh ? bombMesh(mats[0]) : new THREE.Mesh(v.geom, mats);
     mesh.quaternion.copy(q); mesh.scale.set(sc.x, sc.y, sc.z);
     obj.add(mesh);
     this.root.add(obj);
@@ -364,7 +388,7 @@ export class Game {
     const dens = DENSITY[p.group] ?? 1;
     for (const poly of polys) {
       try {
-        b.createFixture(pl.Polygon(poly.map(a => V(a[0], a[1]))), { density: dens, friction: 0.1, restitution: 0.1 });
+        b.createFixture(pl.Polygon(poly.map(a => V(a[0], a[1]))), { density: dens, friction: 0.1, restitution: 0.1, filterGroupIndex: this.mode === 'bonus' ? -1 : 0 });
       } catch (e) { /* degenerate */ }
     }
     if (!b.getFixtureList()) b.createFixture(pl.Circle(0.05), { density: dens });
@@ -451,6 +475,20 @@ export class Game {
     p.mesh.geometry = g;
     p.mesh.quaternion.identity(); p.mesh.scale.set(1, 1, 1);
     p.baked = true;
+  }
+
+  // the side walls are colliders at x = +-3.25 (inner face). A 9:19.5 phone shows exactly that width, but a 9:16
+  // phone, a tablet or a landscape window shows more: draw the walls as solid obstacle-styled blocks out to well past
+  // any screen edge, so an item never stops against an invisible line.
+  buildWalls() {
+    const M = this.obstacleMaterials();
+    const depth = 1.1, x0 = 3.25, w = 20, y0 = -3.6, y1 = 40;
+    for (const s of [-1, 1]) {
+      const poly = s > 0 ? [[x0, y0], [x0 + w, y0], [x0 + w, y1], [x0, y1]] : [[-x0 - w, y0], [-x0, y0], [-x0, y1], [-x0 - w, y1]];
+      const geo = new THREE.ExtrudeGeometry(roundedPoly(poly, 0.16), { depth, bevelEnabled: true, bevelThickness: 0.07, bevelSize: 0.06, bevelOffset: -0.06, bevelSegments: 3, curveSegments: 5 });
+      geo.translate(0, 0, -depth / 2);
+      this.root.add(new THREE.Mesh(geo, [M.front, M.side]));
+    }
   }
 
   // ---------- obstacles ----------
@@ -694,7 +732,8 @@ export class Game {
   updateMovers(dt) {
     for (const ob of this.obstacles) if (ob.rock) {
       const r = ob.rock, t = this.time + dt;
-      ob.body.setAngularVelocity((r.amp * Math.sin(r.w * t + r.ph) + ob.ang0 - ob.body.getAngle()) / dt);
+      const target = ob.ang0 + r.amp * Math.sin(r.w * t + r.ph);
+      ob.body.setAngularVelocity((target - ob.body.getAngle()) / dt);
     }
     for (const mv of this.movers) {
       mv.t += dt;
@@ -826,6 +865,7 @@ export class Game {
     if (this.state !== 'play' || (this.paused && !opt.free)) return 0;
     let len = Math.hypot(bx - ax, by - ay);
     if (len < (opt.seg ? 0.02 : 0.25)) return 0;
+    if (this.mode === 'bonus') return this.bonus ? this.bonus.cut(ax, ay, bx, by) : 0;
     if (!opt.free && this.boosterMode === 2) return this.flameCut(ax, ay, bx, by);
     // blade-proof obstacles stop the blade
     let tMin = 1, blocked = null;
@@ -879,14 +919,14 @@ export class Game {
     if (sliced) { sfx(sndSlice, { minGap: free ? 0.05 : 0.04 }); if (swish) sfx('Knife_Swish', { vol: 0.6 }); haptic(15); }
     else if (!hit && !free) sfx('Slice_Empty_Soft', { vol: 0.7 });
     if (hit && !free) this.spendMove();
-    if (hit) this.idleT = 0;
+    if (hit) { this.idleT = 0; this.gainT = 0; }
     if (opt.out) opt.out.hit = (opt.out.hit || 0) + hit;
     return sliced;
   }
   spendMove() {
-    if (this.infiniteArmed) { this.infiniteArmed = false; this.infinite = INFINITE_TIME; this.boosterMode = 0; this.hooks.onBoosterUsed && this.hooks.onBoosterUsed(1); }
+    if (this.infiniteArmed) { this.infiniteArmed = false; this.infinite = this.infiniteMax = INFINITE_TIME; this.boosterMode = 0; this.hooks.onBoosterUsed && this.hooks.onBoosterUsed(1); }
     else if (this.infinite <= 0) this.moves = Math.max(0, this.moves - 1);
-    this.cuts++; this.idleT = 0;
+    this.cuts++; this.idleT = 0; this.gainT = 0;
     this.emit();
   }
 
@@ -937,7 +977,7 @@ export class Game {
     this.fx.flameTrail(x0, y0, x1, y1);
     this.fx.shake(0.18, 0.2);
     sfx('Booster_Hammer'); sfx('Slice_Juicy_Hard_Knife', { vol: 0.7 }); haptic(40);
-    this.cuts++; this.idleT = 0;
+    this.cuts++; this.idleT = 0; this.gainT = 0;
     this.boosterDone(2);
     this.emit();
     return 1;
@@ -1294,7 +1334,8 @@ export class Game {
     const now = performance.now();
     let dt = Math.min(0.05, (now - this.last) / 1000); this.last = now;
     for (const r of this.rollers || []) r.rotation.z += r.userData.dir * dt * 3.2;
-    if (this.world && !this.paused) {
+    if (this.world && !this.paused && !(this.extPaused && this.extPaused())) {
+      if (this.onTick && this.state === 'play') this.onTick(dt);
       this.acc += dt;
       let steps = 0;
       while (this.acc >= STEP && steps < 4) {
@@ -1331,7 +1372,7 @@ export class Game {
     this.time += dt;
     if (this.infinite > 0) {
       this.infinite = Math.max(0, this.infinite - dt);
-      this.hooks.onInfinite && this.hooks.onInfinite(this.infinite / INFINITE_TIME);
+      this.hooks.onInfinite && this.hooks.onInfinite(this.infinite / (this.infiniteMax || INFINITE_TIME), this.infinite);
     }
     this.updateNinja(dt);
     this.updateStorms(dt);
@@ -1354,7 +1395,8 @@ export class Game {
       let minY = 1e9;
       const pos = p.body.getPosition(), a = p.body.getAngle(), c = Math.cos(a), s = Math.sin(a);
       for (const poly of p.polys) for (const v of poly) { const y = pos.y + v[0] * s + v[1] * c; if (y < minY) minY = y; }
-      if (minY < CATCH_Y && p.body.getType() === 'dynamic') {
+      if (this.mode === 'bonus') { if (this.bonus && this.bonus.offField(p, minY)) continue; }
+      else if (minY < CATCH_Y && p.body.getType() === 'dynamic') {
         if (p.bomb) { this.explode(p, false); continue; }
         this.grind(p); continue;
       }
@@ -1375,14 +1417,20 @@ export class Game {
       }
     }
     this.pieces = this.pieces.filter(p => p.alive);
+    if (this.mode === 'bonus') { if (this.bonus) this.bonus.step(dt); return; }
     if (this.state !== 'play') return;
     const queued = this.spawners.some(s => s.queue.length);
     const prog = this.totalWeight > 0 ? this.removedWeight / this.totalWeight : 1;
     if (prog >= 0.999 && !queued) { this.finish(true); return; }
     if (!this.pieces.some(p => p.progress) && !queued && this.time > 0.5) { this.finish(true); return; }
+    if (prog > (this.lastProg || 0) + 1e-4) { this.lastProg = prog; this.gainT = 0; } else this.gainT = (this.gainT || 0) + dt;
     if (this.moves <= 0 && this.infinite <= 0 && !this.ninja && !this.storms.length && !this.boosterMode) {
+      // out of moves: lose as soon as nothing more can reach the grinder. Everything at rest, or no progress for a
+      // while with nothing falling (items riding a moving platform, a seesaw or a spinner never "rest").
       this.idleT = moving ? 0 : this.idleT + dt;
-      if (this.idleT > 1.6 || this.time > 600) this.finish(false, 'moves');
+      const falling = this.pieces.some(p => p.alive && p.progress && p.body.getType() === 'dynamic' && p.body.getLinearVelocity().y < -1.5);
+      if (falling) this.gainT = Math.min(this.gainT, 1);
+      if (this.idleT > 1.1 || this.gainT > 2.4 || this.time > 600) this.finish(false, 'moves');
     }
   }
 
@@ -1400,9 +1448,18 @@ export class Game {
     const el = this.fxCanvas;
     let down = null;
     const pt = e => { const r = el.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+    // Bonus round: a free-drawn blade (bonus.js), no guide line
+    const bonusBlade = () => this.mode === 'bonus' && this.bonus;
     el.addEventListener('pointerdown', e => {
       if (this.paused || this.state !== 'play' || this.ninja) return;
-      if (this.moves <= 0 && this.infinite <= 0 && !this.boosterMode) { this.hooks.onNoMoves && this.hooks.onNoMoves(); return; }
+      if (bonusBlade()) {
+        try { el.setPointerCapture(e.pointerId); } catch (err) { }
+        const [x, y] = pt(e); down = { x, y, id: e.pointerId, blade: true };
+        this.bonus.down(x, y, e.timeStamp);
+        this.hooks.onTouch && this.hooks.onTouch();
+        return;
+      }
+      if (this.mode === 'bonus' ? !(this.bonus && this.bonus.canSwipe()) : this.moves <= 0 && this.infinite <= 0 && !this.boosterMode) { this.hooks.onNoMoves && this.hooks.onNoMoves(); return; }
       const [x, y] = pt(e);
       if (this.boosterMode === 4) {
         const r = this.startStorm(x, y);
@@ -1419,6 +1476,13 @@ export class Game {
     el.addEventListener('pointermove', e => {
       if (!down || e.pointerId !== down.id) return;
       const [x, y] = pt(e);
+      if (down.blade) {
+        if (!bonusBlade() || this.paused || this.state !== 'play') { if (this.bonus) this.bonus.up(); down = null; return; }
+        const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [];
+        if (evs.length > 1) for (const c of evs) { const [cx, cy] = pt(c); this.bonus.move(cx, cy, c.timeStamp); }
+        else this.bonus.move(x, y, e.timeStamp);
+        return;
+      }
       if (this.boosterMode === 3 && this.fx.path) { const l = this.fx.path[this.fx.path.length - 1]; if (Math.hypot(x - l[0], y - l[1]) > 6) this.fx.path.push([x, y]); return; }
       if (!this.fx.guide) return;
       const g = this.fx.guide; g.bx = x; g.by = y;
@@ -1429,6 +1493,7 @@ export class Game {
     });
     const up = e => {
       if (!down || e.pointerId !== down.id) return;
+      if (down.blade) { down = null; if (bonusBlade()) this.bonus.up(); return; }
       const [x, y] = pt(e);
       if (this.boosterMode === 3) {
         const path = this.fx.path || []; path.push([x, y]); down = null;
@@ -1442,7 +1507,7 @@ export class Game {
       this.cut(a[0], a[1], b[0], b[1]);
     };
     el.addEventListener('pointerup', up);
-    el.addEventListener('pointercancel', () => { down = null; this.fx.guide = null; if (this.boosterMode === 3) this.fx.path = null; });
+    el.addEventListener('pointercancel', () => { if (down && down.blade && bonusBlade()) this.bonus.up(); down = null; this.fx.guide = null; if (this.boosterMode === 3) this.fx.path = null; });
   }
   bladeStop(ax, ay, bx, by) {
     let tMin = 1, hit = null;
@@ -1468,6 +1533,26 @@ export class Game {
 }
 
 // ---------- helpers ----------
+// a cartoon bomb for Bomb items (the export kept only their round collider): glossy black ball, metal cap, fuse
+let bombMat = null;
+function bombMaterial() {
+  return bombMat || (bombMat = new THREE.MeshStandardMaterial({ color: 0x23262e, roughness: 0.25, metalness: 0.3 }));
+}
+function bombMesh(body) {
+  const g = new THREE.Group();
+  g.add(new THREE.Mesh(new THREE.SphereGeometry(0.5, 28, 20), body));
+  const cap = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.17, 0.14, 16), new THREE.MeshStandardMaterial({ color: 0x8a8f99, roughness: 0.35, metalness: 0.7 }));
+  cap.position.set(0.12, 0.47, 0); cap.rotation.z = -0.25; g.add(cap);
+  const curve = new THREE.CatmullRomCurve3([new THREE.Vector3(0.14, 0.52, 0), new THREE.Vector3(0.2, 0.68, 0), new THREE.Vector3(0.36, 0.74, 0), new THREE.Vector3(0.46, 0.7, 0)]);
+  g.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 12, 0.035, 6), new THREE.MeshStandardMaterial({ color: 0x9a6a3a, roughness: 0.8 })));
+  const spark = new THREE.Mesh(new THREE.SphereGeometry(0.07, 10, 8), new THREE.MeshBasicMaterial({ color: 0xffd84a }));
+  spark.position.set(0.47, 0.7, 0); g.add(spark);
+  const hi = new THREE.Mesh(new THREE.SphereGeometry(0.11, 10, 8), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.55 }));
+  hi.position.set(-0.2, 0.22, 0.4); hi.scale.set(1, 0.7, 0.4); g.add(hi);
+  g.geometry = new THREE.BufferGeometry();
+  return g;
+}
+
 function convex(poly) {
   let sign = 0;
   for (let i = 0; i < poly.length; i++) {

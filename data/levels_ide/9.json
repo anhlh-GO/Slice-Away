@@ -1059,35 +1059,5 @@
    }
   }
  ],
- "routes": [],
- "design": {
-  "idea": "CURVE + KEY. A big ring packed with tomatoes and apples on top of a huge melon wedged in its wide mouth. Cut the melon and the pile pours; only pieces get out, onto a motor plank that rocks by itself and tips them to either side.",
-  "bot": {
-   "runs": 6,
-   "wins": 6,
-   "usedMed": 16,
-   "usedAll": [
-    21,
-    10,
-    11,
-    16,
-    10,
-    17
-   ],
-   "finalMed": 0.993,
-   "m50": 13,
-   "m90": 14,
-   "leak": 0,
-   "lost": 0
-  },
-  "bake": {
-   "burst": 0.18,
-   "leak": 0,
-   "lost": 0,
-   "high": 0,
-   "declip": 7,
-   "trimmed": 0,
-   "highLeft": 0
-  }
- }
+ "routes": []
 }

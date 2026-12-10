@@ -1,11 +1,13 @@
 // App shell: loading, home/saga, HUD, popups, progression
 import { A, loadAll } from './assets.js';
 import { Game } from './game.js';
+import { BonusRound } from './bonus.js';
+import { BONUS } from './bonus-config.js';
 import { unlockAudio, sfx, playMusic, setMusic, audioState, haptic } from './audio.js';
 
 const $ = id => document.getElementById(id);
 const SAVE_KEY = 'sliceaway.v1';
-const save = Object.assign({ level: 1, coins: 0, sound: true, music: true, haptic: true, seen: {}, lives: 5, lifeT: 0, unlimUntil: 0, boosters: { 1: 0, 2: 0, 3: 0, 4: 0 }, free: {} }, JSON.parse(localStorage.getItem(SAVE_KEY) || '{}'));
+const save = Object.assign({ level: 1, coins: 0, sound: true, music: true, haptic: true, seen: {}, lives: 5, lifeT: 0, unlimUntil: 0, boosters: { 1: 0, 2: 0, 3: 0, 4: 0 }, free: {}, chapters: {} }, JSON.parse(localStorage.getItem(SAVE_KEY) || '{}'));
 const persist = () => localStorage.setItem(SAVE_KEY, JSON.stringify(save));
 Object.assign(audioState, { sound: save.sound, music: save.music, haptic: save.haptic });
 
@@ -27,6 +29,15 @@ const MECHANICS = {
 };
 
 let game, cur = null, levelCache = new Map();
+const ui = n => `assets/ui/${n}.webp`;
+
+// ---------- chapters + Bonus: every LEVELS_PER_CHAPTER levels, the moves saved on first wins become a Bonus round ----
+// save.chapters[c] = { knives: stock for its Bonus, done: levels won for the first time, claimed: 1 once paid }
+const LPC = BONUS.LEVELS_PER_CHAPTER;
+const chapterOf = n => Math.floor((n - 1) / LPC);
+const chap = c => save.chapters[c] || (save.chapters[c] = { knives: 0, done: [], claimed: 0 });
+/** the chapter whose Bonus is waiting to be played, or -1 */
+const pendingBonus = () => { for (const [c, v] of Object.entries(save.chapters)) if (v.done.length >= LPC && !v.claimed) return +c; return -1; };
 
 function levelFile(n) {
   if (n <= 100) return n;
@@ -34,6 +45,7 @@ function levelFile(n) {
   return L[(n - 101) % L.length];
 }
 function levelTag(n, json) {
+  if (LEVEL_SET === 'levels_ide' && n <= 30 && json) return json.tag || 0;
   const T = A.order.StageLevelTags || {};
   if ((T.SuperHardLevels || []).includes(n)) return 2;
   if ((T.HardLevels || []).includes(n)) return 1;
@@ -84,12 +96,17 @@ async function boot() {
     onFail: r => { resetBoosterUI(); showFail(r); },
     onBoosterStart: () => hideBoosterCard(),
     onBoosterUsed: id => boosterUsed(id),
-    onInfinite: f => { $('moves').classList.toggle('inf', f > 0); $('infFill').style.width = (f * 100) + '%'; if (f <= 0) renderBoosters(); },
+    onInfinite: (f, sec) => {
+      $('moves').classList.toggle('inf', f > 0); $('infFill').style.width = (f * 100) + '%';
+      $('infSec').textContent = Math.ceil(sec || 0) + 's';
+      if (f <= 0 && !bonusCur) renderBoosters();
+    },
     onWarn: t => warn(t),
     onTouch: () => hideHand(),
-    onNoMoves: () => warn('No Moves Left!'),
+    onNoMoves: () => warn(bonusCur ? 'No knives left!' : 'No Moves Left!'),
   });
   window.__game = game;
+  window.__slice = { save, startBonus, persist, chap };   // console: test the Bonus without playing 10 levels
   document.addEventListener('pointerdown', () => unlockAudio(), { capture: true });
   await wait(300);
   $('loading').classList.add('hidden');
@@ -130,27 +147,31 @@ function sagaNode(n, i) {
 }
 
 function showHome() {
-  game.paused = true; game.clear(); cur = null;
+  game.paused = true; game.clear(); cur = null; endBonusUI();
   hidePopup(); hideHand(); clearFull();
   $('hud').classList.add('hidden');
   $('home').classList.remove('hidden');
   $('homeBg').style.backgroundImage = `url(assets/ui/${['Texture_MetaBg_Fruit', 'Texture_MetaBg_Nature', 'Texture_MetaBg_Sweet', 'Texture_MetaBg_Winter'][Math.floor((save.level - 1) / 25) % 4]}.webp)`;
   updateCounters(); navTo(1); resetBoosterUI();
-  const tag = levelTag(save.level);
-  $('btnPlay').className = 'ub btn-play gb silver ' + TAG_NAMES[tag];
-  $('playLbl').textContent = tag === 2 ? 'Super Hard' : tag === 1 ? 'Hard' : 'Play';
+  const tag = levelTag(save.level), pb = pendingBonus();
+  $('btnPlay').className = 'ub btn-play gb silver ' + (pb >= 0 ? 'bonus' : TAG_NAMES[tag]);
+  $('playLbl').textContent = pb >= 0 ? 'Play Bonus' : tag === 2 ? 'Super Hard' : tag === 1 ? 'Hard' : 'Play';
   const s = $('saga'); s.innerHTML = '';
   for (let i = SAGA.length - 1; i >= 0; i--) s.appendChild(sagaNode(save.level + i, i));
   playMusic('Info_Audio_Music_Meta');
 }
 
-$('btnPlay').onclick = () => { click(); lifeTick(); if (save.lives <= 0 && !unlimited()) { showLives(true); return; } transition(() => startLevel(save.level, true)); };
+$('btnPlay').onclick = () => {
+  click();
+  const pb = pendingBonus();
+  if (pb >= 0) { transition(() => startBonus(pb)); return; }                // a Bonus costs no life
+  lifeTick(); if (save.lives <= 0 && !unlimited()) { showLives(true); return; } transition(() => startLevel(save.level, true)); };
 $('btnSettings').onclick = () => { click(); showSettings(); };
 $('btnPause').onclick = () => { if (!game || game.state !== 'play' || game.paused) return; click(); showPause(); };
 
 // ---------- level ----------
 async function startLevel(n, viaTransition = false) {
-  hidePopup(); hideHand(); clearFull();
+  hidePopup(); hideHand(); clearFull(); endBonusUI();
   $('home').classList.add('hidden');
   const json = await getLevel(n);
   const tag = levelTag(n, json);
@@ -284,8 +305,32 @@ const COINS = [['Coin2', -27.4, 90.7], ['Coin2', -32.6, 133.3], ['Coin2', -22.5,
 function showWin() {
   hideHand();
   const reward = cur.tag === 2 ? 60 : cur.tag === 1 ? 40 : 20;
-  const before = save.coins;
-  save.level = Math.max(save.level, cur.n + 1); save.coins += reward; persist();
+  const before = save.coins, n = cur.n;
+  save.level = Math.max(save.level, n + 1); persist();
+  // chapter progress: a FIRST win lights one cell and banks the moves left of the level's own budget as knives
+  const c = chapterOf(n), ch = chap(c), first = !ch.done.includes(n);
+  let added = 0;
+  if (first) {
+    added = Math.max(0, Math.min(game.moves, cur.json.moveCount || game.moves));
+    ch.knives += added; ch.done.push(n); persist();
+  }
+  const count = Math.min(LPC, ch.done.length), bonusReady = count >= LPC && !ch.claimed;
+  const k0 = c * LPC + 1;
+  const cells = Array.from({ length: LPC }, (_, i) => {
+    const on = ch.done.includes(k0 + i), isNew = first && k0 + i === n;
+    return `<i class="cell${on ? ' on' : ''}${isNew ? ' new' : ''}"${isNew ? ' style="animation-delay:1.15s"' : ''}><img src="${ui('knife')}" alt=""></i>`;
+  }).join('');
+  const left = LPC - count;
+  const knifeImg = `<img class="kn" src="${ui('knife')}" alt="">`;
+  const panel = `<div class="bonus-panel pop-in" style="top:calc(var(--u) * 425);animation-delay:.8s">
+      <div class="bp-head tx">Bonus <b>${count}/${LPC}</b></div>
+      <div class="bp-cells">${cells}</div>
+      <div class="bp-row tx">
+        <span class="bp-add${first ? '' : ' dim'}">${first ? '+' + added : 'Cleared'} ${knifeImg}</span>
+        <span class="bp-tot">Total ${ch.knives} ${knifeImg}</span>
+      </div>
+      <div class="bp-left tx">${bonusReady ? 'Bonus round unlocked!' : ch.claimed && count >= LPC ? 'Bonus already played' : left === 1 ? '1 level to Bonus' : left + ' levels to Bonus'}</div>
+    </div>`;
   sfx('Info_Audio_SFX_Common_Game_Level_Win');
   setTimeout(() => sfx('Info_Audio_Stinger_Common_Game_Level_Win_Fireworks', { vol: 0.7 }), 300);
   game.fx.confetti(110);
@@ -294,27 +339,217 @@ function showWin() {
     <div class="win-bg"></div>
     <div class="counter"><img src="assets/ui/Texture_Coin_Home.webp" alt=""><span class="tx" id="winCoins" data-anim="1">${before}</span></div>
     <div class="c">
-      <div class="ttl tx pop-in" style="top:calc(var(--u) * -800)">Level ${cur.n}</div>
+      <div class="ttl tx pop-in" style="top:calc(var(--u) * -800)">Level ${n}</div>
       <div class="ttl tx y pop-in" style="top:calc(var(--u) * -600);animation-delay:.15s">Completed</div>
       <div class="glow" style="left:calc(var(--u) * 15);top:calc(var(--u) * 40);opacity:.8"></div>
       <div class="coin-pile" style="top:0">${pile}</div>
       <div class="reward tx y pop-in" style="left:calc(var(--u) * 14);top:calc(var(--u) * 165);animation-delay:1s">+${reward}</div>
-      <button class="ub gb win" id="wNext" style="left:calc(var(--u) * -248);top:calc(var(--u) * 560);width:calc(var(--u) * 496);height:calc(var(--u) * 207);transform:none"><i class="bg"></i><i class="fc"></i><span class="lb tx g">Continue</span></button>
-      <div class="tap tx" style="top:calc(var(--u) * 935)">Tap to Continue</div>
+      ${panel}
+      <button class="ub gb win${bonusReady ? ' bonus' : ''}" id="wNext" style="left:calc(var(--u) * -248);top:calc(var(--u) * 660);width:calc(var(--u) * 496);height:calc(var(--u) * 207);transform:none"><i class="bg"></i><i class="fc"></i><span class="lb tx g">${bonusReady ? 'Play Bonus' : 'Continue'}</span></button>
+      <div class="tap tx" style="top:calc(var(--u) * 985)">Tap to Continue</div>
     </div>
   </div>`);
   $('app').appendChild(fullEl);
   const box = fullEl;
+  let paid = false;
+  const pay = () => { if (paid) return; paid = true; save.coins += reward; persist(); updateCounters(); };
   setTimeout(() => {
-    const el = box.querySelector('#winCoins'); if (!el || !box.isConnected) return;
-    const t0 = performance.now();
-    const step = () => { const k = Math.min(1, (performance.now() - t0) / 700); el.textContent = Math.round(before + reward * k); if (k < 1) requestAnimationFrame(step); else sfx('Info_Audio_SFX_Common_Coin'); };
-    step();
-  }, 1200);
+    const el = box.querySelector('#winCoins'); if (!el || !box.isConnected || paid) return;
+    const app = $('app'), u = app.clientWidth / 1125, k = 10, part = shares(reward, k);
+    let shown = before;
+    flyCoins(app.clientWidth / 2 + 14 * u, app.clientHeight / 2 + 60 * u, box.querySelector('.counter img'), k,
+      i => { shown += part[i]; el.textContent = shown; }, pay);
+  }, 1250);
   let done = false;
-  const next = () => { if (done) return; done = true; click(); transition(() => startLevel(cur.n + 1)); };
+  const next = () => {
+    if (done) return; done = true; click();
+    pay();                                                   // tapped before the coins landed: pay now
+    transition(() => bonusReady ? startBonus(c) : startLevel(n + 1));
+  };
   setTimeout(() => { box.onclick = next; }, 900);
   box.querySelector('#wNext').onclick = e => { e.stopPropagation(); next(); };
+}
+
+// ---------- coins flying into a counter ----------
+/**
+ * coins fly from (x0, y0) (px in #app) into the coin icon toEl: a short burst out, then a dive into the icon.
+ * onEach(i) fires as each coin lands (add its share to the counter there), onDone after the last one.
+ */
+function flyCoins(x0, y0, toEl, n, onEach, onDone, opt = {}) {
+  if (!n || !toEl || !toEl.isConnected) { if (onEach) for (let i = 0; i < n; i++) onEach(i); onDone && onDone(); return; }
+  const app = $('app'), ar = app.getBoundingClientRect(), u = app.clientWidth / 1125;
+  const size = (opt.size || 95) * u, spread = opt.spread ?? 1, gap = opt.gap ?? 55, dur = opt.dur || 680;
+  let left = n;
+  for (let i = 0; i < n; i++) setTimeout(() => {
+    const r = toEl.getBoundingClientRect();
+    const tx = r.left + r.width / 2 - ar.left - x0, ty = r.top + r.height / 2 - ar.top - y0;
+    const c = h(`<img class="flycoin" src="${ui('Texture_Coin_Home')}" alt="" style="left:${x0}px;top:${y0}px;width:${size}px">`);
+    app.appendChild(c);
+    const bx = (Math.random() - 0.5) * 300 * u * spread, by = (Math.random() - 0.5) * 220 * u * spread - 60 * u * spread;
+    const a = c.animate([
+      { transform: 'translate(-50%, -50%) scale(.4)', opacity: 0.4 },
+      { transform: `translate(calc(-50% + ${bx}px), calc(-50% + ${by}px)) scale(1.1)`, opacity: 1, offset: 0.3, easing: 'cubic-bezier(.55,0,.8,.45)' },
+      { transform: `translate(calc(-50% + ${tx}px), calc(-50% + ${ty}px)) scale(.75)`, opacity: 1 },
+    ], { duration: dur, easing: 'ease-out', fill: 'forwards' });
+    a.onfinish = () => {
+      c.remove();
+      onEach && onEach(i);
+      const ic = toEl.closest('.counter') || toEl;
+      ic.classList.remove('bump'); void ic.offsetWidth; ic.classList.add('bump');
+      sfx('Info_Audio_SFX_Common_Coin_Hit', { vol: 0.55, minGap: 0.04 });
+      if (--left === 0) { sfx('Info_Audio_SFX_Common_Coin', { vol: 0.8 }); onDone && onDone(); }
+    };
+  }, i * gap);
+}
+/** split total into n landing shares */
+const shares = (total, n) => Array.from({ length: n }, (_, i) => Math.floor(total * (i + 1) / n) - Math.floor(total * i / n));
+
+// ---------- Bonus round ----------
+let bonusCur = null, bonusRAF = 0, bonusGen = 0;
+const bonusShown = { v: 0, target: 0 };
+/** play chapter c's Bonus: its knife stock is the budget (STARTER_KNIVES when the stock is empty) */
+async function startBonus(c) {
+  const my = ++bonusGen;
+  hidePopup(); hideHand(); clearFull(); endBonusUI();
+  $('home').classList.add('hidden');
+  const ch = chap(c), starter = ch.knives <= 0;
+  const knives = starter ? BONUS.STARTER_KNIVES : ch.knives;
+  cur = null;
+  bonusCur = { c, knives, starter };
+  game.loadBonus();
+  game.setLevelLabel('Bonus');
+  game.bonus = new BonusRound(game, knives, {
+    onPop: (x, y, text, cls) => bonusPop(x, y, text, cls),
+    onFeedback: (kind, text) => bonusFeedback(kind, text),
+    onCoins: n => { bonusShown.target = n; if (n < bonusShown.v) { bonusShown.v = n; $('bonusCoinNum').textContent = n; } },
+    onFly: (x, y, n) => bonusFly(x, y, n),
+    onNoKnives: () => warn('No knives left!'),
+    onEnd: sum => showBonusEnd(sum),
+  });
+  game.moves = knives; game.emit();
+  $('hud').classList.remove('hidden');
+  $('hud').className = 'hud bonus';
+  $('moves').className = 'moves';
+  $('mvTitle').textContent = 'Knives';
+  $('bonusCoinNum').textContent = '0'; bonusShown.v = 0; bonusShown.target = 0;
+  resetBoosterUI();
+  playMusic('Info_Audio_Music_Game');
+  bonusLoop();
+  game.paused = true;
+  const b = h(`<div class="bonus-intro"><div class="bi-t tx y">Bonus Round!</div>
+    <div class="bi-s tx">${knives} <img src="${ui('knife')}" alt=""> ${starter ? 'starter knives: no knives were saved' : 'knives saved this chapter'}</div>
+    <div class="bi-s2 tx">Slice the fruit, dodge the bombs!</div></div>`);
+  $('app').appendChild(b);
+  sfx('Info_Audio_SFX_Common_Whoosh');
+  await wait(starter ? 2300 : 1800);
+  b.remove();
+  if (my !== bonusGen || !bonusCur) return;
+  if ($('popup').classList.contains('hidden') && !fullEl) game.paused = false;
+}
+
+function endBonusUI() {
+  if (!bonusCur && !bonusRAF) return;
+  bonusCur = null; bonusGen++;
+  cancelAnimationFrame(bonusRAF); bonusRAF = 0;
+  $('app').querySelectorAll('.bpop,.cpips,.bonus-intro').forEach(e => e.remove());
+  $('mvTitle').textContent = 'Moves';
+  $('moves').classList.remove('inf');
+}
+
+// the Crystal's hit bars float over it
+function bonusLoop() {
+  const pips = new Map();
+  const tick = () => {
+    if (!bonusCur) return;
+    bonusRAF = requestAnimationFrame(tick);
+    const list = game.bonus ? game.bonus.crystals() : [];
+    const live = new Set();
+    for (const p of list) {
+      live.add(p.bonusId);
+      let el = pips.get(p.bonusId);
+      if (!el) { el = h(`<div class="cpips">${'<i></i>'.repeat(BONUS.CRYSTAL_BARS)}</div>`); $('app').appendChild(el); pips.set(p.bonusId, el); }
+      const q = p.obj.position, s = game.project(q.x, q.y + 0.95, 0);
+      el.style.transform = `translate(${s.x}px, ${s.y}px)`;
+      el.querySelectorAll('i').forEach((e, i) => e.classList.toggle('on', i < p.crystal));
+    }
+    for (const [id, el] of pips) if (!live.has(id)) { el.remove(); pips.delete(id); }
+  };
+  tick();
+}
+
+// the HUD counter counts the coins as they land; a bomb takes its coins away at once
+function bonusFly(x, y, n) {
+  if (!bonusCur || n <= 0) return;
+  const s = game.project(x, y, 0), k = Math.min(n, 6), part = shares(n, k);
+  flyCoins(s.x, s.y, document.querySelector('.hud .bcoin img'), k, i => {
+    if (!bonusCur) return;
+    bonusShown.v = Math.min(bonusShown.target, bonusShown.v + part[i]);
+    $('bonusCoinNum').textContent = bonusShown.v;
+  }, null, { size: 70, spread: 0.35, gap: 70, dur: 560 });
+}
+function bonusPop(x, y, text, cls) {
+  if (cls === 'coin') bonusFly(x, y, parseInt(text.replace('+', '')) || 0);
+  const s = game.project(x, y, 0);
+  const el = h(`<div class="bpop tx ${cls}" style="left:${s.x}px;top:${s.y}px">${cls === 'coin' ? `<img src="${ui('Texture_Coin_Home')}" alt="">` : ''}${text}</div>`);
+  $('app').appendChild(el); setTimeout(() => el.remove(), 950);
+}
+
+let bfbT = 0;
+function bonusFeedback(kind, text) {
+  const w = $('bfb'); w.textContent = text; w.className = 'bfb tx ' + kind;
+  void w.offsetWidth; w.classList.add('show');
+  clearTimeout(bfbT); bfbT = setTimeout(() => w.classList.remove('show'), 1300);
+  if (kind === 'bomb') haptic(50);
+}
+
+function showBonusEnd(sum) {
+  if (!bonusCur) return;
+  const { c } = bonusCur;
+  sfx('Info_Audio_SFX_Common_Game_Level_Win');
+  if (sum.total > 0) game.fx.confetti(80);
+  const row = (label, v, cls = '') => `<div class="bs-row ${cls}"><span>${label}</span><b>${v}</b></div>`;
+  fullEl = h(`<div class="full win bonus-end">
+    <div class="win-bg"></div>
+    <div class="counter"><img src="${ui('Texture_Coin_Home')}" alt=""><span class="tx" id="winCoins" data-anim="1">${save.coins}</span></div>
+    <div class="c">
+      <div class="ttl tx pop-in" style="top:calc(var(--u) * -820)">Bonus</div>
+      <div class="ttl tx y pop-in" style="top:calc(var(--u) * -630);animation-delay:.15s">Complete!</div>
+      <div class="glow" style="top:calc(var(--u) * -330);opacity:.7"></div>
+      <img class="bs-coin pop-in" src="${ui('Texture_Popup_LevelWin_Coin1')}" style="top:calc(var(--u) * -330);animation-delay:.3s" alt="">
+      <div class="bs-box tx pop-in" style="top:calc(var(--u) * 170);animation-delay:.45s">
+        ${row('Fruit', '+' + sum.fruit)}
+        ${row(`Combo <small>x${sum.combos}</small>`, '+' + sum.combo, 'combo')}
+        ${row(`Bombs <small>x${sum.bombs}</small>`, (sum.bomb ? '-' : '') + sum.bomb, 'bomb')}
+        <div class="bs-line"></div>
+        ${row(`Total <img src="${ui('Texture_Coin_Home')}" alt="">`, sum.total, 'total')}
+      </div>
+      <button class="ub gb win" id="wNext" style="left:calc(var(--u) * -248);top:calc(var(--u) * 640);width:calc(var(--u) * 496);height:calc(var(--u) * 207);transform:none"><i class="bg"></i><i class="fc"></i><span class="lb tx g">Continue</span></button>
+    </div>
+  </div>`);
+  $('app').appendChild(fullEl);
+  const box = fullEl;
+  const claim = () => {
+    const ch = chap(c);
+    if (!ch.claimed) { save.coins += sum.total; ch.claimed = 1; persist(); updateCounters(); }   // a chapter pays its Bonus once
+  };
+  setTimeout(() => {
+    if (!box.isConnected || chap(c).claimed) return;
+    if (sum.total <= 0) { claim(); return; }
+    const el = box.querySelector('#winCoins'), from = box.querySelector('.bs-row.total b').getBoundingClientRect(), ar = $('app').getBoundingClientRect();
+    const k = Math.min(12, sum.total), part = shares(sum.total, k);
+    let shown = save.coins;
+    flyCoins(from.left + from.width / 2 - ar.left, from.top + from.height / 2 - ar.top, box.querySelector('.counter img'), k,
+      i => { shown += part[i]; el.textContent = shown; }, claim);
+  }, 1300);
+  let done = false;
+  const next = () => {
+    if (done) return; done = true; click();
+    claim();
+    endBonusUI();
+    save.level = Math.max(save.level, (c + 1) * LPC + 1); persist();
+    transition(() => startLevel((c + 1) * LPC + 1));
+  };
+  setTimeout(() => { if (box.isConnected) box.querySelector('#wNext').onclick = e => { e.stopPropagation(); next(); }; }, 600);
 }
 
 // ---------- level fail: Banner_Fail text, then LevelFail popup ----------
@@ -478,10 +713,10 @@ function showQuit() {
   const el = popup(`<div class="pp-head tx">Quit level?</div>${closeBtn}
     <div class="inner-bg" style="top:calc(var(--u) * 190);height:calc(var(--u) * 640)"></div>
     <img class="broken" src="assets/ui/Texture_Heart_Broken.webp" style="top:calc(var(--u) * 250)" alt="">
-    <div class="pp-info" style="top:calc(var(--u) * 640)">You will lose <span class="red">1 life!</span></div>
+    <div class="pp-info" style="top:calc(var(--u) * 640)">${bonusCur ? 'Your Bonus will wait for you.' : 'You will lose <span class="red">1 life!</span>'}</div>
     <button class="ub gb generic red" id="qQuit" style="left:calc(50% - var(--u) * 320);bottom:calc(var(--u) * 60);width:calc(var(--u) * 640);height:calc(var(--u) * 235)"><i class="bg"></i><i class="fc"></i><span class="lb tx r">Quit</span></button>`, 1170);
   el.querySelector('[data-close]').onclick = () => { click(); hidePopup(); showPause(); };
-  el.querySelector('#qQuit').onclick = () => { click(); hidePopup(); loseLife(); transition(async () => showHome()); };
+  el.querySelector('#qQuit').onclick = () => { click(); hidePopup(); if (!bonusCur) loseLife(); transition(async () => showHome()); };
 }
 
 // floating message (Info text)

@@ -23,21 +23,25 @@
       <div id="moves" class="moves">
         <i class="mv-frame l"></i><i class="mv-frame r"></i>
         <i class="mv-tab l"></i><i class="mv-tab r"></i>
-        <div class="mv-title tx">Moves</div>
+        <div class="mv-title tx" id="mvTitle">Moves</div>
         <img class="mv-knife" src="assets/ui/knife.webp" alt="">
         <div id="movesNum" class="mv-num tx">30</div>
         <img class="mv-infico" src="assets/ui/Infinite_symbol.webp" alt="">
         <div class="mv-inf"><i><b id="infFill"></b></i></div>
+        <div class="mv-sec tx" id="infSec"></div>
       </div>
       <button id="btnPause" class="ub btn-pause" aria-label="Pause"></button>
+      <div class="counter bcoin"><img src="assets/ui/Texture_Coin_Home.webp" alt="" /><span class="tx" id="bonusCoinNum">0</span></div>
     </div>
     <div class="hud-bottom">
       <i class="pb-side l"></i><i class="pb-side r"></i><i class="pb-mid"></i>
       <i class="pb-grid l"></i><i class="pb-grid r"></i>
       <div class="pbar"><div class="pbar-fill zero" id="progFill"></div><div class="pbar-text tx" id="progText">0%</div></div>
       <div class="boosters" id="boosters"></div>
+      <div class="bonus-tag tx">Bonus Round</div>
     </div>
     <div id="warn" class="warn tx">No Moves Left!</div>
+    <div id="bfb" class="bfb tx"></div>
   </div>
 
   <!-- home (Meta) -->

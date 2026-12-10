@@ -1,10 +1,12 @@
+const U = p => p; // resource paths are served as is here
 // 2D overlay effects drawn on top of the WebGL canvas, using the game's particle sprites
 const imgs = new Map();
 export function img(name) {
   let i = imgs.get(name);
-  if (!i) { i = new Image(); i.src = `assets/ui/${name}.webp`; imgs.set(name, i); }
+  if (!i) { i = new Image(); i.src = U(`assets/ui/${name}.webp`); imgs.set(name, i); }
   return i;
 }
+const BLADE_LIFE = 0.13;
 const tints = new Map();
 function tinted(name, rgb) {
   const key = name + '|' + rgb.map(v => Math.round(v * 20)).join(',');
@@ -28,7 +30,7 @@ export class FX {
   constructor(canvas, project) {
     this.cv = canvas; this.ctx = canvas.getContext('2d');
     this.project = project; // (x,y,z) -> {x,y,s} (css px, px per world unit)
-    this.parts = []; this.trails = [];
+    this.parts = []; this.trails = []; this.blade = [];
     this.guide = null; this.shakeT = 0; this.shakeA = 0; this.flashT = 0;
     this.dpr = 1; this.w = 1; this.h = 1;
     ['Splash_Watery', 'Splash_Red', 'Seed', 'Particle_Spark_Texture', 'Particle_Glow_Texture', 'Slice_effect', 'Particle_Star', 'Snowflake', 'Particle_Bomb_Effect_Texture', 'Particle_Circle_Filled_Texture', 'GuideArrow', 'wall_splash']
@@ -43,7 +45,7 @@ export class FX {
     this.cv.style.width = w + 'px'; this.cv.style.height = h + 'px';
   }
   add(p) { this.parts.push(Object.assign({ t: 0, life: 1, vx: 0, vy: 0, g: 0, size: 0.3, grow: 0, rot: 0, vr: 0, alpha: 1, fade: 1, z: 0.6, drag: 0 }, p)); }
-  clear() { this.parts.length = 0; this.trails.length = 0; this.guide = null; this.path = null; this.star = null; }
+  clear() { this.parts.length = 0; this.trails.length = 0; this.blade.length = 0; this.guide = null; this.path = null; this.star = null; }
 
   juice(x, y, rgb, amount = 1) {
     const n = Math.round(14 * amount);
@@ -71,6 +73,11 @@ export class FX {
     }
     this.add({ x, y, life: 0.2, size: 0.8, grow: 2, img: 'Particle_Glow_Texture', add: true });
   }
+  // one small spark, no glow: a lit fuse, a glowing fruit
+  fizz(x, y, color) {
+    const a = R(0, Math.PI * 2), sp = R(0.8, 2.6);
+    this.add({ x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp + 0.8, g: -4, life: R(0.18, 0.35), size: R(0.07, 0.15), img: 'Particle_Spark_Texture', add: true, drag: 2, tint: color });
+  }
   shards(x, y, kind = 'ice', n = 14, scale = 1) {
     for (let i = 0; i < n; i++) {
       const a = R(0, Math.PI * 2), sp = R(2, 7);
@@ -94,6 +101,8 @@ export class FX {
       this.add({ ss: true, x: sx, y: sy, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, g: 1300, drag: 1.3, life: R(1.6, 2.6), size: R(14, 26), img: `Particle_Confetti_${Math.random() < 0.5 ? 'Blue' : 'Yellow'}_${1 + (Math.random() * 5 | 0)}`, rot: R(0, 6.3), vr: R(-9, 9) });
     }
   }
+  // classic fruit-slicer blade: screen points that live BLADE_LIFE s, so the trail chases the finger and shrinks away
+  bladePoint(x, y) { this.blade.push({ x, y, t: 0 }); }
   trail(ax, ay, bx, by) { this.trails.push({ ax, ay, bx, by, t: 0, life: 0.28 }); }
   flameTrail(ax, ay, bx, by) { this.trails.push({ ax, ay, bx, by, t: 0, life: 0.6, flame: true }); }
   // Slice Storm flying knife
@@ -120,7 +129,35 @@ export class FX {
       if (p.drag) { const k = Math.exp(-p.drag * dt); p.vx *= k; p.vy *= k; }
       p.vy += p.g * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.rot += p.vr * dt; p.size += p.grow * dt * (p.ss ? 20 : 1);
     }
+    for (const b of this.blade) b.t += dt;
+    while (this.blade.length && this.blade[0].t > BLADE_LIFE) this.blade.shift();
     for (let i = this.trails.length - 1; i >= 0; i--) { const t = this.trails[i]; t.t += dt; if (t.t > t.life) this.trails.splice(i, 1); }
+  }
+
+  // a tapered ribbon: widest at the finger, a point at the tail; white core over a cyan glow
+  drawBlade(c) {
+    const P = this.blade, n = P.length;
+    const ribbon = (wMax) => {
+      const L = [], R = [];
+      for (let i = 0; i < n; i++) {
+        const a = P[Math.max(0, i - 1)], b = P[Math.min(n - 1, i + 1)];
+        let dx = b.x - a.x, dy = b.y - a.y; const l = Math.hypot(dx, dy) || 1; dx /= l; dy /= l;
+        const k = Math.max(0, 1 - P[i].t / BLADE_LIFE) * (i / (n - 1));
+        const w = wMax * k;
+        L.push([P[i].x - dy * w, P[i].y + dx * w]); R.push([P[i].x + dy * w, P[i].y - dx * w]);
+      }
+      c.beginPath(); c.moveTo(L[0][0], L[0][1]);
+      for (const q of L) c.lineTo(q[0], q[1]);
+      for (let i = R.length - 1; i >= 0; i--) c.lineTo(R[i][0], R[i][1]);
+      c.closePath(); c.fill();
+    };
+    c.save();
+    c.globalCompositeOperation = 'lighter';
+    c.fillStyle = 'rgba(90,200,255,0.35)'; ribbon(13);
+    c.fillStyle = 'rgba(160,230,255,0.6)'; ribbon(7.5);
+    c.globalCompositeOperation = 'source-over';
+    c.fillStyle = '#ffffff'; ribbon(3.6);
+    c.restore();
   }
 
   draw() {
@@ -168,6 +205,7 @@ export class FX {
       else c.drawImage(im, x - w / 2, y - h / 2, w, h);
     }
     c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
+    if (this.blade.length > 1) this.drawBlade(c);
     // swipe guide
     if (this.guide) {
       const g = this.guide;
