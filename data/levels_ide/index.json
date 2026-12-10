@@ -144,12 +144,12 @@
  },
  "12": {
   "name": "Glass Heart",
-  "items": 38,
-  "obstacles": 3,
-  "idea": "SHAPE. A heart of snapped tomatoes with a glass shine stands on its tip on a small hexagon between two wall slopes. Cut the tip and it all comes down into 0.6 slots.",
+  "items": 52,
+  "obstacles": 7,
+  "idea": "SHAPE + GLASS. A heart of snapped tomatoes in straight columns on a grill of posts; under its sloping sides glass cubes hold every column up. Break the glass and the heart caves in; whole tomatoes stick in the 0.5 slots of the grill.",
   "bot": {
    "won": true,
-   "used": 20,
+   "used": 21,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -201,7 +201,7 @@
   "idea": "Three tubes of thick walls, each a column of snapped glass balls and oranges. A stroke down a tube shatters its glass; the oranges drop onto two hexagons with 0.9 gaps.",
   "bot": {
    "won": true,
-   "used": 17,
+   "used": 20,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -209,12 +209,12 @@
  },
  "17": {
   "name": "Fruit Tree",
-  "items": 30,
-  "obstacles": 3,
-  "idea": "SHAPE. A tree: a striped trunk on a block carries a crown of snapped apples, oranges and tomatoes. The pieces fall into two 0.8 slots beside the trunk.",
+  "items": 28,
+  "obstacles": 1,
+  "idea": "SHAPE. A fruit pine tree in a pot: seven rows of snapped apples with orange and tomato baubles and a lemon star, each fruit sitting in the notch of the two under it. Whole fruit sticks in the 0.5 gaps beside the pot.",
   "bot": {
    "won": true,
-   "used": 18,
+   "used": 8,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -300,12 +300,12 @@
  },
  "24": {
   "name": "Ice Cream",
-  "items": 25,
+  "items": 15,
   "obstacles": 3,
-  "idea": "SHAPE. An ice cream: a cone with three scoops of snapped strawberries, lemons and mandarins on top. The scoops spill down two wall slopes into 0.6 slots beside the cone tip.",
+  "idea": "SHAPE. An ice cream: a wide cone holding a dome of snapped fruit, two rows of strawberry, a row of lemon, a row of mandarin and a tomato cherry, each fruit in the notch of the two under it. The pieces roll down two wall slopes into 0.5 slots beside the cone tip.",
   "bot": {
    "won": true,
-   "used": 18,
+   "used": 14,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -340,11 +340,11 @@
  "27": {
   "name": "Snap Lattice",
   "items": 25,
-  "obstacles": 7,
+  "obstacles": 11,
   "idea": "A snapped diamond lattice of big oranges with glass cubes at the crossings sits on three blocks; everything hangs on what is under it.",
   "bot": {
    "won": true,
-   "used": 31,
+   "used": 32,
    "final": null,
    "wins": 3,
    "runs": 3
