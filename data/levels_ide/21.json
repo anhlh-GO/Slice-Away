@@ -129,8 +129,8 @@
    "id": 7,
    "parent": 0,
    "position": {
-    "x": 2.1736,
-    "y": 6.2167
+    "x": 1.5199,
+    "y": 5.1635
    },
    "key": "Capsule",
    "rotation": {
@@ -139,20 +139,20 @@
     "z": 95
    },
    "scale": {
-    "x": 1.1,
-    "y": 1.1,
-    "z": 1.1
+    "x": 0.9343,
+    "y": 0.9343,
+    "z": 0.9343
    },
    "itemGroup": 0,
    "color": 1,
-   "angle": 0.14
+   "angle": -0.08
   },
   {
    "id": 8,
    "parent": 0,
    "position": {
-    "x": 2.5832,
-    "y": 5.32
+    "x": 2.6244,
+    "y": 5.3239
    },
    "key": "Capsule",
    "rotation": {
@@ -167,7 +167,7 @@
    },
    "itemGroup": 0,
    "color": 1,
-   "angle": -0.22
+   "angle": -0.32
   },
   {
    "id": 9,
@@ -219,8 +219,8 @@
    "id": 11,
    "parent": 0,
    "position": {
-    "x": -2.3961,
-    "y": 4.5373
+    "x": -1.4797,
+    "y": 3.4601
    },
    "key": "Capsule",
    "rotation": {
@@ -229,20 +229,20 @@
     "z": 85
    },
    "scale": {
-    "x": 1.1,
-    "y": 1.1,
-    "z": 1.1
+    "x": 0.9343,
+    "y": 0.9343,
+    "z": 0.9343
    },
    "itemGroup": 0,
    "color": 2,
-   "angle": 0.56
+   "angle": 0.09
   },
   {
    "id": 12,
    "parent": 0,
    "position": {
-    "x": -2.5895,
-    "y": 3.6205
+    "x": -2.6167,
+    "y": 3.6243
    },
    "key": "Capsule",
    "rotation": {
@@ -257,7 +257,7 @@
    },
    "itemGroup": 0,
    "color": 2,
-   "angle": 0.24
+   "angle": -0.02
   },
   {
    "id": 13,
@@ -309,8 +309,8 @@
    "id": 15,
    "parent": 0,
    "position": {
-    "x": 2.1736,
-    "y": 2.8167
+    "x": 1.5199,
+    "y": 1.7635
    },
    "key": "Capsule",
    "rotation": {
@@ -319,20 +319,20 @@
     "z": 95
    },
    "scale": {
-    "x": 1.1,
-    "y": 1.1,
-    "z": 1.1
+    "x": 0.9343,
+    "y": 0.9343,
+    "z": 0.9343
    },
    "itemGroup": 0,
    "color": 3,
-   "angle": 0.14
+   "angle": -0.09
   },
   {
    "id": 16,
    "parent": 0,
    "position": {
-    "x": 2.5832,
-    "y": 1.92
+    "x": 2.6244,
+    "y": 1.9239
    },
    "key": "Capsule",
    "rotation": {
@@ -347,7 +347,7 @@
    },
    "itemGroup": 0,
    "color": 3,
-   "angle": -0.22
+   "angle": -0.32
   }
  ],
  "obstacles": [

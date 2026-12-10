@@ -15,8 +15,8 @@
    "id": 1,
    "parent": 0,
    "position": {
-    "x": -2.9087,
-    "y": 4.0207
+    "x": -2.9079,
+    "y": 4.0232
    },
    "key": "Strawberry",
    "rotation": {
@@ -31,14 +31,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 1.95
+   "angle": 2.08
   },
   {
    "id": 2,
    "parent": 0,
    "position": {
-    "x": -1.5339,
-    "y": 4.2244
+    "x": -1.6133,
+    "y": 4.2685
    },
    "key": "Strawberry",
    "rotation": {
@@ -53,14 +53,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -0.25
+   "angle": -5.65
   },
   {
    "id": 3,
    "parent": 0,
    "position": {
-    "x": -0.7695,
-    "y": 4.0171
+    "x": -0.8178,
+    "y": 3.9687
    },
    "key": "Strawberry",
    "rotation": {
@@ -75,14 +75,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -8.07
+   "angle": 10.18
   },
   {
    "id": 4,
    "parent": 0,
    "position": {
-    "x": 0.414,
-    "y": 4.4453
+    "x": 0.4639,
+    "y": 4.4173
    },
    "key": "Tomato",
    "rotation": {
@@ -97,36 +97,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -13.67
-  },
-  {
-   "id": 5,
-   "parent": 0,
-   "position": {
-    "x": 1.1708,
-    "y": 3.7801
-   },
-   "key": "Strawberry",
-   "rotation": {
-    "x": -14.862,
-    "y": 2.435,
-    "z": -27.34
-   },
-   "scale": {
-    "x": 2.1,
-    "y": 2.1,
-    "z": 2.1
-   },
-   "itemGroup": 0,
-   "color": -1,
-   "angle": 11.71
+   "angle": -15.21
   },
   {
    "id": 6,
    "parent": 0,
    "position": {
-    "x": 2.7758,
-    "y": 4.1657
+    "x": 2.7749,
+    "y": 4.1674
    },
    "key": "Strawberry",
    "rotation": {
@@ -141,14 +119,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -44.94
+   "angle": -44.99
   },
   {
    "id": 7,
    "parent": 0,
    "position": {
-    "x": -2.2322,
-    "y": 4.4818
+    "x": -2.2909,
+    "y": 4.5579
    },
    "key": "Strawberry",
    "rotation": {
@@ -163,14 +141,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 48.62
+   "angle": 44.62
   },
   {
    "id": 8,
    "parent": 0,
    "position": {
-    "x": -0.7553,
-    "y": 5.0294
+    "x": -0.7327,
+    "y": 4.9526
    },
    "key": "Tomato",
    "rotation": {
@@ -185,14 +163,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -4.86
+   "angle": -7.84
   },
   {
    "id": 9,
    "parent": 0,
    "position": {
-    "x": 0.4132,
-    "y": 5.5092
+    "x": 0.2894,
+    "y": 5.4869
    },
    "key": "Strawberry",
    "rotation": {
@@ -207,14 +185,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -38.05
+   "angle": -37.5
   },
   {
    "id": 10,
    "parent": 0,
    "position": {
-    "x": 1.3439,
-    "y": 4.8324
+    "x": 1.3633,
+    "y": 4.8903
    },
    "key": "Strawberry",
    "rotation": {
@@ -229,14 +207,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 24.62
+   "angle": 23.1
   },
   {
    "id": 11,
    "parent": 0,
    "position": {
-    "x": 1.9081,
-    "y": 4.3714
+    "x": 1.896,
+    "y": 4.3662
    },
    "key": "Strawberry",
    "rotation": {
@@ -251,14 +229,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -23.96
+   "angle": -24.35
   },
   {
    "id": 12,
    "parent": 0,
    "position": {
-    "x": -2.5696,
-    "y": 5.4429
+    "x": -2.5327,
+    "y": 5.5309
    },
    "key": "Tomato",
    "rotation": {
@@ -273,14 +251,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -5.34
+   "angle": 5.96
   },
   {
    "id": 13,
    "parent": 0,
    "position": {
-    "x": -1.5414,
-    "y": 5.7064
+    "x": -1.52,
+    "y": 5.6374
    },
    "key": "Strawberry",
    "rotation": {
@@ -295,14 +273,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 8.45
+   "angle": 5.27
   },
   {
    "id": 14,
    "parent": 0,
    "position": {
-    "x": -0.2119,
-    "y": 5.9932
+    "x": -0.3134,
+    "y": 6.0009
    },
    "key": "Strawberry",
    "rotation": {
@@ -317,14 +295,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -28.76
+   "angle": -27.4
   },
   {
    "id": 15,
    "parent": 0,
    "position": {
-    "x": 1.2826,
-    "y": 5.761
+    "x": 1.1486,
+    "y": 5.7825
    },
    "key": "Strawberry",
    "rotation": {
@@ -339,14 +317,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -67.22
+   "angle": -65.38
   },
   {
    "id": 16,
    "parent": 0,
    "position": {
-    "x": 2.5379,
-    "y": 5.1324
+    "x": 2.5566,
+    "y": 5.1369
    },
    "key": "Tomato",
    "rotation": {
@@ -361,14 +339,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -45.93
+   "angle": -58.6
   },
   {
    "id": 17,
    "parent": 0,
    "position": {
-    "x": -2.8314,
-    "y": 6.4799
+    "x": -2.8473,
+    "y": 6.5491
    },
    "key": "Strawberry",
    "rotation": {
@@ -383,14 +361,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -29.55
+   "angle": -18.42
   },
   {
    "id": 18,
    "parent": 0,
    "position": {
-    "x": -1.9842,
-    "y": 6.4263
+    "x": -1.9153,
+    "y": 6.4408
    },
    "key": "Strawberry",
    "rotation": {
@@ -405,14 +383,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 6.34
+   "angle": 21.85
   },
   {
    "id": 19,
    "parent": 0,
    "position": {
-    "x": -0.9491,
-    "y": 6.3759
+    "x": -1.058,
+    "y": 6.4246
    },
    "key": "Strawberry",
    "rotation": {
@@ -427,14 +405,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -29.34
+   "angle": -39.53
   },
   {
    "id": 20,
    "parent": 0,
    "position": {
-    "x": 0.8167,
-    "y": 6.4995
+    "x": 0.6473,
+    "y": 6.5014
    },
    "key": "Tomato",
    "rotation": {
@@ -449,14 +427,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 10.5
+   "angle": 12.35
   },
   {
    "id": 21,
    "parent": 0,
    "position": {
-    "x": 2.0069,
-    "y": 6.1518
+    "x": 1.9439,
+    "y": 5.9286
    },
    "key": "Strawberry",
    "rotation": {
@@ -471,14 +449,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 22.89
+   "angle": 13.91
   },
   {
    "id": 22,
    "parent": 0,
    "position": {
-    "x": 2.79,
-    "y": 6.2504
+    "x": 2.7436,
+    "y": 6.2071
    },
    "key": "Strawberry",
    "rotation": {
@@ -493,14 +471,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 12.29
+   "angle": -0.23
   },
   {
    "id": 25,
    "parent": 0,
    "position": {
-    "x": -0.258,
-    "y": 6.8456
+    "x": -0.351,
+    "y": 6.8633
    },
    "key": "Strawberry",
    "rotation": {
@@ -515,14 +493,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 24.95
+   "angle": 26.73
   },
   {
-   "id": 26,
+   "id": 27,
    "parent": 0,
    "position": {
-    "x": 1.7205,
-    "y": 7.086
+    "x": 2.257,
+    "y": 6.8273
    },
    "key": "Strawberry",
    "rotation": {
@@ -537,7 +515,7 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -82.75
+   "angle": 8.25
   }
  ],
  "obstacles": [

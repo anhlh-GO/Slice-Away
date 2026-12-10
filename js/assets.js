@@ -80,10 +80,19 @@ export function geometry(id) {
 // ---------- materials ----------
 const C = (c, f = 1) => new THREE.Color().setRGB(Math.min(1, c[0] * f), Math.min(1, c[1] * f), Math.min(1, c[2] * f), THREE.SRGBColorSpace);
 
+// materials the export lost their colour on (white, no map). Mango and the eggplant body are UV-mapped onto the fruit
+// atlas like the other fruits; the beet's UVs land on a white patch, so it gets a flat beet red.
+const ATLAS = { map: '_T_Fruits_Texture_Atlas_RuntimePreserved', mapKey: '_AlbedoMap', tile: [1, 1, 0, 0] };
+const MAT_FIX = {
+  M_Obj_Mango: ATLAS,
+  M_Obj_Eggplant: ATLAS,
+  M_Obj_Beet: { color: [0.55, 0.07, 0.24, 1] },
+};
 export function material(name, opts = {}) {
   const key = name + (opts.tint ? '|' + opts.tint : '');
   if (A.mat.has(key)) return A.mat.get(key);
-  const d = A.db.materials[name] || { color: [0.8, 0.8, 0.8, 1] };
+  const d0 = A.db.materials[name] || { color: [0.8, 0.8, 0.8, 1] };
+  const d = MAT_FIX[name] ? { ...d0, ...MAT_FIX[name] } : d0;
   let m;
   const sh = d.shader || '';
   if (sh.includes('Fragile Ice')) {

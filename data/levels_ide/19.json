@@ -81,8 +81,8 @@
    "id": 4,
    "parent": 0,
    "position": {
-    "x": 2.5671,
-    "y": 3.1234
+    "x": 2.5682,
+    "y": 3.1219
    },
    "key": "Pomegranete",
    "rotation": {
@@ -97,14 +97,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -2.01
+   "angle": -2.17
   },
   {
    "id": 5,
    "parent": 0,
    "position": {
-    "x": -0.0369,
-    "y": 3.5752
+    "x": -0.0386,
+    "y": 3.5747
    },
    "key": "Pomegranete",
    "rotation": {
@@ -119,14 +119,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 14.92
+   "angle": 14.94
   },
   {
    "id": 6,
    "parent": 0,
    "position": {
-    "x": -2.9064,
-    "y": 6.4214
+    "x": -2.8968,
+    "y": 6.426
    },
    "key": "Kiwi",
    "rotation": {
@@ -141,14 +141,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -6.09
+   "angle": -8.1
   },
   {
    "id": 7,
    "parent": 0,
    "position": {
-    "x": -1.423,
-    "y": 6.0957
+    "x": -1.4185,
+    "y": 6.0889
    },
    "key": "Kiwi",
    "rotation": {
@@ -163,14 +163,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -37.01
+   "angle": -37.36
   },
   {
    "id": 8,
    "parent": 0,
    "position": {
-    "x": -1.1551,
-    "y": 5.3709
+    "x": -1.1555,
+    "y": 5.3237
    },
    "key": "Kiwi",
    "rotation": {
@@ -185,14 +185,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -2.73
+   "angle": -2.6
   },
   {
    "id": 9,
    "parent": 0,
    "position": {
-    "x": 0.0205,
-    "y": 6.515
+    "x": 0.1303,
+    "y": 6.5136
    },
    "key": "Kiwi",
    "rotation": {
@@ -207,14 +207,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -18.41
+   "angle": -30.94
   },
   {
    "id": 10,
    "parent": 0,
    "position": {
-    "x": 0.6972,
-    "y": 6.3832
+    "x": 0.8294,
+    "y": 6.2374
    },
    "key": "Kiwi",
    "rotation": {
@@ -229,14 +229,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -25.85
+   "angle": -51.83
   },
   {
    "id": 11,
    "parent": 0,
    "position": {
-    "x": 1.1437,
-    "y": 5.4499
+    "x": 1.7011,
+    "y": 3.7177
    },
    "key": "Kiwi",
    "rotation": {
@@ -251,14 +251,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 12.38
+   "angle": -122.44
   },
   {
    "id": 12,
    "parent": 0,
    "position": {
-    "x": 2.0886,
-    "y": 6.5427
+    "x": 1.8996,
+    "y": 6.5085
    },
    "key": "Kiwi",
    "rotation": {
@@ -273,14 +273,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 0.8
+   "angle": -21.15
   },
   {
    "id": 13,
    "parent": 0,
    "position": {
-    "x": 2.86,
-    "y": 6.4768
+    "x": 2.6826,
+    "y": 6.5087
    },
    "key": "Kiwi",
    "rotation": {
@@ -295,14 +295,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -40.03
+   "angle": -21.99
   },
   {
    "id": 15,
    "parent": 0,
    "position": {
-    "x": -2.0928,
-    "y": 6.4378
+    "x": -2.1049,
+    "y": 6.4366
    },
    "key": "Kiwi",
    "rotation": {
@@ -317,14 +317,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 83.65
+   "angle": 83.99
   },
   {
    "id": 16,
    "parent": 0,
    "position": {
-    "x": -0.7156,
-    "y": 6.2606
+    "x": -0.7085,
+    "y": 6.2734
    },
    "key": "Kiwi",
    "rotation": {
@@ -339,14 +339,36 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -1.93
+   "angle": -3.02
+  },
+  {
+   "id": 18,
+   "parent": 0,
+   "position": {
+    "x": 0.7827,
+    "y": 6.9739
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 1.05,
+    "y": 1.05,
+    "z": 1.05
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 23.79
   },
   {
    "id": 19,
    "parent": 0,
    "position": {
-    "x": 1.4002,
-    "y": 6.2543
+    "x": 1.1053,
+    "y": 5.5416
    },
    "key": "Kiwi",
    "rotation": {
@@ -361,14 +383,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -33.93
+   "angle": 58.53
   },
   {
    "id": 24,
    "parent": 0,
    "position": {
-    "x": -1.2214,
-    "y": 6.8154
+    "x": -1.1041,
+    "y": 6.8641
    },
    "key": "Kiwi",
    "rotation": {
@@ -383,7 +405,7 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 73.72
+   "angle": -11.64
   }
  ],
  "obstacles": [
