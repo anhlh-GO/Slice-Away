@@ -105,15 +105,15 @@
  },
  "9": {
   "name": "Tomato Ring",
-  "items": 22,
+  "items": 24,
   "obstacles": 2,
-  "idea": "CURVE + KEY. A big ring packed with tomatoes and apples on top of a huge melon that sits on its 0.7 mouth. Cut the melon and the pile pours; only pieces get out, onto a seesaw that tips them to either side.",
+  "idea": "CURVE + KEY. A big ring packed with tomatoes and apples on top of a huge melon wedged in its wide mouth. Cut the melon and the pile pours; only pieces get out, onto a motor plank that rocks by itself and tips them to either side.",
   "bot": {
    "won": true,
-   "used": 24,
+   "used": 16,
    "final": null,
-   "wins": 4,
-   "runs": 4
+   "wins": 6,
+   "runs": 6
   }
  },
  "10": {

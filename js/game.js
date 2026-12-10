@@ -486,7 +486,7 @@ export class Game {
     const kind = o.id === 2 ? 'seesaw' : o.id === 3 ? 'rotator' : o.id === 24 ? 'spawner' : o.id === 1 ? 'cube' : 'free';
     const moving = (this.level.routes || []).length > 0 || o.spin;
     let type = 'static';
-    if (kind === 'seesaw') type = 'dynamic';
+    if (kind === 'seesaw') type = o.rock ? 'kinematic' : 'dynamic';
     else if (kind === 'rotator' || o.spin || moving) type = 'kinematic';
     const body = this.world.createBody({ type, position: V(bx, by), angle: ang });
     const ob = { o, kind, body, poly, ang0: ang, origin: [bx, by] };
@@ -497,7 +497,10 @@ export class Game {
     for (const t of tris) {
       try { body.createFixture(pl.Polygon(t.map(a => V(a[0], a[1]))), { density: 1, friction: 0.3, restitution: 0.3 }); } catch (e) { }
     }
-    if (kind === 'seesaw') {
+    if (kind === 'seesaw' && o.rock) {
+      // auto-rocking plank: tilts amp degrees each way around its hub, period seconds per full rock
+      ob.rock = { amp: (o.rock.amp || 18) * DEG, w: 2 * Math.PI / (o.rock.period || 4), ph: (o.rock.phase || 0) * DEG };
+    } else if (kind === 'seesaw') {
       const area = Math.abs(polyArea(poly));
       const mass = o.mass > 0 ? o.mass / 80 : area * 3;
       const md = { mass: 0, center: V(0, 0), I: 0 }; body.getMassData(md);
@@ -689,6 +692,10 @@ export class Game {
   }
 
   updateMovers(dt) {
+    for (const ob of this.obstacles) if (ob.rock) {
+      const r = ob.rock, t = this.time + dt;
+      ob.body.setAngularVelocity((r.amp * Math.sin(r.w * t + r.ph) + ob.ang0 - ob.body.getAngle()) / dt);
+    }
     for (const mv of this.movers) {
       mv.t += dt;
       for (const it of mv.list) {
