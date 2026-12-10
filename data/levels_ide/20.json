@@ -1,1 +1,636 @@
-{"name": "20 Glass Tower", "tag": 0, "tutorialKey": "", "moveCount": 30, "passPercent": 1, "killDroppedPieces": true, "basket": {"x": 0, "y": -3.5}, "parents": [], "spawns": [{"id": 1, "parent": 0, "position": {"x": -0.5, "y": 0.13}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 2, "parent": 0, "position": {"x": 0.5, "y": 0.13}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 3, "parent": 0, "position": {"x": -0.5, "y": 1.1}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 4, "parent": 0, "position": {"x": 0.5, "y": 1.1}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 5, "parent": 0, "position": {"x": 0, "y": 1.79}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 3, "y": 0.38, "z": 0.9}, "itemGroup": 0, "color": 1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 6, "parent": 0, "position": {"x": -0.5, "y": 2.49}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 7, "parent": 0, "position": {"x": 0.5, "y": 2.49}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 8, "parent": 0, "position": {"x": -0.5, "y": 3.46}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 9, "parent": 0, "position": {"x": 0.5, "y": 3.46}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 10, "parent": 0, "position": {"x": 0, "y": 4.15}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 3, "y": 0.38, "z": 0.9}, "itemGroup": 0, "color": 2, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 11, "parent": 0, "position": {"x": -0.5, "y": 4.85}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 12, "parent": 0, "position": {"x": 0.5, "y": 4.85}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 13, "parent": 0, "position": {"x": -0.5, "y": 5.82}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 14, "parent": 0, "position": {"x": 0.5, "y": 5.82}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 0.95, "y": 0.95, "z": 0.95}, "itemGroup": 3, "color": -1, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 15, "parent": 0, "position": {"x": 0, "y": 6.51}, "key": "Box", "rotation": {"x": 0, "y": 0, "z": 0}, "scale": {"x": 3, "y": 0.38, "z": 0.9}, "itemGroup": 0, "color": 3, "snap": true, "freezeRotX": true, "freezeRotY": true}, {"id": 16, "parent": 0, "position": {"x": -0.9188, "y": 7.0482}, "key": "Tomato", "rotation": {"x": -13.201, "y": 27.129, "z": -5.624}, "scale": {"x": 0.85, "y": 0.85, "z": 0.85}, "itemGroup": 0, "color": -1, "angle": -9.55}, {"id": 17, "parent": 0, "position": {"x": 0.0309, "y": 7.0481}, "key": "Tomato", "rotation": {"x": -13.201, "y": 27.129, "z": -5.624}, "scale": {"x": 0.85, "y": 0.85, "z": 0.85}, "itemGroup": 0, "color": -1, "angle": -9.57}, {"id": 18, "parent": 0, "position": {"x": 1.0132, "y": 7.0486}, "key": "Tomato", "rotation": {"x": -13.201, "y": 27.129, "z": -5.624}, "scale": {"x": 0.85, "y": 0.85, "z": 0.85}, "itemGroup": 0, "color": -1, "angle": -10.15}, {"id": 19, "parent": 0, "position": {"x": 0.0199, "y": 7.8436}, "key": "Tomato", "rotation": {"x": -13.201, "y": 27.129, "z": -5.624}, "scale": {"x": 0.85, "y": 0.85, "z": 0.85}, "itemGroup": 0, "color": -1, "angle": -6.15}], "obstacles": [{"id": 10, "type": 0, "form": 1, "parent": 0, "position": {"x": 0, "y": -0.65}, "rotation": {"x": 0, "y": 0, "z": 0}, "pivot": {"x": 0, "y": 0}, "scale": {"x": 1, "y": 1, "z": 0.2}, "speed": 32, "mass": 0, "spin": 0, "shape": [{"x": -0.25, "y": -0.3}, {"x": 0.25, "y": -0.3}, {"x": 0.25, "y": 0.3}, {"x": -0.25, "y": 0.3}]}, {"id": 10, "type": 0, "form": 1, "parent": 0, "position": {"x": -2.3867, "y": -1.35}, "rotation": {"x": 0, "y": 0, "z": 0}, "pivot": {"x": 0, "y": 0}, "scale": {"x": 1, "y": 1, "z": 0.2}, "speed": 32, "mass": 0, "spin": 0, "shape": [{"x": -0.8333, "y": 0.4}, {"x": 1.6667, "y": 0.4}, {"x": -0.8333, "y": -0.8}]}, {"id": 10, "type": 0, "form": 1, "parent": 0, "position": {"x": 2.3867, "y": -1.35}, "rotation": {"x": 0, "y": 0, "z": 0}, "pivot": {"x": 0, "y": 0}, "scale": {"x": 1, "y": 1, "z": 0.2}, "speed": 32, "mass": 0, "spin": 0, "shape": [{"x": 0.8333, "y": 0.4}, {"x": -1.6667, "y": 0.4}, {"x": 0.8333, "y": -0.8}]}], "routes": [], "design": {"idea": "A tower of snapped glass cubes on a post, a wooden plank as every third floor. Glass shatters, but the planks fall as long pieces onto two wedges with a 1.0 gap.", "theme": "fruit", "plan": {}, "measured": {"items": 19, "keys": 0, "stuck": 0, "obstacles": 3, "target": null, "kMin": null, "halvings": 0}, "bot": {"runs": 4, "wins": 4, "usedAll": [9, 8, 11, 11], "final": 1}, "bake": {"burst": 0.42, "leak": 0, "lost": 0, "high": 1}}}
+{
+ "name": "20 Glass Pillars",
+ "tag": 0,
+ "tutorialKey": "",
+ "moveCount": 30,
+ "passPercent": 1,
+ "killDroppedPieces": true,
+ "basket": {
+  "x": 0,
+  "y": -3.5
+ },
+ "parents": [],
+ "spawns": [
+  {
+   "id": 1,
+   "parent": 0,
+   "position": {
+    "x": -2.12,
+    "y": 0.55
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 2,
+   "parent": 0,
+   "position": {
+    "x": -2.12,
+    "y": 1.65
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 3,
+   "parent": 0,
+   "position": {
+    "x": -2.12,
+    "y": 2.75
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 4,
+   "parent": 0,
+   "position": {
+    "x": -2.12,
+    "y": 3.85
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 5,
+   "parent": 0,
+   "position": {
+    "x": -2.12,
+    "y": 4.95
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 6,
+   "parent": 0,
+   "position": {
+    "x": 2.12,
+    "y": 0.55
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 7,
+   "parent": 0,
+   "position": {
+    "x": 2.12,
+    "y": 1.65
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 8,
+   "parent": 0,
+   "position": {
+    "x": 2.12,
+    "y": 2.75
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 9,
+   "parent": 0,
+   "position": {
+    "x": 2.12,
+    "y": 3.85
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 10,
+   "parent": 0,
+   "position": {
+    "x": 2.12,
+    "y": 4.95
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 11,
+   "parent": 0,
+   "position": {
+    "x": 0,
+    "y": 5.75
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 6.42,
+    "y": 0.5,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 12,
+   "parent": 0,
+   "position": {
+    "x": -1.5633,
+    "y": 7.0766
+   },
+   "key": "Melon",
+   "rotation": {
+    "x": 29.664,
+    "y": -7.453,
+    "z": 49.03
+   },
+   "scale": {
+    "x": 1.3,
+    "y": 1.3,
+    "z": 1.3
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 5.28
+  },
+  {
+   "id": 13,
+   "parent": 0,
+   "position": {
+    "x": 1.2367,
+    "y": 7.0766
+   },
+   "key": "Melon",
+   "rotation": {
+    "x": 29.664,
+    "y": -7.453,
+    "z": 49.03
+   },
+   "scale": {
+    "x": 1.3,
+    "y": 1.3,
+    "z": 1.3
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 5.28
+  },
+  {
+   "id": 14,
+   "parent": 0,
+   "position": {
+    "x": -0.9344,
+    "y": 0.9092
+   },
+   "key": "Lemon",
+   "rotation": {
+    "x": 107.562,
+    "y": -42.821,
+    "z": -59.101
+   },
+   "scale": {
+    "x": 1.2,
+    "y": 1.2,
+    "z": 1.2
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 7.43
+  },
+  {
+   "id": 15,
+   "parent": 0,
+   "position": {
+    "x": 0.0105,
+    "y": 0.6921
+   },
+   "key": "Lemon",
+   "rotation": {
+    "x": 107.562,
+    "y": -42.821,
+    "z": -59.101
+   },
+   "scale": {
+    "x": 1.2,
+    "y": 1.2,
+    "z": 1.2
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 0.91
+  },
+  {
+   "id": 16,
+   "parent": 0,
+   "position": {
+    "x": 0.8365,
+    "y": 0.9095
+   },
+   "key": "Lemon",
+   "rotation": {
+    "x": 107.562,
+    "y": -42.821,
+    "z": -59.101
+   },
+   "scale": {
+    "x": 1.2,
+    "y": 1.2,
+    "z": 1.2
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 7.44
+  },
+  {
+   "id": 17,
+   "parent": 0,
+   "position": {
+    "x": -0.8363,
+    "y": 1.7123
+   },
+   "key": "Lemon",
+   "rotation": {
+    "x": 107.562,
+    "y": -42.821,
+    "z": -59.101
+   },
+   "scale": {
+    "x": 1.2,
+    "y": 1.2,
+    "z": 1.2
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 6.92
+  },
+  {
+   "id": 18,
+   "parent": 0,
+   "position": {
+    "x": 0.1135,
+    "y": 1.4888
+   },
+   "key": "Lemon",
+   "rotation": {
+    "x": 107.562,
+    "y": -42.821,
+    "z": -59.101
+   },
+   "scale": {
+    "x": 1.2,
+    "y": 1.2,
+    "z": 1.2
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 0.91
+  },
+  {
+   "id": 19,
+   "parent": 0,
+   "position": {
+    "x": 0.9899,
+    "y": 1.7191
+   },
+   "key": "Lemon",
+   "rotation": {
+    "x": 107.562,
+    "y": -42.821,
+    "z": -59.101
+   },
+   "scale": {
+    "x": 1.2,
+    "y": 1.2,
+    "z": 1.2
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -0.96
+  },
+  {
+   "id": 20,
+   "parent": 0,
+   "position": {
+    "x": -0.8878,
+    "y": 2.5167
+   },
+   "key": "Lemon",
+   "rotation": {
+    "x": 107.562,
+    "y": -42.821,
+    "z": -59.101
+   },
+   "scale": {
+    "x": 1.2,
+    "y": 1.2,
+    "z": 1.2
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 6.67
+  },
+  {
+   "id": 21,
+   "parent": 0,
+   "position": {
+    "x": 0.0734,
+    "y": 2.3023
+   },
+   "key": "Lemon",
+   "rotation": {
+    "x": 107.562,
+    "y": -42.821,
+    "z": -59.101
+   },
+   "scale": {
+    "x": 1.2,
+    "y": 1.2,
+    "z": 1.2
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 0.93
+  },
+  {
+   "id": 22,
+   "parent": 0,
+   "position": {
+    "x": 1.139,
+    "y": 2.5091
+   },
+   "key": "Lemon",
+   "rotation": {
+    "x": 107.562,
+    "y": -42.821,
+    "z": -59.101
+   },
+   "scale": {
+    "x": 1.2,
+    "y": 1.2,
+    "z": 1.2
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -1
+  },
+  {
+   "id": 23,
+   "parent": 0,
+   "position": {
+    "x": 0.5114,
+    "y": 3.0268
+   },
+   "key": "Lemon",
+   "rotation": {
+    "x": 107.562,
+    "y": -42.821,
+    "z": -59.101
+   },
+   "scale": {
+    "x": 1.2,
+    "y": 1.2,
+    "z": 1.2
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -13.04
+  }
+ ],
+ "obstacles": [
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": -0.7,
+    "y": 0.2
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -0.35,
+     "y": -0.3
+    },
+    {
+     "x": 0.35,
+     "y": -0.3
+    },
+    {
+     "x": 0.35,
+     "y": 0.3
+    },
+    {
+     "x": -0.35,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 0.7,
+    "y": 0.2
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -0.35,
+     "y": -0.3
+    },
+    {
+     "x": 0.35,
+     "y": -0.3
+    },
+    {
+     "x": 0.35,
+     "y": 0.3
+    },
+    {
+     "x": -0.35,
+     "y": 0.3
+    }
+   ]
+  }
+ ],
+ "routes": []
+}
