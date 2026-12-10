@@ -80,28 +80,6 @@
    "angle": 0.41
   },
   {
-   "id": 4,
-   "parent": 0,
-   "position": {
-    "x": -2.6127,
-    "y": 7.0237
-   },
-   "key": "Capsule",
-   "rotation": {
-    "x": 0,
-    "y": 0,
-    "z": 85
-   },
-   "scale": {
-    "x": 1.1,
-    "y": 1.1,
-    "z": 1.1
-   },
-   "itemGroup": 0,
-   "color": 0,
-   "angle": 0.04
-  },
-  {
    "id": 5,
    "parent": 0,
    "position": {
@@ -129,8 +107,8 @@
    "id": 6,
    "parent": 0,
    "position": {
-    "x": 0.0324,
-    "y": 5.1097
+    "x": 0.1657,
+    "y": 5.1185
    },
    "key": "Capsule",
    "rotation": {
@@ -145,14 +123,14 @@
    },
    "itemGroup": 0,
    "color": 1,
-   "angle": -0.73
+   "angle": -0.24
   },
   {
    "id": 7,
    "parent": 0,
    "position": {
-    "x": 1.223,
-    "y": 5.1901
+    "x": 2.1736,
+    "y": 6.2167
    },
    "key": "Capsule",
    "rotation": {
@@ -167,14 +145,14 @@
    },
    "itemGroup": 0,
    "color": 1,
-   "angle": -2.66
+   "angle": 0.14
   },
   {
    "id": 8,
    "parent": 0,
    "position": {
-    "x": 2.5808,
-    "y": 5.3222
+    "x": 2.5832,
+    "y": 5.32
    },
    "key": "Capsule",
    "rotation": {
@@ -189,7 +167,7 @@
    },
    "itemGroup": 0,
    "color": 1,
-   "angle": -0.05
+   "angle": -0.22
   },
   {
    "id": 9,
@@ -219,8 +197,8 @@
    "id": 10,
    "parent": 0,
    "position": {
-    "x": -0.0764,
-    "y": 3.4273
+    "x": -0.1653,
+    "y": 3.4185
    },
    "key": "Capsule",
    "rotation": {
@@ -235,14 +213,14 @@
    },
    "itemGroup": 0,
    "color": 2,
-   "angle": 3.14
+   "angle": 0.24
   },
   {
    "id": 11,
    "parent": 0,
    "position": {
-    "x": -1.2573,
-    "y": 3.5231
+    "x": -2.3961,
+    "y": 4.5373
    },
    "key": "Capsule",
    "rotation": {
@@ -257,14 +235,14 @@
    },
    "itemGroup": 0,
    "color": 2,
-   "angle": 7.29
+   "angle": 0.56
   },
   {
    "id": 12,
    "parent": 0,
    "position": {
-    "x": -2.5958,
-    "y": 3.6244
+    "x": -2.5895,
+    "y": 3.6205
    },
    "key": "Capsule",
    "rotation": {
@@ -279,7 +257,7 @@
    },
    "itemGroup": 0,
    "color": 2,
-   "angle": 0.12
+   "angle": 0.24
   },
   {
    "id": 13,
@@ -309,8 +287,8 @@
    "id": 14,
    "parent": 0,
    "position": {
-    "x": 0.0274,
-    "y": 1.7161
+    "x": 0.1657,
+    "y": 1.7185
    },
    "key": "Capsule",
    "rotation": {
@@ -325,14 +303,14 @@
    },
    "itemGroup": 0,
    "color": 3,
-   "angle": -1.8
+   "angle": -0.24
   },
   {
    "id": 15,
    "parent": 0,
    "position": {
-    "x": 1.2217,
-    "y": 1.7939
+    "x": 2.1736,
+    "y": 2.8167
    },
    "key": "Capsule",
    "rotation": {
@@ -347,14 +325,14 @@
    },
    "itemGroup": 0,
    "color": 3,
-   "angle": -2.26
+   "angle": 0.14
   },
   {
    "id": 16,
    "parent": 0,
    "position": {
-    "x": 2.5808,
-    "y": 1.9222
+    "x": 2.5832,
+    "y": 1.92
    },
    "key": "Capsule",
    "rotation": {
@@ -369,7 +347,7 @@
    },
    "itemGroup": 0,
    "color": 3,
-   "angle": -0.05
+   "angle": -0.22
   }
  ],
  "obstacles": [
@@ -416,7 +394,8 @@
      "x": -2.4,
      "y": -0.075
     }
-   ]
+   ],
+   "_rev": true
   },
   {
    "id": 10,
@@ -461,7 +440,8 @@
      "x": -2.4,
      "y": -0.475
     }
-   ]
+   ],
+   "_rev": true
   },
   {
    "id": 10,
@@ -506,7 +486,8 @@
      "x": -2.4,
      "y": -0.075
     }
-   ]
+   ],
+   "_rev": true
   },
   {
    "id": 10,
@@ -551,7 +532,8 @@
      "x": -2.4,
      "y": -0.475
     }
-   ]
+   ],
+   "_rev": true
   }
  ],
  "routes": []

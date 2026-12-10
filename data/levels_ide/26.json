@@ -15,8 +15,8 @@
    "id": 1,
    "parent": 0,
    "position": {
-    "x": -0.9763,
-    "y": 5.1237
+    "x": -0.9762,
+    "y": 5.1239
    },
    "key": "Mango",
    "rotation": {
@@ -31,14 +31,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 13.81
+   "angle": 13.8
   },
   {
    "id": 2,
    "parent": 0,
    "position": {
-    "x": 1.0285,
-    "y": 5.1372
+    "x": 1.0286,
+    "y": 5.1373
    },
    "key": "Mango",
    "rotation": {
@@ -53,14 +53,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 8.97
+   "angle": 8.99
   },
   {
    "id": 3,
    "parent": 0,
    "position": {
-    "x": -2.6055,
-    "y": 5.4394
+    "x": -2.6063,
+    "y": 5.4392
    },
    "key": "Mango",
    "rotation": {
@@ -75,14 +75,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 33.66
+   "angle": 33.88
   },
   {
    "id": 4,
    "parent": 0,
    "position": {
-    "x": 0.0301,
-    "y": 5.9764
+    "x": 0.03,
+    "y": 5.9765
    },
    "key": "Mango",
    "rotation": {
@@ -97,14 +97,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -3.5
+   "angle": -3.38
   },
   {
    "id": 5,
    "parent": 0,
    "position": {
-    "x": 2.5588,
-    "y": 5.4686
+    "x": 2.5587,
+    "y": 5.4688
    },
    "key": "Mango",
    "rotation": {
@@ -119,14 +119,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -30.76
+   "angle": -30.79
   },
   {
    "id": 6,
    "parent": 0,
    "position": {
-    "x": -2.8479,
-    "y": 6.5378
+    "x": -2.8491,
+    "y": 6.5376
    },
    "key": "Kiwi",
    "rotation": {
@@ -141,14 +141,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -8.14
+   "angle": -7.89
   },
   {
    "id": 7,
    "parent": 0,
    "position": {
-    "x": -1.8368,
-    "y": 6.3447
+    "x": -1.8388,
+    "y": 6.347
    },
    "key": "Kiwi",
    "rotation": {
@@ -163,14 +163,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -3.14
+   "angle": -2.76
   },
   {
    "id": 8,
    "parent": 0,
    "position": {
-    "x": -1.043,
-    "y": 6.2602
+    "x": -1.0437,
+    "y": 6.2607
    },
    "key": "Kiwi",
    "rotation": {
@@ -185,14 +185,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 16.57
+   "angle": 16.55
   },
   {
    "id": 9,
    "parent": 0,
    "position": {
-    "x": -0.3904,
-    "y": 6.9171
+    "x": -0.391,
+    "y": 6.9169
    },
    "key": "Kiwi",
    "rotation": {
@@ -207,14 +207,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -52.06
+   "angle": -52.28
   },
   {
    "id": 10,
    "parent": 0,
    "position": {
     "x": 1.07,
-    "y": 6.2878
+    "y": 6.2889
    },
    "key": "Kiwi",
    "rotation": {
@@ -229,14 +229,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 21.23
+   "angle": 21.39
   },
   {
    "id": 11,
    "parent": 0,
    "position": {
-    "x": 1.9553,
-    "y": 6.3276
+    "x": 1.9563,
+    "y": 6.329
    },
    "key": "Kiwi",
    "rotation": {
@@ -251,14 +251,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -35.59
+   "angle": -35.84
   },
   {
    "id": 12,
    "parent": 0,
    "position": {
     "x": 2.8347,
-    "y": 6.5353
+    "y": 6.5354
    },
    "key": "Kiwi",
    "rotation": {
@@ -273,124 +273,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 17.73
-  },
-  {
-   "id": 13,
-   "parent": 0,
-   "position": {
-    "x": -2.8595,
-    "y": 7.5908
-   },
-   "key": "Kiwi",
-   "rotation": {
-    "x": 2.634,
-    "y": 10.108,
-    "z": -15.091
-   },
-   "scale": {
-    "x": 1.2,
-    "y": 1.2,
-    "z": 1.2
-   },
-   "itemGroup": 0,
-   "color": -1,
-   "angle": -5.99
-  },
-  {
-   "id": 14,
-   "parent": 0,
-   "position": {
-    "x": -2.1838,
-    "y": 7.2046
-   },
-   "key": "Kiwi",
-   "rotation": {
-    "x": 2.634,
-    "y": 10.108,
-    "z": -15.091
-   },
-   "scale": {
-    "x": 1.2,
-    "y": 1.2,
-    "z": 1.2
-   },
-   "itemGroup": 0,
-   "color": -1,
-   "angle": 5.3
-  },
-  {
-   "id": 15,
-   "parent": 0,
-   "position": {
-    "x": -1.406,
-    "y": 7.1174
-   },
-   "key": "Kiwi",
-   "rotation": {
-    "x": 2.634,
-    "y": 10.108,
-    "z": -15.091
-   },
-   "scale": {
-    "x": 1.2,
-    "y": 1.2,
-    "z": 1.2
-   },
-   "itemGroup": 0,
-   "color": -1,
-   "angle": 41.08
-  },
-  {
-   "id": 16,
-   "parent": 0,
-   "position": {
-    "x": 0.191,
-    "y": 7.6831
-   },
-   "key": "Kiwi",
-   "rotation": {
-    "x": 2.634,
-    "y": 10.108,
-    "z": -15.091
-   },
-   "scale": {
-    "x": 1.2,
-    "y": 1.2,
-    "z": 1.2
-   },
-   "itemGroup": 0,
-   "color": -1,
-   "angle": -30.52
-  },
-  {
-   "id": 17,
-   "parent": 0,
-   "position": {
-    "x": 0.5682,
-    "y": 7.0057
-   },
-   "key": "Kiwi",
-   "rotation": {
-    "x": 2.634,
-    "y": 10.108,
-    "z": -15.091
-   },
-   "scale": {
-    "x": 1.2,
-    "y": 1.2,
-    "z": 1.2
-   },
-   "itemGroup": 0,
-   "color": -1,
-   "angle": -22.11
+   "angle": 17.71
   },
   {
    "id": 18,
    "parent": 0,
    "position": {
     "x": 1.5919,
-    "y": 7.0321
+    "y": 7.0343
    },
    "key": "Kiwi",
    "rotation": {
@@ -405,73 +295,7 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -49.93
-  },
-  {
-   "id": 19,
-   "parent": 0,
-   "position": {
-    "x": 2.4412,
-    "y": 7.3844
-   },
-   "key": "Kiwi",
-   "rotation": {
-    "x": 2.634,
-    "y": 10.108,
-    "z": -15.091
-   },
-   "scale": {
-    "x": 1.2,
-    "y": 1.2,
-    "z": 1.2
-   },
-   "itemGroup": 0,
-   "color": -1,
-   "angle": -4.14
-  },
-  {
-   "id": 20,
-   "parent": 0,
-   "position": {
-    "x": -0.8614,
-    "y": 7.6776
-   },
-   "key": "Kiwi",
-   "rotation": {
-    "x": 2.634,
-    "y": 10.108,
-    "z": -15.091
-   },
-   "scale": {
-    "x": 1.2,
-    "y": 1.2,
-    "z": 1.2
-   },
-   "itemGroup": 0,
-   "color": -1,
-   "angle": 33.77
-  },
-  {
-   "id": 21,
-   "parent": 0,
-   "position": {
-    "x": 1.6933,
-    "y": 7.8085
-   },
-   "key": "Kiwi",
-   "rotation": {
-    "x": 2.634,
-    "y": 10.108,
-    "z": -15.091
-   },
-   "scale": {
-    "x": 1.2,
-    "y": 1.2,
-    "z": 1.2
-   },
-   "itemGroup": 0,
-   "color": -1,
-   "angle": -85.39
+   "angle": -49.7
   }
  ],
  "obstacles": [

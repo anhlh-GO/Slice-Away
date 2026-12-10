@@ -32,7 +32,7 @@
   "idea": "A pyramid of ten big oranges on a hexagon between two wall triangles. The gaps beside the hexagon are 1.15, the oranges 1.3: one cut each.",
   "bot": {
    "won": true,
-   "used": 14,
+   "used": 15,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -40,22 +40,9 @@
  },
  "4": {
   "name": "Coconut Neck",
-  "items": 36,
+  "items": 18,
   "obstacles": 4,
   "idea": "A deep funnel of two big wall triangles, its 1.5 neck plugged by two coconuts; above them a heap of apples up past the screen. Cut the coconuts and the apples pour.",
-  "bot": {
-   "won": true,
-   "used": 18,
-   "final": null,
-   "wins": 3,
-   "runs": 3
-  }
- },
- "5": {
-  "name": "Banana Crown",
-  "items": 19,
-  "obstacles": 2,
-  "idea": "SNAP + CURVE. A crown of snapped bananas hangs over a round bowl. In the bowl, mandarins wait behind a big mango lying across the 1.1 mouth.",
   "bot": {
    "won": true,
    "used": 15,
@@ -64,27 +51,40 @@
    "runs": 3
   }
  },
+ "5": {
+  "name": "Banana Stack",
+  "items": 10,
+  "obstacles": 3,
+  "idea": "SNAP + CURVE. A stack of snapped bananas stands on a block over a round bowl; cut them and the pieces drop into the bowl, where mandarins wait behind a big mango lying across the 1.1 mouth.",
+  "bot": {
+   "won": true,
+   "used": 10,
+   "final": null,
+   "wins": 3,
+   "runs": 3
+  }
+ },
  "6": {
   "name": "Hexagon Rain",
-  "items": 28,
+  "items": 24,
   "obstacles": 7,
   "idea": "Strawberries and tomatoes rain onto two rows of big hexagons with 1.1 gaps. Strawberries pass; the tomatoes are wider and stick.",
   "bot": {
    "won": true,
-   "used": 18,
+   "used": 15,
    "final": null,
-   "wins": 4,
-   "runs": 4
+   "wins": 3,
+   "runs": 3
   }
  },
  "7": {
   "name": "Twin Chutes",
-  "items": 28,
+  "items": 13,
   "obstacles": 4,
   "idea": "A thick central block makes two chutes. In each, two big melons sit on a 1.1 exit with a heap of apples on top.",
   "bot": {
    "won": true,
-   "used": 21,
+   "used": 19,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -92,12 +92,12 @@
  },
  "8": {
   "name": "Ball Tower",
-  "items": 161,
+  "items": 84,
   "obstacles": 8,
   "idea": "A tall tube of thick walls full of balls, a coconut wedged at its 1.2 foot. Outside, two short columns of oranges stand on wall shelves.",
   "bot": {
    "won": true,
-   "used": 21,
+   "used": 19,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -110,7 +110,7 @@
   "idea": "CURVE. A big ring with a 0.9 gap at the bottom holds a melon and a circle of tomatoes; under it two hexagons split what falls.",
   "bot": {
    "won": true,
-   "used": 22,
+   "used": 20,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -118,61 +118,9 @@
  },
  "10": {
   "name": "Smiley Gate",
-  "items": 327,
-  "obstacles": 5,
-  "idea": "Two wall triangles and a gate of three snapped smileys hold up a deep pit of balls. Every ball pours once a smiley is gone; the halves meet three hexagons.",
-  "bot": {
-   "won": true,
-   "used": 20,
-   "final": null,
-   "wins": 3,
-   "runs": 3
-  }
- },
- "11": {
-  "name": "Glass Pedestal",
-  "items": 24,
-  "obstacles": 3,
-  "idea": "GLASS. Three big melons and a heap of apples rest on a block of snapped glass cubes standing on a hexagon. Glass breaks at a touch; then the melons meet two wall triangles with 1.4 gaps.",
-  "bot": {
-   "won": true,
-   "used": 12,
-   "final": null,
-   "wins": 3,
-   "runs": 3
-  }
- },
- "12": {
-  "name": "Glass Checker",
-  "items": 42,
-  "obstacles": 3,
-  "idea": "A snapped checkerboard of glass cubes and tomatoes on three square blocks. Each piece hangs on the one under it.",
-  "bot": {
-   "won": true,
-   "used": 13,
-   "final": null,
-   "wins": 3,
-   "runs": 3
-  }
- },
- "13": {
-  "name": "Hex Lattice",
-  "items": 37,
+  "items": 183,
   "obstacles": 8,
-  "idea": "A lattice of big hexagons, a big orange caught in every cell; a heap of mandarins on top falls through once the oranges are cut.",
-  "bot": {
-   "won": true,
-   "used": 18,
-   "final": null,
-   "wins": 3,
-   "runs": 3
-  }
- },
- "14": {
-  "name": "Log Cross",
-  "items": 30,
-  "obstacles": 2,
-  "idea": "Two thick striped logs cross in an X inside a funnel of wall triangles, a heap of peaches on top. Cut the logs where they jam.",
+  "idea": "Two wall triangles and a gate of three snapped smileys hold up a deep pit of balls. Every ball pours once a smiley is gone; the halves meet three hexagons.",
   "bot": {
    "won": true,
    "used": 21,
@@ -181,9 +129,61 @@
    "runs": 3
   }
  },
+ "11": {
+  "name": "Glass Pedestal",
+  "items": 17,
+  "obstacles": 5,
+  "idea": "GLASS. Three big melons and a heap of apples rest on a block of snapped glass cubes standing on a hexagon. Glass breaks at a touch; then the melons meet two wall triangles with 1.4 gaps.",
+  "bot": {
+   "won": true,
+   "used": 17,
+   "final": null,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "12": {
+  "name": "Glass Checker",
+  "items": 36,
+  "obstacles": 3,
+  "idea": "A snapped checkerboard of glass cubes and tomatoes on three square blocks. Each piece hangs on the one under it.",
+  "bot": {
+   "won": true,
+   "used": 11,
+   "final": null,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "13": {
+  "name": "Hex Lattice",
+  "items": 19,
+  "obstacles": 8,
+  "idea": "A lattice of big hexagons, a big orange caught in every cell; a heap of mandarins on top falls through once the oranges are cut.",
+  "bot": {
+   "won": true,
+   "used": 16,
+   "final": null,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "14": {
+  "name": "Log Cross",
+  "items": 28,
+  "obstacles": 2,
+  "idea": "Two thick striped logs cross in an X inside a funnel of wall triangles, a heap of peaches on top. Cut the logs where they jam.",
+  "bot": {
+   "won": true,
+   "used": 20,
+   "final": null,
+   "wins": 3,
+   "runs": 3
+  }
+ },
  "15": {
   "name": "Big Four",
-  "items": 26,
+  "items": 13,
   "obstacles": 2,
   "idea": "HARD. Four huge pumpkins packed two by two; the exits between two hexagons are 1.2 wide, so every pumpkin takes two or three cuts.",
   "bot": {
@@ -196,15 +196,15 @@
  },
  "16": {
   "name": "Glass Columns",
-  "items": 15,
-  "obstacles": 8,
+  "items": 12,
+  "obstacles": 14,
   "idea": "Three tubes of thick walls, each a column of snapped glass balls and oranges. A stroke down a tube shatters its glass; the oranges drop onto two hexagons with 0.9 gaps.",
   "bot": {
    "won": true,
-   "used": 13,
+   "used": 15,
    "final": null,
-   "wins": 4,
-   "runs": 4
+   "wins": 3,
+   "runs": 3
   }
  },
  "17": {
@@ -214,20 +214,20 @@
   "idea": "Three layers: watermelons on three pegs, then two coconuts, then a heap of tomatoes and mandarins up past the screen.",
   "bot": {
    "won": true,
-   "used": 20,
+   "used": 23,
    "final": null,
-   "wins": 4,
-   "runs": 4
+   "wins": 3,
+   "runs": 3
   }
  },
  "18": {
   "name": "Diamond Field",
-  "items": 35,
+  "items": 16,
   "obstacles": 8,
   "idea": "Three rows of big turned squares make a field of 1.1 gaps; avocados stick in it and a heap of apples piles on them.",
   "bot": {
    "won": true,
-   "used": 22,
+   "used": 20,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -235,38 +235,38 @@
  },
  "19": {
   "name": "Hive Vault",
-  "items": 31,
+  "items": 17,
   "obstacles": 8,
   "idea": "SUPER HARD. A honeycomb of big hexagons with a big pomegranate jammed in each of its five cells, kiwis heaped above. Each pomegranate needs two cuts, and they hide behind each other.",
   "bot": {
    "won": true,
-   "used": 32,
+   "used": 21,
    "final": null,
-   "wins": 4,
-   "runs": 4
+   "wins": 3,
+   "runs": 3
   }
  },
  "20": {
   "name": "Glass Pillars",
-  "items": 23,
-  "obstacles": 2,
+  "items": 21,
+  "obstacles": 4,
   "idea": "Two pillars of snapped glass cubes carry a wooden plank with two melons; under the plank a heap of lemons sits on two square blocks with a 0.7 gap.",
   "bot": {
    "won": true,
-   "used": 6,
+   "used": 17,
    "final": null,
-   "wins": 4,
-   "runs": 4
+   "wins": 3,
+   "runs": 3
   }
  },
  "21": {
   "name": "Capsule Steps",
-  "items": 16,
+  "items": 15,
   "obstacles": 4,
   "idea": "Four thick shelves step down from alternate walls, each with a row of big capsules rolling against a glass cube at its tip. Break the cube and the row tips over.",
   "bot": {
    "won": true,
-   "used": 23,
+   "used": 24,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -274,12 +274,12 @@
  },
  "22": {
   "name": "Plank Cage",
-  "items": 31,
-  "obstacles": 3,
+  "items": 26,
+  "obstacles": 5,
   "idea": "A cage of snapped planks: two floors on wooden posts, big tomatoes in each room. Cut a post and its floor swings down.",
   "bot": {
    "won": true,
-   "used": 23,
+   "used": 16,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -287,12 +287,12 @@
  },
  "23": {
   "name": "Twin Hoppers",
-  "items": 358,
+  "items": 175,
   "obstacles": 5,
   "idea": "Two hoppers side by side, each a V of thick triangles with a 1.25 neck plugged by a coconut, both full of balls up past the screen.",
   "bot": {
    "won": true,
-   "used": 12,
+   "used": 9,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -300,12 +300,12 @@
  },
  "24": {
   "name": "Fruit Avalanche",
-  "items": 43,
+  "items": 36,
   "obstacles": 3,
   "idea": "A huge mixed heap pours into a V funnel whose neck is split by a hexagon into two 1.07 gaps; three melons sit in the gaps.",
   "bot": {
    "won": true,
-   "used": 20,
+   "used": 17,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -318,7 +318,7 @@
   "idea": "HARD. A row of big triangle teeth with an eggplant standing in every 1.1 notch, a tall heap of mandarins on top.",
   "bot": {
    "won": true,
-   "used": 23,
+   "used": 19,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -326,12 +326,12 @@
  },
  "26": {
   "name": "Peg Board",
-  "items": 21,
+  "items": 13,
   "obstacles": 14,
   "idea": "A board of big round pegs in staggered rows with 1.1 gaps; seven mangoes drop in and stick, with kiwis heaped over them.",
   "bot": {
    "won": true,
-   "used": 20,
+   "used": 16,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -339,12 +339,12 @@
  },
  "27": {
   "name": "Snap Lattice",
-  "items": 37,
-  "obstacles": 5,
+  "items": 26,
+  "obstacles": 7,
   "idea": "A snapped diamond lattice of big oranges with glass cubes at the crossings sits on three blocks; everything hangs on what is under it.",
   "bot": {
    "won": true,
-   "used": 27,
+   "used": 32,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -359,18 +359,18 @@
    "won": true,
    "used": 26,
    "final": null,
-   "wins": 4,
-   "runs": 4
+   "wins": 3,
+   "runs": 3
   }
  },
  "29": {
   "name": "Pumpkin Hive",
-  "items": 33,
+  "items": 16,
   "obstacles": 8,
   "idea": "SUPER HARD. Three big pumpkins locked in a hive of big hexagons with 1.0 gaps, a heap of strawberries and lemons above them.",
   "bot": {
    "won": true,
-   "used": 28,
+   "used": 18,
    "final": null,
    "wins": 3,
    "runs": 3
@@ -378,12 +378,12 @@
  },
  "30": {
   "name": "Pillar Hall",
-  "items": 352,
+  "items": 215,
   "obstacles": 7,
   "idea": "A floor with three holes, each covered by a snapped plank; two snapped striped pillars stand on it and split three deep bins of balls. Cut a plank to empty a bin, or a pillar to merge two.",
   "bot": {
    "won": true,
-   "used": 21,
+   "used": 19,
    "final": null,
    "wins": 3,
    "runs": 3

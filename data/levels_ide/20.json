@@ -276,55 +276,11 @@
    "freezeRotY": true
   },
   {
-   "id": 12,
-   "parent": 0,
-   "position": {
-    "x": -1.5633,
-    "y": 7.0766
-   },
-   "key": "Melon",
-   "rotation": {
-    "x": 29.664,
-    "y": -7.453,
-    "z": 49.03
-   },
-   "scale": {
-    "x": 1.3,
-    "y": 1.3,
-    "z": 1.3
-   },
-   "itemGroup": 0,
-   "color": -1,
-   "angle": 5.28
-  },
-  {
-   "id": 13,
-   "parent": 0,
-   "position": {
-    "x": 1.2367,
-    "y": 7.0766
-   },
-   "key": "Melon",
-   "rotation": {
-    "x": 29.664,
-    "y": -7.453,
-    "z": 49.03
-   },
-   "scale": {
-    "x": 1.3,
-    "y": 1.3,
-    "z": 1.3
-   },
-   "itemGroup": 0,
-   "color": -1,
-   "angle": 5.28
-  },
-  {
    "id": 14,
    "parent": 0,
    "position": {
-    "x": -0.9344,
-    "y": 0.9092
+    "x": -0.934,
+    "y": 0.9093
    },
    "key": "Lemon",
    "rotation": {
@@ -339,14 +295,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 7.43
+   "angle": 7.46
   },
   {
    "id": 15,
    "parent": 0,
    "position": {
-    "x": 0.0105,
-    "y": 0.6921
+    "x": 0.0107,
+    "y": 0.6916
    },
    "key": "Lemon",
    "rotation": {
@@ -361,14 +317,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 0.91
+   "angle": 1.07
   },
   {
    "id": 16,
    "parent": 0,
    "position": {
-    "x": 0.8365,
-    "y": 0.9095
+    "x": 0.837,
+    "y": 0.9091
    },
    "key": "Lemon",
    "rotation": {
@@ -383,14 +339,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 7.44
+   "angle": 7.5
   },
   {
    "id": 17,
    "parent": 0,
    "position": {
-    "x": -0.8363,
-    "y": 1.7123
+    "x": -0.8353,
+    "y": 1.7129
    },
    "key": "Lemon",
    "rotation": {
@@ -405,14 +361,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 6.92
+   "angle": 6.91
   },
   {
    "id": 18,
    "parent": 0,
    "position": {
-    "x": 0.1135,
-    "y": 1.4888
+    "x": 0.1119,
+    "y": 1.4883
    },
    "key": "Lemon",
    "rotation": {
@@ -427,14 +383,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 0.91
+   "angle": 1.1
   },
   {
    "id": 19,
    "parent": 0,
    "position": {
-    "x": 0.9899,
-    "y": 1.7191
+    "x": 0.991,
+    "y": 1.7185
    },
    "key": "Lemon",
    "rotation": {
@@ -449,14 +405,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -0.96
+   "angle": -0.85
   },
   {
    "id": 20,
    "parent": 0,
    "position": {
-    "x": -0.8878,
-    "y": 2.5167
+    "x": -0.886,
+    "y": 2.5171
    },
    "key": "Lemon",
    "rotation": {
@@ -471,14 +427,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 6.67
+   "angle": 6.82
   },
   {
    "id": 21,
    "parent": 0,
    "position": {
-    "x": 0.0734,
-    "y": 2.3023
+    "x": 0.0695,
+    "y": 2.3013
    },
    "key": "Lemon",
    "rotation": {
@@ -493,14 +449,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": 0.93
+   "angle": 1.13
   },
   {
    "id": 22,
    "parent": 0,
    "position": {
-    "x": 1.139,
-    "y": 2.5091
+    "x": 1.1388,
+    "y": 2.5086
    },
    "key": "Lemon",
    "rotation": {
@@ -515,14 +471,14 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -1
+   "angle": -0.9
   },
   {
    "id": 23,
    "parent": 0,
    "position": {
-    "x": 0.5114,
-    "y": 3.0268
+    "x": 0.5102,
+    "y": 3.025
    },
    "key": "Lemon",
    "rotation": {
@@ -537,10 +493,100 @@
    },
    "itemGroup": 0,
    "color": -1,
-   "angle": -13.04
+   "angle": -12.92
   }
  ],
  "obstacles": [
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": -2.12,
+    "y": -0.225
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -0.5,
+     "y": -0.225
+    },
+    {
+     "x": 0.5,
+     "y": -0.225
+    },
+    {
+     "x": 0.5,
+     "y": 0.225
+    },
+    {
+     "x": -0.5,
+     "y": 0.225
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 2.12,
+    "y": -0.225
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -0.5,
+     "y": -0.225
+    },
+    {
+     "x": 0.5,
+     "y": -0.225
+    },
+    {
+     "x": 0.5,
+     "y": 0.225
+    },
+    {
+     "x": -0.5,
+     "y": 0.225
+    }
+   ]
+  },
   {
    "id": 10,
    "type": 0,
