@@ -39,11 +39,13 @@ function levelTag(n, json) {
   if ((T.HardLevels || []).includes(n)) return 1;
   return json ? (json.tag || 0) : 0;
 }
-// level set: original (data/levels) or redesigned (data/levels_new, same slot -> file mapping).
-// Picked in the cheat popup (remembered), or forced with ?set=new / ?set=old.
+// level set: original (data/levels), redesigned (data/levels_new, same slot -> file mapping) or the Falcon IDE
+// remake of the first 30 (data/levels_ide; other slots fall back to the original).
+// Picked in the cheat popup (remembered), or forced with ?set=new / ?set=ide / ?set=old.
 const SET_KEY = 'sliceaway_levelset';
-let LEVEL_SET = params.get('set') === 'new' ? 'levels_new' : params.get('set') === 'old' ? 'levels'
-  : (localStorage.getItem(SET_KEY) === 'levels_new' ? 'levels_new' : 'levels');
+const SETS = { old: 'levels', new: 'levels_new', ide: 'levels_ide' };
+const SET_NAME = { levels: 'Bản gốc', levels_new: 'Bản mới', levels_ide: 'Bản IDE' };
+let LEVEL_SET = SETS[params.get('set')] || (SET_NAME[localStorage.getItem(SET_KEY)] ? localStorage.getItem(SET_KEY) : 'levels');
 function setLevelSet(set) { LEVEL_SET = set; try { localStorage.setItem(SET_KEY, set); } catch (e) { } }
 async function getLevel(n) {
   const f = LEVEL_SET + '/' + levelFile(n);
@@ -154,7 +156,7 @@ async function startLevel(n, viaTransition = false) {
   const tag = levelTag(n, json);
   cur = { n, json, tag };
   game.load(json, tag);
-  game.setLevelLabel(LEVEL_SET === 'levels_new' ? `Level ${n} · NEW` : `Level ${n}`);
+  game.setLevelLabel(LEVEL_SET === 'levels_new' ? `Level ${n} · NEW` : LEVEL_SET === 'levels_ide' && n <= 30 ? `Level ${n} · IDE` : `Level ${n}`);
   $('hud').classList.remove('hidden');
   $('hud').className = 'hud ' + TAG_NAMES[tag];
   $('movesNum').textContent = game.moves; $('moves').className = 'moves';
@@ -232,6 +234,7 @@ function showCheat(fromPause = false) {
     <div class="ch-seg" style="top:calc(var(--u) * 280)">
       <button class="ub ch-opt" data-set="levels"><span class="tx">Bản gốc</span></button>
       <button class="ub ch-opt" data-set="levels_new"><span class="tx">Bản mới</span></button>
+      <button class="ub ch-opt" data-set="levels_ide"><span class="tx">Bản IDE</span></button>
     </div>
     <div class="ch-lbl tx" style="top:calc(var(--u) * 470)">Level</div>
     <div class="ch-row" style="top:calc(var(--u) * 560)">
@@ -246,7 +249,7 @@ function showCheat(fromPause = false) {
     n = Math.max(1, Math.min(MAX_LEVEL, n | 0 || 1)); inp.value = n;
     el.querySelectorAll('.ch-opt').forEach(b => b.classList.toggle('on', b.dataset.set === set));
     const t = levelTag(n);
-    el.querySelector('#chInfo').textContent = `${set === 'levels_new' ? 'Bản mới' : 'Bản gốc'} · Level ${n}${t === 2 ? ' · Super Hard' : t === 1 ? ' · Hard' : ''}`;
+    el.querySelector('#chInfo').textContent = `${SET_NAME[set]} · Level ${n}${t === 2 ? ' · Super Hard' : t === 1 ? ' · Hard' : ''}`;
   };
   el.querySelectorAll('.ch-opt').forEach(b => b.onclick = () => { click(); set = b.dataset.set; render(); });
   el.querySelectorAll('.ch-step').forEach(b => b.onclick = () => { click(); n += +b.dataset.d; render(); });

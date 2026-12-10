@@ -6,18 +6,18 @@
 <title>Slice Away! — Level cũ vs mới</title>
 <style>
   :root { --surface-1: #ffffff; --surface-2: #f4f6fa; --line: #e3e7ee; --text-primary: #191919; --text-secondary: #666666;
-          --series-1: #257de0; --series-2: #f47230; --grid: #eceff3; }
+          --series-1: #257de0; --series-2: #f47230; --series-3: #1baa6b; --grid: #eceff3; }
   @media (prefers-color-scheme: dark) {
     :root { --surface-1: #191919; --surface-2: #222326; --line: #34363b; --text-primary: #efefef; --text-secondary: #9c9c9c;
-            --series-1: #338ced; --series-2: #e76624; --grid: #2c2e33; }
+            --series-1: #338ced; --series-2: #e76624; --series-3: #2bbd7e; --grid: #2c2e33; }
   }
   * { box-sizing: border-box; }
   body { margin: 0; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--surface-2); color: var(--text-primary); }
   header { padding: 14px 20px; background: var(--surface-1); border-bottom: 1px solid var(--line); display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; }
   header h1 { font-size: 18px; margin: 0; }
   header .sub { color: var(--text-secondary); }
-  main { display: grid; grid-template-columns: minmax(0, 1fr) 640px; gap: 16px; padding: 16px 20px; align-items: start; }
-  @media (max-width: 1180px) { main { grid-template-columns: 1fr; } .viewer { position: static !important; } }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 900px; gap: 16px; padding: 16px 20px; align-items: start; }
+  @media (max-width: 1440px) { main { grid-template-columns: 1fr; } .viewer { position: static !important; } }
   .card { background: var(--surface-1); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
   .card h2 { font-size: 14px; margin: 0 0 4px; }
   .card .note { color: var(--text-secondary); font-size: 12px; margin: 0 0 10px; }
@@ -43,7 +43,8 @@
   .mech { color: var(--text-secondary); white-space: normal; min-width: 120px; }
   .win { font-weight: 600; } .lose { color: var(--text-secondary); }
   .viewer { position: sticky; top: 16px; }
-  .phones { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .phones { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+  .frame .none { display: flex; height: 100%; align-items: center; justify-content: center; text-align: center; padding: 16px; color: #3d5a80; font-size: 13px; }
   .phone h3 { margin: 0 0 6px; font-size: 13px; display: flex; justify-content: space-between; align-items: center; }
   .phone h3 span.k { display: inline-flex; align-items: center; }
   .frame { width: 100%; aspect-ratio: 370 / 800; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #c0dffe; }
@@ -57,16 +58,16 @@
 </head>
 <body>
 <header>
-  <h1>Slice Away! — Level cũ vs mới</h1>
-  <span class="sub">Cùng slot, cùng số move, cùng bộ vật phẩm &amp; cơ chế — bố cục, hình obstacle và trình tự giải được làm lại. Bấm một dòng để chơi hai bản cạnh nhau.</span>
+  <h1>Slice Away! — Level gốc · mới · IDE</h1>
+  <span class="sub">Cùng slot, cùng số move, cùng bộ vật phẩm &amp; cơ chế — bố cục, hình obstacle và trình tự giải được làm lại. Bấm một dòng để chơi các bản cạnh nhau. <b>Bản IDE</b> (level 1–30, bản port Falcon IDE): làm lại sát level gốc cùng số, giữ vật cản, cơ chế, mật độ và move, đổi vật cùng dáng và lật trái/phải.</span>
 </header>
 <main>
   <section>
     <div class="card">
       <h2>Đường cong độ khó: số nhát bot cần để thắng (trung bình trượt 10 level)</h2>
       <p class="note">Bot tham lam (cắt vật lớn nhất trong khung nhìn). Level bot không thắng được tính bằng toàn bộ move. Dùng để so hình dạng đường cong, không phải điểm tuyệt đối.</p>
-      <div class="legend"><span><i style="background:var(--series-1)"></i>Bản gốc</span><span><i style="background:var(--series-2)"></i>Bản mới</span></div>
-      <div class="chart" id="chart"><svg id="svg" role="img" aria-label="Đường cong độ khó bản gốc và bản mới"></svg><div class="tip" id="tip"></div></div>
+      <div class="legend"><span><i style="background:var(--series-1)"></i>Bản gốc</span><span><i style="background:var(--series-2)"></i>Bản mới</span><span><i style="background:var(--series-3)"></i>Bản IDE (1–30)</span></div>
+      <div class="chart" id="chart"><svg id="svg" role="img" aria-label="Đường cong độ khó bản gốc, bản mới và bản IDE"></svg><div class="tip" id="tip"></div></div>
       <div class="filters">
         <input id="q" type="search" placeholder="Slot hoặc file…" size="14">
         <select id="fTag"><option value="">Mọi loại</option><option value="0">Normal</option><option value="1">Hard</option><option value="2">Super hard</option></select>
@@ -74,7 +75,7 @@
         <select id="fBand"><option value="">Mọi chặng</option></select>
       </div>
       <div class="tablewrap"><table>
-        <thead><tr><th class="num">Slot</th><th class="num">File</th><th>Loại</th><th>Cơ chế</th><th class="num">Move</th><th class="num">Vật cũ/mới</th><th class="num">Obst. cũ/mới</th><th>Bố cục mới (trên → dưới)</th><th class="num">Bot cũ</th><th class="num">Bot mới</th></tr></thead>
+        <thead><tr><th class="num">Slot</th><th class="num">File</th><th>Loại</th><th>Cơ chế</th><th class="num">Move</th><th class="num">Vật cũ/mới</th><th class="num">Obst. cũ/mới</th><th>Bố cục mới (trên → dưới)</th><th class="num">Bot cũ</th><th class="num">Bot mới</th><th>Bản IDE</th><th class="num">Bot IDE</th></tr></thead>
         <tbody id="tb"></tbody>
       </table></div>
     </div>
@@ -82,11 +83,12 @@
   <aside class="viewer card">
     <div class="bar">
       <span class="cur" id="cur">Level —</span>
-      <button id="prev">◀ Trước</button><button id="next">Sau ▶</button><button id="reload">Chơi lại cả hai</button>
+      <button id="prev">◀ Trước</button><button id="next">Sau ▶</button><button id="reload">Chơi lại cả ba</button>
     </div>
     <div class="phones">
       <div class="phone"><h3><span class="k"><span class="sw" style="background:var(--series-1)"></span>Bản gốc</span><a id="openOld" target="_blank">mở tab ↗</a></h3><div class="frame"><iframe id="fOld" title="Bản gốc"></iframe></div></div>
       <div class="phone"><h3><span class="k"><span class="sw" style="background:var(--series-2)"></span>Bản mới</span><a id="openNew" target="_blank">mở tab ↗</a></h3><div class="frame"><iframe id="fNew" title="Bản mới"></iframe></div></div>
+      <div class="phone"><h3><span class="k"><span class="sw" style="background:var(--series-3)"></span>Bản IDE</span><a id="openIde" target="_blank">mở tab ↗</a></h3><div class="frame"><iframe id="fIde" title="Bản IDE"></iframe><div class="none" id="noIde" hidden>Bản IDE chỉ có level 1–30</div></div></div>
     </div>
     <div class="detail" id="detail"></div>
   </aside>
@@ -96,6 +98,8 @@ const TAGS = ['Normal', 'Hard', 'Super hard'];
 const $ = id => document.getElementById(id);
 const data = await fetch('data/levels_compare.json?t=' + Date.now()).then(r => r.json());
 const rows = data.rows;
+const IDE = await fetch('data/levels_ide/index.json?t=' + Date.now()).then(r => r.json()).catch(() => ({}));
+rows.forEach(r => { r.ide = IDE[r.n] || null; r.botIde = r.ide ? r.ide.bot : null; });
 let sel = +(new URLSearchParams(location.search).get('level')) || 1;
 
 // ---------- chart
@@ -109,9 +113,10 @@ function rolling(key) {
   });
 }
 const A = rolling('botOld'), B = rolling('botNew');
+const C = rows.map((r, i) => { if (!r.ide) return null; let s = 0, c = 0; for (let k = Math.max(0, i - 4); k <= Math.min(rows.length - 1, i + 5); k++) if (rows[k].ide) { s += effortOrMax(rows[k], rows[k].botIde); c++; } return c ? s / c : null; });
 function draw() {
   const svg = $('svg'), W = svg.clientWidth, H = 200, m = { l: 34, r: 10, t: 10, b: 24 };
-  const ymax = Math.ceil(Math.max(...A, ...B, 10) / 5) * 5;
+  const ymax = Math.ceil(Math.max(...A, ...B, ...C.filter(v => v != null), 10) / 5) * 5;
   const x = i => m.l + (W - m.l - m.r) * i / (rows.length - 1), y = v => H - m.b - (H - m.t - m.b) * v / ymax;
   const path = arr => arr.map((v, i) => v == null ? '' : `${i && arr[i - 1] != null ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');
   let g = '';
@@ -119,8 +124,9 @@ function draw() {
   for (let n = 50; n <= 350; n += 50) g += `<text x="${x(n - 1)}" y="${H - 6}" font-size="11" text-anchor="middle" fill="var(--text-secondary)">${n}</text>`;
   g += `<path d="${path(A)}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/>`;
   g += `<path d="${path(B)}" fill="none" stroke="var(--series-2)" stroke-width="2" stroke-linejoin="round"/>`;
+  g += `<path d="${path(C)}" fill="none" stroke="var(--series-3)" stroke-width="2" stroke-linejoin="round"/>`;
   g += `<line id="xh" y1="${m.t}" y2="${H - m.b}" stroke="var(--text-secondary)" stroke-dasharray="2 3" visibility="hidden"/>`;
-  g += `<circle id="da" r="4" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2" visibility="hidden"/><circle id="db" r="4" fill="var(--series-2)" stroke="var(--surface-1)" stroke-width="2" visibility="hidden"/>`;
+  g += `<circle id="da" r="4" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2" visibility="hidden"/><circle id="db" r="4" fill="var(--series-2)" stroke="var(--surface-1)" stroke-width="2" visibility="hidden"/><circle id="dc" r="4" fill="var(--series-3)" stroke="var(--surface-1)" stroke-width="2" visibility="hidden"/>`;
   g += `<rect x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent" id="hit"/>`;
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.innerHTML = g;
   const tip = $('tip');
@@ -130,13 +136,13 @@ function draw() {
     const i = Math.max(0, Math.min(rows.length - 1, Math.round((e.clientX - r.left - m.l) / (W - m.l - m.r) * (rows.length - 1))));
     const R = rows[i];
     $('xh').setAttribute('x1', x(i)); $('xh').setAttribute('x2', x(i)); $('xh').setAttribute('visibility', 'visible');
-    for (const [id, arr] of [['da', A], ['db', B]]) { const c = $(id); if (arr[i] == null) { c.setAttribute('visibility', 'hidden'); continue; } c.setAttribute('cx', x(i)); c.setAttribute('cy', y(arr[i])); c.setAttribute('visibility', 'visible'); }
-    tip.innerHTML = `<b>Level ${R.n} · ${TAGS[R.tag]}</b><span class="sw" style="background:var(--series-1)"></span>Gốc: ${A[i] ? A[i].toFixed(1) : '—'} nhát (level này: ${fmtBot(R.botOld, R.moves)})<br><span class="sw" style="background:var(--series-2)"></span>Mới: ${B[i] ? B[i].toFixed(1) : '—'} nhát (level này: ${fmtBot(R.botNew, R.moves)})`;
+    for (const [id, arr] of [['da', A], ['db', B], ['dc', C]]) { const c = $(id); if (arr[i] == null) { c.setAttribute('visibility', 'hidden'); continue; } c.setAttribute('cx', x(i)); c.setAttribute('cy', y(arr[i])); c.setAttribute('visibility', 'visible'); }
+    tip.innerHTML = `<b>Level ${R.n} · ${TAGS[R.tag]}</b><span class="sw" style="background:var(--series-1)"></span>Gốc: ${A[i] ? A[i].toFixed(1) : '—'} nhát (level này: ${fmtBot(R.botOld, R.moves)})<br><span class="sw" style="background:var(--series-2)"></span>Mới: ${B[i] ? B[i].toFixed(1) : '—'} nhát (level này: ${fmtBot(R.botNew, R.moves)})${R.ide ? `<br><span class="sw" style="background:var(--series-3)"></span>IDE: ${C[i].toFixed(1)} nhát (level này: ${fmtBot(R.botIde, R.moves)})` : ''}`;
     tip.style.display = 'block';
     const tx = Math.min(r.width - tip.offsetWidth - 4, x(i) + 12);
     tip.style.left = tx + 'px'; tip.style.top = '8px';
   };
-  hit.onmouseleave = () => { tip.style.display = 'none'; for (const id of ['xh', 'da', 'db']) $(id).setAttribute('visibility', 'hidden'); };
+  hit.onmouseleave = () => { tip.style.display = 'none'; for (const id of ['xh', 'da', 'db', 'dc']) $(id).setAttribute('visibility', 'hidden'); };
   hit.onclick = e => { const r = svg.getBoundingClientRect(); const i = Math.round((e.clientX - r.left - m.l) / (W - m.l - m.r) * (rows.length - 1)); select(rows[Math.max(0, Math.min(rows.length - 1, i))].n, true); };
 }
 new ResizeObserver(draw).observe($('chart'));
@@ -150,6 +156,7 @@ function fmtBot(b, moves) {
 const mechs = [...new Set(rows.flatMap(r => r.mech))].sort();
 $('fMech').innerHTML += mechs.map(m => `<option>${m}</option>`).join('');
 for (let b = 1; b <= 350; b += 50) $('fBand').innerHTML += `<option value="${b}">${b}–${b + 49}</option>`;
+const ideText = d => `<b>${d.name}</b>: ${Object.entries(d.reskin).map(([a, b]) => a + ' → ' + b).join(', ') || 'giữ vật gốc'}${d.mirrored ? ', lật trái/phải' : ''}`;
 function render() {
   const q = $('q').value.trim(), t = $('fTag').value, me = $('fMech').value, band = +$('fBand').value;
   const list = rows.filter(r => (!q || String(r.n) === q || String(r.file) === q) && (t === '' || r.tag === +t) && (!me || r.mech.includes(me)) && (!band || (r.n >= band && r.n < band + 50)));
@@ -157,22 +164,26 @@ function render() {
     <td class="num">${r.n}</td><td class="num">${r.file}</td><td><span class="tag t${r.tag}">${TAGS[r.tag]}</span></td>
     <td class="mech">${r.mech.join(', ') || '—'}${r.tut ? ' · <b>tut: ' + r.tut + '</b>' : ''}</td><td class="num">${r.moves}</td>
     <td class="num">${r.old.items}/${r.new ? r.new.items : '—'}</td><td class="num">${r.old.obstacles}/${r.new ? r.new.obstacles : '—'}</td>
-    <td>${r.new ? (r.new.layout.startsWith('Thiết kế tay') ? '<b>Thiết kế tay</b>' : r.new.layout) : '<i>chưa có</i>'}</td><td class="num">${fmtBot(r.botOld, r.moves)}</td><td class="num">${fmtBot(r.botNew, r.moves)}</td></tr>`).join('');
+    <td>${r.new ? (r.new.layout.startsWith('Thiết kế tay') ? '<b>Thiết kế tay</b>' : r.new.layout) : '<i>chưa có</i>'}</td><td class="num">${fmtBot(r.botOld, r.moves)}</td><td class="num">${fmtBot(r.botNew, r.moves)}</td>
+    <td>${r.ide ? ideText(r.ide) : '—'}</td><td class="num">${r.ide ? fmtBot(r.botIde, r.moves) : '—'}</td></tr>`).join('');
 }
 $('tb').onclick = e => { const tr = e.target.closest('tr'); if (tr) select(+tr.dataset.n, false); };
 for (const id of ['q', 'fTag', 'fMech', 'fBand']) $(id).oninput = render;
 
 // ---------- viewer
-function fit() { for (const f of [$('fOld'), $('fNew')]) f.style.transform = `scale(${f.parentElement.clientWidth / 370})`; }
+function fit() { for (const f of [$('fOld'), $('fNew'), $('fIde')]) f.style.transform = `scale(${f.parentElement.clientWidth / 370})`; }
 new ResizeObserver(fit).observe($('fOld').parentElement);
 function select(n, scroll) {
   sel = n; const r = rows[n - 1];
   const old = `index.html?level=${n}`, neu = `index.html?level=${n}&set=new`;
   $('fOld').src = old; $('fNew').src = neu; $('openOld').href = old; $('openNew').href = neu;
+  const ide = `index.html?level=${n}&set=ide`;
+  $('fIde').hidden = !r.ide; $('noIde').hidden = !!r.ide; $('openIde').hidden = !r.ide;
+  $('fIde').src = r.ide ? ide : 'about:blank'; $('openIde').href = ide;
   $('cur').textContent = `Level ${n} · file ${r.file} · ${TAGS[r.tag]} · ${r.moves} move`;
   $('detail').innerHTML = `<b>Cơ chế:</b> ${r.mech.join(', ') || 'cơ bản'}${r.tut ? ' (tutorial ' + r.tut + ')' : ''}<br>
     <b>Gốc:</b> ${r.old.items} vật, ${r.old.obstacles} obstacle, ${r.old.routes} route · bot ${fmtBot(r.botOld, r.moves)}${r.botOld && r.botOld.leak > 0.05 ? ' · <b>rò ' + Math.round(r.botOld.leak * 100) + '% khi chưa cắt (lỗi port)</b>' : ''}<br>
-    <b>Mới:</b> ${r.new ? `${r.new.items} vật, ${r.new.obstacles} obstacle, ${r.new.routes} route · ${r.new.layout}${r.new.variant != null ? ' · biến thể ' + r.new.variant : ''} · bot ${fmtBot(r.botNew, r.moves)}` : 'chưa có'}`;
+    <b>Mới:</b> ${r.new ? `${r.new.items} vật, ${r.new.obstacles} obstacle, ${r.new.routes} route · ${r.new.layout}${r.new.variant != null ? ' · biến thể ' + r.new.variant : ''} · bot ${fmtBot(r.botNew, r.moves)}` : 'chưa có'}${r.ide ? `<br><b>IDE:</b> ${r.ide.items} vật, ${r.ide.obstacles} obstacle · ${ideText(r.ide)} · bot ${fmtBot(r.botIde, r.moves)}` : ''}`;
   history.replaceState(null, '', `?level=${n}`);
   render();
   if (scroll) document.querySelector(`tr[data-n="${n}"]`)?.scrollIntoView({ block: 'center' });

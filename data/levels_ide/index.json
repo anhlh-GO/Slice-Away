@@ -1,0 +1,484 @@
+{
+ "1": {
+  "name": "Melon Cut",
+  "items": 1,
+  "obstacles": 1,
+  "reskin": {
+   "Watermelon": "Melon"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 3,
+   "final": 1.0,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "2": {
+  "name": "Peach Shelves",
+  "items": 6,
+  "obstacles": 6,
+  "reskin": {
+   "Apple": "Peach"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 1,
+   "final": 1.0,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "3": {
+  "name": "Snowball Pyramid",
+  "items": 6,
+  "obstacles": 3,
+  "reskin": {
+   "Sphere_Star": "Snowball"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 11,
+   "final": 0.996,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "4": {
+  "name": "Tomato Funnel",
+  "items": 16,
+  "obstacles": 2,
+  "reskin": {
+   "Watermelon": "Melon",
+   "Apple": "Tomato"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 13,
+   "final": 0.996,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "5": {
+  "name": "Banana Crown",
+  "items": 30,
+  "obstacles": 3,
+  "reskin": {
+   "Apple": "Peach"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 10,
+   "final": 1.0,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "6": {
+  "name": "Orange Rain",
+  "items": 25,
+  "obstacles": 5,
+  "reskin": {
+   "Watermelon": "Melon",
+   "Apple": "Orange"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 11,
+   "final": 0.996,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "7": {
+  "name": "Side Wall",
+  "items": 17,
+  "obstacles": 3,
+  "reskin": {
+   "Orange": "Tomato",
+   "Watermelon": "Melon"
+  },
+  "mirrored": true,
+  "bot": {
+   "won": true,
+   "used": 14,
+   "final": 0.999,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "8": {
+  "name": "Ball Tower",
+  "items": 117,
+  "obstacles": 5,
+  "reskin": {
+   "Cylinder": "Wooden_Cube"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 10,
+   "final": 1.0,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "9": {
+  "name": "Mandarin Ring",
+  "items": 13,
+  "obstacles": 3,
+  "reskin": {
+   "Orange": "Mandarin",
+   "Watermelon": "Pomegranete"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 21,
+   "final": 0.995,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "10": {
+  "name": "Smiley Ball Pit",
+  "items": 235,
+  "obstacles": 7,
+  "reskin": {
+   "Coconaut": "Smile"
+  },
+  "mirrored": true,
+  "bot": {
+   "won": true,
+   "used": 16,
+   "final": 1.0,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "11": {
+  "name": "Glass Chute",
+  "items": 42,
+  "obstacles": 4,
+  "reskin": {},
+  "mirrored": true,
+  "bot": {
+   "won": true,
+   "used": 17,
+   "final": 0.999,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "12": {
+  "name": "Glass Grid",
+  "items": 65,
+  "obstacles": 5,
+  "reskin": {
+   "Orange": "Tomato",
+   "Apple": "Peach"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": false,
+   "used": null,
+   "final": 0.507,
+   "wins": 0,
+   "runs": 2
+  }
+ },
+ "13": {
+  "name": "Cone Teeth",
+  "items": 134,
+  "obstacles": 9,
+  "reskin": {
+   "Pyramid": "Cone"
+  },
+  "mirrored": true,
+  "bot": {
+   "won": true,
+   "used": 28,
+   "final": 1.0,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "14": {
+  "name": "Snowball Spike",
+  "items": 71,
+  "obstacles": 4,
+  "reskin": {
+   "Apple": "Snowball",
+   "Orange": "Mandarin",
+   "Coconaut": "Pomegranete"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 18,
+   "final": 0.999,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "15": {
+  "name": "Kiwi Plug",
+  "items": 62,
+  "obstacles": 5,
+  "reskin": {
+   "Strawberry": "Kiwi"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 24,
+   "final": 0.999,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "16": {
+  "name": "Berry Well",
+  "items": 46,
+  "obstacles": 5,
+  "reskin": {},
+  "mirrored": true,
+  "bot": {
+   "won": false,
+   "used": null,
+   "final": 0.985,
+   "wins": 0,
+   "runs": 2
+  }
+ },
+ "17": {
+  "name": "Orange Stack",
+  "items": 30,
+  "obstacles": 6,
+  "reskin": {
+   "Apple": "Orange",
+   "Coconaut": "Snowball",
+   "Watermelon": "Melon"
+  },
+  "mirrored": true,
+  "bot": {
+   "won": false,
+   "used": null,
+   "final": 0.918,
+   "wins": 0,
+   "runs": 2
+  }
+ },
+ "18": {
+  "name": "Ornament Cross",
+  "items": 18,
+  "obstacles": 8,
+  "reskin": {
+   "Orange": "Christmas_Sphere"
+  },
+  "mirrored": true,
+  "bot": {
+   "won": true,
+   "used": 20,
+   "final": 0.999,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "19": {
+  "name": "Avocado Diamonds",
+  "items": 14,
+  "obstacles": 3,
+  "reskin": {
+   "Watermelon": "Avocado"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 16,
+   "final": 1.0,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "20": {
+  "name": "Glass Column",
+  "items": 49,
+  "obstacles": 9,
+  "reskin": {},
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 9,
+   "final": 1.0,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "21": {
+  "name": "Smiley Shelves",
+  "items": 353,
+  "obstacles": 7,
+  "reskin": {
+   "Watermelon": "Melon",
+   "Coconaut": "Smile"
+  },
+  "mirrored": true,
+  "bot": {
+   "won": true,
+   "used": 19,
+   "final": 0.998,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "22": {
+  "name": "Plank Cage",
+  "items": 93,
+  "obstacles": 3,
+  "reskin": {
+   "Orange": "Tomato",
+   "Watermelon": "Melon"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": false,
+   "used": null,
+   "final": 0.821,
+   "wins": 0,
+   "runs": 2
+  }
+ },
+ "23": {
+  "name": "Checker Wall",
+  "items": 40,
+  "obstacles": 11,
+  "reskin": {},
+  "mirrored": true,
+  "bot": {
+   "won": true,
+   "used": 23,
+   "final": 1.0,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "24": {
+  "name": "Banana Heap",
+  "items": 68,
+  "obstacles": 2,
+  "reskin": {
+   "Apple": "Peach",
+   "Watermelon": "Melon",
+   "Coconaut": "Snowball"
+  },
+  "mirrored": true,
+  "bot": {
+   "won": false,
+   "used": null,
+   "final": 0.239,
+   "wins": 0,
+   "runs": 2
+  }
+ },
+ "25": {
+  "name": "Lemon Grove",
+  "items": 57,
+  "obstacles": 8,
+  "reskin": {
+   "Mandarin": "Tomato",
+   "Pear": "Lemon"
+  },
+  "mirrored": false,
+  "bot": {
+   "won": false,
+   "used": null,
+   "final": 0.622,
+   "wins": 0,
+   "runs": 2
+  }
+ },
+ "26": {
+  "name": "Avocado Spikes",
+  "items": 8,
+  "obstacles": 9,
+  "reskin": {
+   "Pear": "Avocado"
+  },
+  "mirrored": true,
+  "bot": {
+   "won": false,
+   "used": 29,
+   "final": 0.996,
+   "wins": 1,
+   "runs": 2
+  }
+ },
+ "27": {
+  "name": "Melon Lattice",
+  "items": 59,
+  "obstacles": 6,
+  "reskin": {
+   "Watermelon": "Melon"
+  },
+  "mirrored": true,
+  "bot": {
+   "won": false,
+   "used": null,
+   "final": 0.718,
+   "wins": 0,
+   "runs": 2
+  }
+ },
+ "28": {
+  "name": "Smiley Pegs",
+  "items": 4,
+  "obstacles": 6,
+  "reskin": {
+   "Sphere": "Smile"
+  },
+  "mirrored": true,
+  "bot": {
+   "won": true,
+   "used": 17,
+   "final": 1.0,
+   "wins": 2,
+   "runs": 2
+  }
+ },
+ "29": {
+  "name": "Orange Column",
+  "items": 52,
+  "obstacles": 3,
+  "reskin": {},
+  "mirrored": false,
+  "bot": {
+   "won": false,
+   "used": null,
+   "final": 0.763,
+   "wins": 0,
+   "runs": 2
+  }
+ },
+ "30": {
+  "name": "Twin Pillars",
+  "items": 272,
+  "obstacles": 11,
+  "reskin": {},
+  "mirrored": false,
+  "bot": {
+   "won": true,
+   "used": 21,
+   "final": 1.0,
+   "wins": 2,
+   "runs": 2
+  }
+ }
+}
