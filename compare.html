@@ -59,7 +59,7 @@
 <body>
 <header>
   <h1>Slice Away! — Level gốc · mới · IDE</h1>
-  <span class="sub">Cùng slot, cùng số move, cùng bộ vật phẩm &amp; cơ chế — bố cục, hình obstacle và trình tự giải được làm lại. Bấm một dòng để chơi các bản cạnh nhau. <b>Bản IDE</b> (level 1–30, bản port Falcon IDE): làm lại sát level gốc cùng số, giữ vật cản, cơ chế, mật độ và move, đổi vật cùng dáng và lật trái/phải.</span>
+  <span class="sub">Cùng slot, cùng số move, cùng bộ vật phẩm &amp; cơ chế — bố cục, hình obstacle và trình tự giải được làm lại. Bấm một dòng để chơi các bản cạnh nhau. <b>Bản IDE</b> (level 1–30, bản port Falcon IDE): 30 bố cục mới, dựng bằng cùng cách làm level của bản gốc (ván và kính dính snap, đống bi nhỏ, vật to chặn lối, phễu, bát cong, răng lược) và cùng nhịp cơ chế: snap và cong từ L5, kính từ L11, Hard ở L15/L25, Super hard ở L19/L29.</span>
 </header>
 <main>
   <section>
@@ -156,7 +156,7 @@ function fmtBot(b, moves) {
 const mechs = [...new Set(rows.flatMap(r => r.mech))].sort();
 $('fMech').innerHTML += mechs.map(m => `<option>${m}</option>`).join('');
 for (let b = 1; b <= 350; b += 50) $('fBand').innerHTML += `<option value="${b}">${b}–${b + 49}</option>`;
-const ideText = d => `<b>${d.name}</b>: ${Object.entries(d.reskin).map(([a, b]) => a + ' → ' + b).join(', ') || 'giữ vật gốc'}${d.mirrored ? ', lật trái/phải' : ''}`;
+const ideText = d => `<b>${d.name}</b>${d.idea ? ': ' + d.idea : ''}`;
 function render() {
   const q = $('q').value.trim(), t = $('fTag').value, me = $('fMech').value, band = +$('fBand').value;
   const list = rows.filter(r => (!q || String(r.n) === q || String(r.file) === q) && (t === '' || r.tag === +t) && (!me || r.mech.includes(me)) && (!band || (r.n >= band && r.n < band + 50)));
@@ -165,7 +165,7 @@ function render() {
     <td class="mech">${r.mech.join(', ') || '—'}${r.tut ? ' · <b>tut: ' + r.tut + '</b>' : ''}</td><td class="num">${r.moves}</td>
     <td class="num">${r.old.items}/${r.new ? r.new.items : '—'}</td><td class="num">${r.old.obstacles}/${r.new ? r.new.obstacles : '—'}</td>
     <td>${r.new ? (r.new.layout.startsWith('Thiết kế tay') ? '<b>Thiết kế tay</b>' : r.new.layout) : '<i>chưa có</i>'}</td><td class="num">${fmtBot(r.botOld, r.moves)}</td><td class="num">${fmtBot(r.botNew, r.moves)}</td>
-    <td>${r.ide ? ideText(r.ide) : '—'}</td><td class="num">${r.ide ? fmtBot(r.botIde, r.moves) : '—'}</td></tr>`).join('');
+    <td class="mech">${r.ide ? ideText(r.ide) : '—'}</td><td class="num">${r.ide ? fmtBot(r.botIde, r.moves) : '—'}</td></tr>`).join('');
 }
 $('tb').onclick = e => { const tr = e.target.closest('tr'); if (tr) select(+tr.dataset.n, false); };
 for (const id of ['q', 'fTag', 'fMech', 'fBand']) $(id).oninput = render;

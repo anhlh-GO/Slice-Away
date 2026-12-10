@@ -1,484 +1,392 @@
 {
  "1": {
-  "name": "Melon Cut",
+  "name": "First Slice",
   "items": 1,
   "obstacles": 1,
-  "reskin": {
-   "Watermelon": "Melon"
-  },
-  "mirrored": false,
+  "idea": "One big pumpkin balanced on a round post: one vertical cut and both halves roll off into the grinder.",
   "bot": {
    "won": true,
-   "used": 3,
-   "final": 1.0,
-   "wins": 2,
-   "runs": 2
+   "used": 2,
+   "final": 1,
+   "wins": 3,
+   "runs": 3
   }
  },
  "2": {
-  "name": "Peach Shelves",
-  "items": 6,
-  "obstacles": 6,
-  "reskin": {
-   "Apple": "Peach"
-  },
-  "mirrored": false,
+  "name": "Melon Cradles",
+  "items": 4,
+  "obstacles": 8,
+  "idea": "Four melons sit in four cradles of round pegs, two by two on a slant: each melon is wider than its cradle, and one slanted stroke can open two at once.",
   "bot": {
    "won": true,
-   "used": 1,
-   "final": 1.0,
-   "wins": 2,
-   "runs": 2
+   "used": 8,
+   "final": 1,
+   "wins": 3,
+   "runs": 3
   }
  },
  "3": {
-  "name": "Snowball Pyramid",
-  "items": 6,
-  "obstacles": 3,
-  "reskin": {
-   "Sphere_Star": "Snowball"
-  },
-  "mirrored": false,
+  "name": "Snow Column",
+  "items": 4,
+  "obstacles": 4,
+  "idea": "Four big snowballs stacked in a narrow tube over a 0.6 slot: one stroke straight down the tube cuts all four, and a second one finishes them.",
   "bot": {
    "won": true,
-   "used": 11,
-   "final": 0.996,
-   "wins": 2,
-   "runs": 2
+   "used": 12,
+   "final": 1,
+   "wins": 3,
+   "runs": 3
   }
  },
  "4": {
-  "name": "Tomato Funnel",
-  "items": 16,
-  "obstacles": 2,
-  "reskin": {
-   "Watermelon": "Melon",
-   "Apple": "Tomato"
-  },
-  "mirrored": false,
+  "name": "Melon Plugs",
+  "items": 18,
+  "obstacles": 4,
+  "idea": "A heap of tomatoes rests on three melons wedged in a comb: the tomatoes fit the slots, the melons do not. Cut the melons and the heap pours.",
   "bot": {
    "won": true,
-   "used": 13,
+   "used": 15,
    "final": 0.996,
-   "wins": 2,
-   "runs": 2
+   "wins": 3,
+   "runs": 3
   }
  },
  "5": {
-  "name": "Banana Crown",
-  "items": 30,
-  "obstacles": 3,
-  "reskin": {
-   "Apple": "Peach"
-  },
-  "mirrored": false,
-  "bot": {
-   "won": true,
-   "used": 10,
-   "final": 1.0,
-   "wins": 2,
-   "runs": 2
-  }
- },
- "6": {
-  "name": "Orange Rain",
-  "items": 25,
-  "obstacles": 5,
-  "reskin": {
-   "Watermelon": "Melon",
-   "Apple": "Orange"
-  },
-  "mirrored": false,
+  "name": "Plank Bridge",
+  "items": 14,
+  "obstacles": 2,
+  "idea": "SNAP + CURVED. A snapped wooden plank spans the screen and carries a heap of apples; below it a round bowl with a narrow mouth catches them. Cut the plank, then the apples in the bowl.",
   "bot": {
    "won": true,
    "used": 11,
-   "final": 0.996,
-   "wins": 2,
-   "runs": 2
+   "final": 0.997,
+   "wins": 3,
+   "runs": 3
   }
  },
- "7": {
-  "name": "Side Wall",
-  "items": 17,
-  "obstacles": 3,
-  "reskin": {
-   "Orange": "Tomato",
-   "Watermelon": "Melon"
-  },
-  "mirrored": true,
+ "6": {
+  "name": "Bumper Rain",
+  "items": 21,
+  "obstacles": 9,
+  "idea": "Mandarins rain onto two rows of round bumpers whose gaps are a bit narrower than a mandarin; three avocados get stuck in the top row. Long strokes along a row of jammed fruit pay off.",
   "bot": {
    "won": true,
    "used": 14,
-   "final": 0.999,
-   "wins": 2,
-   "runs": 2
+   "final": 1,
+   "wins": 3,
+   "runs": 3
   }
  },
- "8": {
-  "name": "Ball Tower",
-  "items": 117,
-  "obstacles": 5,
-  "reskin": {
-   "Cylinder": "Wooden_Cube"
-  },
-  "mirrored": false,
-  "bot": {
-   "won": true,
-   "used": 10,
-   "final": 1.0,
-   "wins": 2,
-   "runs": 2
-  }
- },
- "9": {
-  "name": "Mandarin Ring",
-  "items": 13,
-  "obstacles": 3,
-  "reskin": {
-   "Orange": "Mandarin",
-   "Watermelon": "Pomegranete"
-  },
-  "mirrored": false,
-  "bot": {
-   "won": true,
-   "used": 21,
-   "final": 0.995,
-   "wins": 2,
-   "runs": 2
-  }
- },
- "10": {
-  "name": "Smiley Ball Pit",
-  "items": 235,
-  "obstacles": 7,
-  "reskin": {
-   "Coconaut": "Smile"
-  },
-  "mirrored": true,
-  "bot": {
-   "won": true,
-   "used": 16,
-   "final": 1.0,
-   "wins": 2,
-   "runs": 2
-  }
- },
- "11": {
-  "name": "Glass Chute",
-  "items": 42,
-  "obstacles": 4,
-  "reskin": {},
-  "mirrored": true,
-  "bot": {
-   "won": true,
-   "used": 17,
-   "final": 0.999,
-   "wins": 2,
-   "runs": 2
-  }
- },
- "12": {
-  "name": "Glass Grid",
-  "items": 65,
-  "obstacles": 5,
-  "reskin": {
-   "Orange": "Tomato",
-   "Apple": "Peach"
-  },
-  "mirrored": false,
-  "bot": {
-   "won": false,
-   "used": null,
-   "final": 0.507,
-   "wins": 0,
-   "runs": 2
-  }
- },
- "13": {
-  "name": "Cone Teeth",
-  "items": 134,
-  "obstacles": 9,
-  "reskin": {
-   "Pyramid": "Cone"
-  },
-  "mirrored": true,
-  "bot": {
-   "won": true,
-   "used": 28,
-   "final": 1.0,
-   "wins": 2,
-   "runs": 2
-  }
- },
- "14": {
-  "name": "Snowball Spike",
-  "items": 71,
-  "obstacles": 4,
-  "reskin": {
-   "Apple": "Snowball",
-   "Orange": "Mandarin",
-   "Coconaut": "Pomegranete"
-  },
-  "mirrored": false,
-  "bot": {
-   "won": true,
-   "used": 18,
-   "final": 0.999,
-   "wins": 2,
-   "runs": 2
-  }
- },
- "15": {
-  "name": "Kiwi Plug",
-  "items": 62,
-  "obstacles": 5,
-  "reskin": {
-   "Strawberry": "Kiwi"
-  },
-  "mirrored": false,
-  "bot": {
-   "won": true,
-   "used": 24,
-   "final": 0.999,
-   "wins": 2,
-   "runs": 2
-  }
- },
- "16": {
-  "name": "Berry Well",
-  "items": 46,
-  "obstacles": 5,
-  "reskin": {},
-  "mirrored": true,
-  "bot": {
-   "won": false,
-   "used": null,
-   "final": 0.985,
-   "wins": 0,
-   "runs": 2
-  }
- },
- "17": {
-  "name": "Orange Stack",
-  "items": 30,
-  "obstacles": 6,
-  "reskin": {
-   "Apple": "Orange",
-   "Coconaut": "Snowball",
-   "Watermelon": "Melon"
-  },
-  "mirrored": true,
-  "bot": {
-   "won": false,
-   "used": null,
-   "final": 0.918,
-   "wins": 0,
-   "runs": 2
-  }
- },
- "18": {
-  "name": "Ornament Cross",
+ "7": {
+  "name": "Two Lanes",
   "items": 18,
-  "obstacles": 8,
-  "reskin": {
-   "Orange": "Christmas_Sphere"
-  },
-  "mirrored": true,
-  "bot": {
-   "won": true,
-   "used": 20,
-   "final": 0.999,
-   "wins": 2,
-   "runs": 2
-  }
- },
- "19": {
-  "name": "Avocado Diamonds",
-  "items": 14,
   "obstacles": 3,
-  "reskin": {
-   "Watermelon": "Avocado"
-  },
-  "mirrored": false,
-  "bot": {
-   "won": true,
-   "used": 16,
-   "final": 1.0,
-   "wins": 2,
-   "runs": 2
-  }
- },
- "20": {
-  "name": "Glass Column",
-  "items": 49,
-  "obstacles": 9,
-  "reskin": {},
-  "mirrored": false,
-  "bot": {
-   "won": true,
-   "used": 9,
-   "final": 1.0,
-   "wins": 2,
-   "runs": 2
-  }
- },
- "21": {
-  "name": "Smiley Shelves",
-  "items": 353,
-  "obstacles": 7,
-  "reskin": {
-   "Watermelon": "Melon",
-   "Coconaut": "Smile"
-  },
-  "mirrored": true,
+  "idea": "A wall splits the screen: melons on the left, tomatoes on the right, both lanes slope into one 0.96 gap. Big items left, many small ones right: two kinds of cut.",
   "bot": {
    "won": true,
    "used": 19,
+   "final": 0.996,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "8": {
+  "name": "Ball Shelves",
+  "items": 285,
+  "obstacles": 2,
+  "idea": "Three snapped planks, one above the other, each carrying a layer of tiny balls. Cut a plank and its balls pour onto the next; the long plank pieces then jam in the bottom gap unless you cut them short.",
+  "bot": {
+   "won": true,
+   "used": 11,
+   "final": 1,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "9": {
+  "name": "Twin Bowls",
+  "items": 12,
+  "obstacles": 4,
+  "idea": "CURVED. Two round bowls full of oranges, each mouth plugged by a banana lying across it. Cut the banana and the oranges drop, but they are a bit wider than the mouth.",
+  "bot": {
+   "won": true,
+   "used": 6,
+   "final": 0.999,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "10": {
+  "name": "Smiley Gate",
+  "items": 289,
+  "obstacles": 5,
+  "idea": "A pit of 200 tiny balls sits on a gate of three snapped smileys between two wall wedges. Every ball passes the gate once a smiley is cut; the smiley halves then need one more cut each to pass the bumpers.",
+  "bot": {
+   "won": true,
+   "used": 10,
+   "final": 0.999,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "11": {
+  "name": "Glass Floor",
+  "items": 19,
+  "obstacles": 5,
+  "idea": "GLASS. A floor of snapped glass cubes holds a heap of oranges; glass shatters when the blade touches it. Then the oranges meet a comb with 0.8 slots.",
+  "bot": {
+   "won": true,
+   "used": 11,
+   "final": 1,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "12": {
+  "name": "Glass Stairs",
+  "items": 15,
+  "obstacles": 2,
+  "idea": "A staircase of snapped glass cubes runs down from the top left, a big tomato on every step. Shatter a step and what is above tumbles; the bottom right exit is narrow.",
+  "bot": {
+   "won": true,
+   "used": 11,
    "final": 0.998,
-   "wins": 2,
-   "runs": 2
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "13": {
+  "name": "Glass Lids",
+  "items": 246,
+  "obstacles": 6,
+  "idea": "Two chambers of tiny balls, each closed by a glass plank; between them a stack of cones on a narrow slot. Two strokes empty the chambers, the cones need work.",
+  "bot": {
+   "won": true,
+   "used": 22,
+   "final": 1,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "14": {
+  "name": "Hourglass",
+  "items": 15,
+  "obstacles": 4,
+  "idea": "Two funnels stacked. The top one is plugged by a coconut under a heap of apples; the bottom one is narrower than an apple, so every apple needs one more cut.",
+  "bot": {
+   "won": true,
+   "used": 19,
+   "final": 0.997,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "15": {
+  "name": "Log Jam",
+  "items": 19,
+  "obstacles": 7,
+  "idea": "HARD. Three striped logs rest on two wall ledges as a lid over nothing, carrying a heap of oranges; below, a comb with 0.9 slots. Logs are long: cut them where the pieces can turn and drop, then cut the oranges.",
+  "bot": {
+   "won": true,
+   "used": 27,
+   "final": 0.999,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "16": {
+  "name": "Glass Well",
+  "items": 15,
+  "obstacles": 8,
+  "idea": "A well of five snapped glass balls over a 0.6 slot, and two side lanes of apples over 0.34 slots: an apple needs two cuts there. One stroke down the well shatters the whole column.",
+  "bot": {
+   "won": true,
+   "used": 12,
+   "final": 0.998,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "17": {
+  "name": "Layer Cake",
+  "items": 203,
+  "obstacles": 4,
+  "idea": "Three layers split by two snapped planks: tiny balls on top, tomatoes in the middle, melons at the bottom on a comb. Cut from the bottom up or the top down: the order changes how many strokes you need.",
+  "bot": {
+   "won": true,
+   "used": 22,
+   "final": 0.998,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "18": {
+  "name": "Pole Ramps",
+  "items": 10,
+  "obstacles": 2,
+  "idea": "Two snapped striped poles hang as ramps sloping down to the walls, with a row of oranges resting against each wall. Cut a pole and its oranges fall to the gap below.",
+  "bot": {
+   "won": true,
+   "used": 19,
+   "final": 0.999,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "19": {
+  "name": "Zigzag Vault",
+  "items": 10,
+  "obstacles": 4,
+  "idea": "SUPER HARD. Triangles out of both walls make a zigzag path with 0.7 turns. Melons and avocados must go through every turn: cut them small up top, or cut them again at every turn.",
+  "bot": {
+   "won": true,
+   "used": 22,
+   "final": 0.999,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "20": {
+  "name": "Glass Tower",
+  "items": 19,
+  "obstacles": 3,
+  "idea": "A tower of snapped glass cubes on a post, a wooden plank as every third floor. Glass shatters, but the planks fall as long pieces onto two wedges with a 1.0 gap.",
+  "bot": {
+   "won": true,
+   "used": 10,
+   "final": 1,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "21": {
+  "name": "Ball Funnels",
+  "items": 242,
+  "obstacles": 4,
+  "idea": "Two funnels stacked, both full of tiny balls, each mouth plugged by a smiley. Open the top plug and the balls only reach the second plug.",
+  "bot": {
+   "won": true,
+   "used": 13,
+   "final": 1,
+   "wins": 3,
+   "runs": 3
   }
  },
  "22": {
-  "name": "Plank Cage",
-  "items": 93,
-  "obstacles": 3,
-  "reskin": {
-   "Orange": "Tomato",
-   "Watermelon": "Melon"
-  },
-  "mirrored": false,
+  "name": "Brick Wall",
+  "items": 41,
+  "obstacles": 2,
+  "idea": "A wall of snapped bricks in running bond across the screen, with tomatoes and two melons on top. Each brick hangs from the one under it: cut low and the courses above come down with it.",
   "bot": {
-   "won": false,
-   "used": null,
-   "final": 0.821,
-   "wins": 0,
-   "runs": 2
+   "won": true,
+   "used": 13,
+   "final": 0.999,
+   "wins": 3,
+   "runs": 3
   }
  },
  "23": {
-  "name": "Checker Wall",
-  "items": 40,
-  "obstacles": 11,
-  "reskin": {},
-  "mirrored": true,
+  "name": "Twin Silos",
+  "items": 279,
+  "obstacles": 4,
+  "idea": "Two silos of tiny balls, each sealed at the bottom by a glass plank; between them three melons stand on a 0.6 slot.",
   "bot": {
    "won": true,
-   "used": 23,
-   "final": 1.0,
-   "wins": 2,
-   "runs": 2
+   "used": 24,
+   "final": 1,
+   "wins": 3,
+   "runs": 3
   }
  },
  "24": {
-  "name": "Banana Heap",
-  "items": 68,
-  "obstacles": 2,
-  "reskin": {
-   "Apple": "Peach",
-   "Watermelon": "Melon",
-   "Coconaut": "Snowball"
-  },
-  "mirrored": true,
-  "bot": {
-   "won": false,
-   "used": null,
-   "final": 0.239,
-   "wins": 0,
-   "runs": 2
-  }
- },
- "25": {
-  "name": "Lemon Grove",
-  "items": 57,
-  "obstacles": 8,
-  "reskin": {
-   "Mandarin": "Tomato",
-   "Pear": "Lemon"
-  },
-  "mirrored": false,
-  "bot": {
-   "won": false,
-   "used": null,
-   "final": 0.622,
-   "wins": 0,
-   "runs": 2
-  }
- },
- "26": {
-  "name": "Avocado Spikes",
-  "items": 8,
-  "obstacles": 9,
-  "reskin": {
-   "Pear": "Avocado"
-  },
-  "mirrored": true,
-  "bot": {
-   "won": false,
-   "used": 29,
-   "final": 0.996,
-   "wins": 1,
-   "runs": 2
-  }
- },
- "27": {
-  "name": "Melon Lattice",
-  "items": 59,
-  "obstacles": 6,
-  "reskin": {
-   "Watermelon": "Melon"
-  },
-  "mirrored": true,
-  "bot": {
-   "won": false,
-   "used": null,
-   "final": 0.718,
-   "wins": 0,
-   "runs": 2
-  }
- },
- "28": {
-  "name": "Smiley Pegs",
-  "items": 4,
-  "obstacles": 6,
-  "reskin": {
-   "Sphere": "Smile"
-  },
-  "mirrored": true,
+  "name": "Avalanche Steps",
+  "items": 10,
+  "obstacles": 4,
+  "idea": "Four shelves from alternate walls make a staircase. A mixed heap starts on the top shelf; a melon blocks the gap at the end of every shelf.",
   "bot": {
    "won": true,
    "used": 17,
-   "final": 1.0,
-   "wins": 2,
-   "runs": 2
+   "final": 1,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "25": {
+  "name": "Lemon Teeth",
+  "items": 28,
+  "obstacles": 6,
+  "idea": "HARD. A snapped plank lid holds a big heap of tomatoes; under it, lemons sit in teeth with 0.55 notches. Tomatoes are wider than the notches too: every piece counts.",
+  "bot": {
+   "won": true,
+   "used": 23,
+   "final": 0.997,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "26": {
+  "name": "Plinko",
+  "items": 6,
+  "obstacles": 18,
+  "idea": "A board of round pegs in four staggered rows with 0.8 gaps. Six big avocados drop in and stick between the pegs: aim strokes that cross several of them.",
+  "bot": {
+   "won": true,
+   "used": 10,
+   "final": 0.999,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "27": {
+  "name": "Honeycomb",
+  "items": 33,
+  "obstacles": 3,
+  "idea": "A snapped honeycomb of oranges and glass balls fills the screen; the cells below hold the cells above. Glass shatters, oranges drop to 0.7 gaps.",
+  "bot": {
+   "won": true,
+   "used": 19,
+   "final": 0.999,
+   "wins": 3,
+   "runs": 3
+  }
+ },
+ "28": {
+  "name": "Giant Smileys",
+  "items": 3,
+  "obstacles": 9,
+  "idea": "Three giant smileys on three cradles at different heights, above a row of diamonds with 0.8 gaps. Each one takes three or four cuts.",
+  "bot": {
+   "won": true,
+   "used": 18,
+   "final": 0.992,
+   "wins": 3,
+   "runs": 3
   }
  },
  "29": {
-  "name": "Orange Column",
-  "items": 52,
-  "obstacles": 3,
-  "reskin": {},
-  "mirrored": false,
+  "name": "The Vault",
+  "items": 207,
+  "obstacles": 5,
+  "idea": "SUPER HARD. A pit of tiny balls on a glass plank; under it two snapped poles cross in an X holding two melons in its arms; two more melons and the tomatoes wait in the teeth with 0.5 notches at the bottom.",
   "bot": {
-   "won": false,
-   "used": null,
-   "final": 0.763,
-   "wins": 0,
-   "runs": 2
+   "won": true,
+   "used": 24,
+   "final": 1,
+   "wins": 3,
+   "runs": 3
   }
  },
  "30": {
-  "name": "Twin Pillars",
-  "items": 272,
-  "obstacles": 11,
-  "reskin": {},
-  "mirrored": false,
+  "name": "Grand Cascade",
+  "items": 385,
+  "obstacles": 2,
+  "idea": "Three chambers of tiny balls stacked up the screen, split by snapped planks, each plank also holding a pomegranate; at the bottom a funnel with a 1.0 slot.",
   "bot": {
    "won": true,
-   "used": 21,
-   "final": 1.0,
-   "wins": 2,
-   "runs": 2
+   "used": 20,
+   "final": 1,
+   "wins": 3,
+   "runs": 3
   }
  }
 }
