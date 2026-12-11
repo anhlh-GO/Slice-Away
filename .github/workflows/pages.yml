@@ -41,6 +41,13 @@ jobs:
           cd tools/shots && npm ci --silent && npx playwright-core install --with-deps chromium > /dev/null && cd ../..
           FULL=""; [ "${{ inputs.full_shots }}" = "true" ] && FULL="--full"
           node tools/shots/render.mjs --site _site --out _site/shots --prev /tmp/prev/shots $FULL
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Level sheet (xlsx with the screenshots)
+        run: |
+          pip install -q openpyxl pillow
+          python tools/shots/make_xlsx.py --shots _site/shots --out _site/shots/levels_sheet.xlsx
       - name: Publish to gh-pages
         run: |
           cd _site

@@ -12,6 +12,8 @@ from openpyxl import Workbook
 from openpyxl.drawing.image import Image as XImage
 from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
+from openpyxl.drawing.spreadsheet_drawing import TwoCellAnchor, AnchorMarker
+EMU = 9525
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SITE = 'https://anhlh-go.github.io/Slice-Away/'
@@ -82,7 +84,11 @@ for ri, r in enumerate(rows[1:], 2):
         if c in img_col:
             url = r[src[img_col[c]]]
             x = thumb(local(url))
-            if x: ws.add_image(x, cell.coordinate)
+            if x:   # anchored to its own cell (move and size with cells) so filtering/hiding rows keeps images in place
+                pad = 4 * EMU
+                x.anchor = TwoCellAnchor(editAs='twoCell', _from=AnchorMarker(col=ci - 1, colOff=pad, row=ri - 1, rowOff=pad),
+                                         to=AnchorMarker(col=ci - 1, colOff=pad + TW * EMU, row=ri - 1, rowOff=pad + TH * EMU))
+                ws.add_image(x)
             elif url: missing += 1
             continue
         if c == 'Link so sánh':
@@ -98,7 +104,7 @@ info = wb.create_sheet('Ghi chú')
 for line in ['Ảnh chụp level bằng chính game (370×800), chụp tự động khi deploy lên GitHub Pages.',
              'Bot: 1 lần chơi của bot tham lam. "Thắng N nhát" = thắng dùng N nhát; "Thua x%" = hết lượt, phá được x% item.',
              'Bản IDE chỉ có level 1–30.',
-             'Tạo lại file mới nhất: python tools/shots/make_xlsx.py',
+             'Bản mới nhất (tự tạo lại mỗi lần push lên main): ' + SITE + 'shots/levels_sheet.xlsx',
              'Xem trực tiếp: ' + SITE + 'compare.html']:
     info.append([line]); info.cell(info.max_row, 1).font = Font(name=F, size=10)
 info.column_dimensions['A'].width = 110
