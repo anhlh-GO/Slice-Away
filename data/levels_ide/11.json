@@ -1,0 +1,638 @@
+{
+ "name": "11 Glass Pedestal",
+ "tag": 0,
+ "tutorialKey": "glass",
+ "moveCount": 30,
+ "passPercent": 1,
+ "killDroppedPieces": true,
+ "basket": {
+  "x": 0,
+  "y": -3.5
+ },
+ "parents": [],
+ "spawns": [
+  {
+   "id": 1,
+   "parent": 0,
+   "position": {
+    "x": -2.2,
+    "y": 1.52
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 2,
+   "parent": 0,
+   "position": {
+    "x": 0,
+    "y": 1.52
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 3,
+   "parent": 0,
+   "position": {
+    "x": 2.2,
+    "y": 1.52
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 4,
+   "parent": 0,
+   "position": {
+    "x": -2.2,
+    "y": 2.62
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 5,
+   "parent": 0,
+   "position": {
+    "x": 0,
+    "y": 2.62
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 6,
+   "parent": 0,
+   "position": {
+    "x": 2.2,
+    "y": 2.62
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 7,
+   "parent": 0,
+   "position": {
+    "x": -2.2,
+    "y": 3.72
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 8,
+   "parent": 0,
+   "position": {
+    "x": 0,
+    "y": 3.72
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 9,
+   "parent": 0,
+   "position": {
+    "x": 2.2,
+    "y": 3.72
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1.08,
+    "y": 1.08,
+    "z": 1.08
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 10,
+   "parent": 0,
+   "position": {
+    "x": -1.2776,
+    "y": 4.9741
+   },
+   "key": "Melon",
+   "rotation": {
+    "x": 29.664,
+    "y": -7.453,
+    "z": 49.03
+   },
+   "scale": {
+    "x": 1.25,
+    "y": 1.25,
+    "z": 1.25
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 9.46
+  },
+  {
+   "id": 11,
+   "parent": 0,
+   "position": {
+    "x": 0.9295,
+    "y": 4.9751
+   },
+   "key": "Melon",
+   "rotation": {
+    "x": 29.664,
+    "y": -7.453,
+    "z": 49.03
+   },
+   "scale": {
+    "x": 1.25,
+    "y": 1.25,
+    "z": 1.25
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 8.45
+  },
+  {
+   "id": 13,
+   "parent": 0,
+   "position": {
+    "x": -2.7946,
+    "y": 4.669
+   },
+   "key": "Apple",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 31.12
+  },
+  {
+   "id": 14,
+   "parent": 0,
+   "position": {
+    "x": -2.4386,
+    "y": 6.0655
+   },
+   "key": "Apple",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 12.83
+  },
+  {
+   "id": 15,
+   "parent": 0,
+   "position": {
+    "x": -1.6337,
+    "y": 6.3698
+   },
+   "key": "Apple",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 15.74
+  },
+  {
+   "id": 16,
+   "parent": 0,
+   "position": {
+    "x": -0.2643,
+    "y": 6.034
+   },
+   "key": "Apple",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 34.74
+  },
+  {
+   "id": 17,
+   "parent": 0,
+   "position": {
+    "x": 2.5217,
+    "y": 5.481
+   },
+   "key": "Apple",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -42.99
+  },
+  {
+   "id": 18,
+   "parent": 0,
+   "position": {
+    "x": 2.8128,
+    "y": 4.6631
+   },
+   "key": "Apple",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -22.24
+  },
+  {
+   "id": 19,
+   "parent": 0,
+   "position": {
+    "x": -2.7918,
+    "y": 6.9144
+   },
+   "key": "Apple",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -9.41
+  },
+  {
+   "id": 23,
+   "parent": 0,
+   "position": {
+    "x": 1.8728,
+    "y": 6.1762
+   },
+   "key": "Apple",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 1
+  },
+  {
+   "id": 24,
+   "parent": 0,
+   "position": {
+    "x": 2.8345,
+    "y": 6.2662
+   },
+   "key": "Apple",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -11.09
+  }
+ ],
+ "obstacles": [
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 0,
+    "y": 0.64
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -0.45,
+     "y": -0.34
+    },
+    {
+     "x": 0.45,
+     "y": -0.34
+    },
+    {
+     "x": 0.45,
+     "y": 0.34
+    },
+    {
+     "x": -0.45,
+     "y": 0.34
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": -2.485,
+    "y": 0.74
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -0.735,
+     "y": -0.24
+    },
+    {
+     "x": 0.735,
+     "y": -0.24
+    },
+    {
+     "x": 0.735,
+     "y": 0.24
+    },
+    {
+     "x": -0.735,
+     "y": 0.24
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 2.485,
+    "y": 0.74
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -0.735,
+     "y": -0.24
+    },
+    {
+     "x": 0.735,
+     "y": -0.24
+    },
+    {
+     "x": 0.735,
+     "y": 0.24
+    },
+    {
+     "x": -0.735,
+     "y": 0.24
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "type": 1,
+   "form": 0,
+   "parent": 0,
+   "position": {
+    "x": 0,
+    "y": -0.9
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 3.6,
+    "y": 0.26,
+    "z": 0.5
+   },
+   "speed": 32,
+   "mass": 1000,
+   "spin": 0
+  }
+ ],
+ "routes": []
+}

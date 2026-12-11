@@ -1,0 +1,85 @@
+{
+ "name": "01 Big Pomegranate",
+ "tag": 0,
+ "tutorialKey": "",
+ "moveCount": 30,
+ "passPercent": 1,
+ "killDroppedPieces": true,
+ "basket": {
+  "x": 0,
+  "y": -3.5
+ },
+ "parents": [],
+ "spawns": [
+  {
+   "id": 1,
+   "parent": 0,
+   "position": {
+    "x": 0.3067,
+    "y": 2.1982
+   },
+   "key": "Pomegranete",
+   "rotation": {
+    "x": 0.36,
+    "y": 180,
+    "z": -2.209
+   },
+   "scale": {
+    "x": 1.25,
+    "y": 1.25,
+    "z": 1.25
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -10.45
+  }
+ ],
+ "obstacles": [
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 0,
+    "y": 0.45
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -0.6,
+     "y": -0.45
+    },
+    {
+     "x": 0.6,
+     "y": -0.45
+    },
+    {
+     "x": 0.6,
+     "y": 0.45
+    },
+    {
+     "x": -0.6,
+     "y": 0.45
+    }
+   ]
+  }
+ ],
+ "routes": []
+}

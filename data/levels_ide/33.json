@@ -1,0 +1,1368 @@
+{
+ "name": "33 Tulip",
+ "tag": 0,
+ "tutorialKey": "",
+ "moveCount": 30,
+ "passPercent": 1,
+ "killDroppedPieces": true,
+ "basket": {
+  "x": 0,
+  "y": -3.5
+ },
+ "parents": [],
+ "spawns": [
+  {
+   "id": 1,
+   "parent": 0,
+   "position": {
+    "x": -1.6071,
+    "y": 3.7179
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 2,
+   "parent": 0,
+   "position": {
+    "x": -0.8071,
+    "y": 3.7179
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 3,
+   "parent": 0,
+   "position": {
+    "x": -0.0071,
+    "y": 3.7179
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 4,
+   "parent": 0,
+   "position": {
+    "x": 0.7929,
+    "y": 3.7179
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 5,
+   "parent": 0,
+   "position": {
+    "x": 1.5929,
+    "y": 3.7179
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 6,
+   "parent": 0,
+   "position": {
+    "x": -1.2071,
+    "y": 4.3979
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 7,
+   "parent": 0,
+   "position": {
+    "x": -0.4071,
+    "y": 4.3979
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 8,
+   "parent": 0,
+   "position": {
+    "x": 0.3929,
+    "y": 4.3979
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 9,
+   "parent": 0,
+   "position": {
+    "x": 1.1929,
+    "y": 4.3979
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 10,
+   "parent": 0,
+   "position": {
+    "x": -0.8071,
+    "y": 5.0779
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 11,
+   "parent": 0,
+   "position": {
+    "x": -0.0071,
+    "y": 5.0779
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 12,
+   "parent": 0,
+   "position": {
+    "x": 0.7929,
+    "y": 5.0779
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 13,
+   "parent": 0,
+   "position": {
+    "x": -0.4071,
+    "y": 5.7579
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 14,
+   "parent": 0,
+   "position": {
+    "x": 0.3929,
+    "y": 5.7579
+   },
+   "key": "Tomato",
+   "rotation": {
+    "x": -13.201,
+    "y": 27.129,
+    "z": -5.624
+   },
+   "scale": {
+    "x": 0.73,
+    "y": 0.73,
+    "z": 0.73
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 15,
+   "parent": 0,
+   "position": {
+    "x": -0.0007,
+    "y": 6.4833
+   },
+   "key": "Lemon",
+   "rotation": {
+    "x": 107.562,
+    "y": -42.821,
+    "z": -59.101
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "snap": true
+  },
+  {
+   "id": 16,
+   "parent": 0,
+   "position": {
+    "x": -2.8839,
+    "y": 0.7468
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 134.99
+  },
+  {
+   "id": 17,
+   "parent": 0,
+   "position": {
+    "x": -0.6198,
+    "y": 2.1798
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -104.2
+  },
+  {
+   "id": 18,
+   "parent": 0,
+   "position": {
+    "x": -1.8814,
+    "y": 0.8983
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -37.66
+  },
+  {
+   "id": 22,
+   "parent": 0,
+   "position": {
+    "x": 1.1377,
+    "y": 2.4362
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -101.45
+  },
+  {
+   "id": 23,
+   "parent": 0,
+   "position": {
+    "x": 0.6102,
+    "y": 2.2124
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -115.88
+  },
+  {
+   "id": 24,
+   "parent": 0,
+   "position": {
+    "x": 2.8871,
+    "y": 0.7864
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -79.78
+  },
+  {
+   "id": 25,
+   "parent": 0,
+   "position": {
+    "x": -1.0081,
+    "y": 0.9387
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -131.5
+  },
+  {
+   "id": 26,
+   "parent": 0,
+   "position": {
+    "x": -1.3103,
+    "y": 2.4397
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -95.44
+  },
+  {
+   "id": 27,
+   "parent": 0,
+   "position": {
+    "x": -1.9007,
+    "y": 4.4008
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -1.65
+  },
+  {
+   "id": 28,
+   "parent": 0,
+   "position": {
+    "x": -1.6005,
+    "y": 5.0164
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 24.77
+  },
+  {
+   "id": 30,
+   "parent": 0,
+   "position": {
+    "x": 2.1299,
+    "y": 4.1859
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -107.63
+  },
+  {
+   "id": 31,
+   "parent": 0,
+   "position": {
+    "x": 1.7837,
+    "y": 2.5813
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -164.33
+  },
+  {
+   "id": 32,
+   "parent": 0,
+   "position": {
+    "x": 1.59,
+    "y": 0.9668
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 224.89
+  },
+  {
+   "id": 33,
+   "parent": 0,
+   "position": {
+    "x": 0.9056,
+    "y": 0.9855
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 203.01
+  },
+  {
+   "id": 34,
+   "parent": 0,
+   "position": {
+    "x": -2.9876,
+    "y": 4.8591
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 3.06
+  },
+  {
+   "id": 35,
+   "parent": 0,
+   "position": {
+    "x": -2.3577,
+    "y": 4.8353
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 28.26
+  },
+  {
+   "id": 36,
+   "parent": 0,
+   "position": {
+    "x": -2.1575,
+    "y": 5.3845
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 71.39
+  },
+  {
+   "id": 37,
+   "parent": 0,
+   "position": {
+    "x": -1.2942,
+    "y": 5.6062
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -81.57
+  },
+  {
+   "id": 38,
+   "parent": 0,
+   "position": {
+    "x": 1.0763,
+    "y": 5.884
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -132.36
+  },
+  {
+   "id": 39,
+   "parent": 0,
+   "position": {
+    "x": 1.8535,
+    "y": 4.751
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -71.43
+  },
+  {
+   "id": 40,
+   "parent": 0,
+   "position": {
+    "x": 2.3249,
+    "y": 3.5972
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -60.59
+  },
+  {
+   "id": 41,
+   "parent": 0,
+   "position": {
+    "x": 2.9153,
+    "y": 3.2592
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -40.77
+  },
+  {
+   "id": 42,
+   "parent": 0,
+   "position": {
+    "x": 2.8868,
+    "y": 2.6117
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -46.09
+  },
+  {
+   "id": 43,
+   "parent": 0,
+   "position": {
+    "x": -2.9349,
+    "y": 5.5619
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 16.09
+  },
+  {
+   "id": 44,
+   "parent": 0,
+   "position": {
+    "x": -2.4983,
+    "y": 5.9775
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 33.44
+  },
+  {
+   "id": 45,
+   "parent": 0,
+   "position": {
+    "x": -1.8402,
+    "y": 6.0057
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -8.48
+  },
+  {
+   "id": 46,
+   "parent": 0,
+   "position": {
+    "x": -1.0237,
+    "y": 6.1514
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -21.64
+  },
+  {
+   "id": 47,
+   "parent": 0,
+   "position": {
+    "x": 1.8279,
+    "y": 5.7297
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -85.56
+  },
+  {
+   "id": 48,
+   "parent": 0,
+   "position": {
+    "x": 1.4574,
+    "y": 5.2804
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -110.64
+  },
+  {
+   "id": 49,
+   "parent": 0,
+   "position": {
+    "x": 2.5322,
+    "y": 4.6858
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 3.19
+  },
+  {
+   "id": 50,
+   "parent": 0,
+   "position": {
+    "x": 2.9388,
+    "y": 5.108
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 47.03
+  },
+  {
+   "id": 51,
+   "parent": 0,
+   "position": {
+    "x": 2.8887,
+    "y": 3.9252
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 63.16
+  },
+  {
+   "id": 52,
+   "parent": 0,
+   "position": {
+    "x": -1.4966,
+    "y": 6.5386
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 63.02
+  },
+  {
+   "id": 53,
+   "parent": 0,
+   "position": {
+    "x": -0.613,
+    "y": 6.7262
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -8.74
+  },
+  {
+   "id": 54,
+   "parent": 0,
+   "position": {
+    "x": 2.9252,
+    "y": 5.8207
+   },
+   "key": "Strawberry",
+   "rotation": {
+    "x": -14.862,
+    "y": 2.435,
+    "z": -27.34
+   },
+   "scale": {
+    "x": 1.6,
+    "y": 1.6,
+    "z": 1.6
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -168.13
+  },
+  {
+   "id": 55,
+   "parent": 0,
+   "position": {
+    "x": 2.2654,
+    "y": 5.2796
+   },
+   "key": "Kiwi",
+   "rotation": {
+    "x": 2.634,
+    "y": 10.108,
+    "z": -15.091
+   },
+   "scale": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.9
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -57.78
+  }
+ ],
+ "obstacles": [
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 0,
+    "y": -0.075
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -2.65,
+     "y": 0.675
+    },
+    {
+     "x": 2.65,
+     "y": 0.675
+    },
+    {
+     "x": 1.5,
+     "y": -0.675
+    },
+    {
+     "x": -1.5,
+     "y": -0.675
+    }
+   ],
+   "_rev": true
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 0,
+    "y": 1.675
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -0.25,
+     "y": -1.075
+    },
+    {
+     "x": 0.25,
+     "y": -1.075
+    },
+    {
+     "x": 0.25,
+     "y": 1.075
+    },
+    {
+     "x": -0.25,
+     "y": 1.075
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": -1.3625,
+    "y": 1.825
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": 1.1125,
+     "y": -0.675
+    },
+    {
+     "x": -0.9875,
+     "y": 0.125
+    },
+    {
+     "x": -1.2375,
+     "y": 0.625
+    },
+    {
+     "x": 1.1125,
+     "y": -0.075
+    }
+   ],
+   "_rev": true
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 1.3625,
+    "y": 1.825
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -1.1125,
+     "y": -0.675
+    },
+    {
+     "x": 0.9875,
+     "y": 0.125
+    },
+    {
+     "x": 1.2375,
+     "y": 0.625
+    },
+    {
+     "x": -1.1125,
+     "y": -0.075
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 0,
+    "y": 3.075
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -2.05,
+     "y": 0.325
+    },
+    {
+     "x": 2.05,
+     "y": 0.325
+    },
+    {
+     "x": 0.7,
+     "y": -0.325
+    },
+    {
+     "x": -0.7,
+     "y": -0.325
+    }
+   ],
+   "_rev": true
+  }
+ ],
+ "routes": []
+}

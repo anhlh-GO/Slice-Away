@@ -1,0 +1,4356 @@
+{
+ "name": "34 Marble Hopper",
+ "tag": 0,
+ "tutorialKey": "",
+ "moveCount": 30,
+ "passPercent": 1,
+ "killDroppedPieces": true,
+ "basket": {
+  "x": 0,
+  "y": -3.5
+ },
+ "parents": [],
+ "spawns": [
+  {
+   "id": 1,
+   "parent": 0,
+   "position": {
+    "x": -0.028,
+    "y": 2.2705
+   },
+   "key": "Coconaut",
+   "rotation": {
+    "x": 4.773,
+    "y": -2.839,
+    "z": -6.615
+   },
+   "scale": {
+    "x": 0.95,
+    "y": 0.95,
+    "z": 0.95
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 11.03
+  },
+  {
+   "id": 8,
+   "parent": 0,
+   "position": {
+    "x": -0.8466,
+    "y": 2.5316
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -15.18
+  },
+  {
+   "id": 9,
+   "parent": 0,
+   "position": {
+    "x": -0.741,
+    "y": 2.7938
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -68.94
+  },
+  {
+   "id": 10,
+   "parent": 0,
+   "position": {
+    "x": -0.534,
+    "y": 3.0584
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -23.31
+  },
+  {
+   "id": 11,
+   "parent": 0,
+   "position": {
+    "x": 0.0183,
+    "y": 3.212
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -109.32
+  },
+  {
+   "id": 12,
+   "parent": 0,
+   "position": {
+    "x": 0.7067,
+    "y": 2.8152
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -5.54
+  },
+  {
+   "id": 13,
+   "parent": 0,
+   "position": {
+    "x": 0.8594,
+    "y": 2.5348
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -34.08
+  },
+  {
+   "id": 14,
+   "parent": 0,
+   "position": {
+    "x": 1.0155,
+    "y": 2.7831
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 14.05
+  },
+  {
+   "id": 25,
+   "parent": 0,
+   "position": {
+    "x": -1.0517,
+    "y": 2.8496
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -11.61
+  },
+  {
+   "id": 26,
+   "parent": 0,
+   "position": {
+    "x": -0.8287,
+    "y": 3.0636
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -4.51
+  },
+  {
+   "id": 27,
+   "parent": 0,
+   "position": {
+    "x": -0.7212,
+    "y": 3.3683
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -20.4
+  },
+  {
+   "id": 28,
+   "parent": 0,
+   "position": {
+    "x": -0.2579,
+    "y": 3.1581
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 16.97
+  },
+  {
+   "id": 29,
+   "parent": 0,
+   "position": {
+    "x": 0.2891,
+    "y": 3.134
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -18.88
+  },
+  {
+   "id": 30,
+   "parent": 0,
+   "position": {
+    "x": 0.5763,
+    "y": 3.1053
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 38.52
+  },
+  {
+   "id": 31,
+   "parent": 0,
+   "position": {
+    "x": 0.87,
+    "y": 3.0672
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -40.73
+  },
+  {
+   "id": 32,
+   "parent": 0,
+   "position": {
+    "x": 1.1746,
+    "y": 3.0381
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 12.3
+  },
+  {
+   "id": 43,
+   "parent": 0,
+   "position": {
+    "x": -1.2709,
+    "y": 3.1887
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -14.57
+  },
+  {
+   "id": 44,
+   "parent": 0,
+   "position": {
+    "x": -0.9877,
+    "y": 3.2665
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 18.55
+  },
+  {
+   "id": 45,
+   "parent": 0,
+   "position": {
+    "x": -0.8813,
+    "y": 3.6205
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -55.22
+  },
+  {
+   "id": 46,
+   "parent": 0,
+   "position": {
+    "x": -0.4423,
+    "y": 3.3672
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -46.86
+  },
+  {
+   "id": 47,
+   "parent": 0,
+   "position": {
+    "x": 0.1428,
+    "y": 3.4786
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -13.15
+  },
+  {
+   "id": 48,
+   "parent": 0,
+   "position": {
+    "x": 0.4235,
+    "y": 3.3858
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -18.61
+  },
+  {
+   "id": 49,
+   "parent": 0,
+   "position": {
+    "x": 0.7205,
+    "y": 3.3964
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 2.99
+  },
+  {
+   "id": 50,
+   "parent": 0,
+   "position": {
+    "x": 1.022,
+    "y": 3.3067
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 14.34
+  },
+  {
+   "id": 51,
+   "parent": 0,
+   "position": {
+    "x": 1.3252,
+    "y": 3.2918
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 11.51
+  },
+  {
+   "id": 60,
+   "parent": 0,
+   "position": {
+    "x": -1.4325,
+    "y": 3.4605
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -12.7
+  },
+  {
+   "id": 61,
+   "parent": 0,
+   "position": {
+    "x": -1.1516,
+    "y": 3.4828
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -47.62
+  },
+  {
+   "id": 62,
+   "parent": 0,
+   "position": {
+    "x": -0.6832,
+    "y": 3.8468
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -44.94
+  },
+  {
+   "id": 63,
+   "parent": 0,
+   "position": {
+    "x": -0.4422,
+    "y": 3.6638
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -45.99
+  },
+  {
+   "id": 64,
+   "parent": 0,
+   "position": {
+    "x": -0.1616,
+    "y": 3.4985
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -9
+  },
+  {
+   "id": 65,
+   "parent": 0,
+   "position": {
+    "x": 0.5295,
+    "y": 3.6595
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 38.39
+  },
+  {
+   "id": 66,
+   "parent": 0,
+   "position": {
+    "x": 0.7548,
+    "y": 3.8528
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 41.73
+  },
+  {
+   "id": 67,
+   "parent": 0,
+   "position": {
+    "x": 0.9173,
+    "y": 3.612
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -6.4
+  },
+  {
+   "id": 68,
+   "parent": 0,
+   "position": {
+    "x": 1.2005,
+    "y": 3.549
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -11.84
+  },
+  {
+   "id": 69,
+   "parent": 0,
+   "position": {
+    "x": 1.4838,
+    "y": 3.549
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 8.73
+  },
+  {
+   "id": 74,
+   "parent": 0,
+   "position": {
+    "x": -1.3627,
+    "y": 4.0413
+   },
+   "key": "Mango",
+   "rotation": {
+    "x": -69.445,
+    "y": 108.817,
+    "z": 83.266
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 4.15
+  },
+  {
+   "id": 75,
+   "parent": 0,
+   "position": {
+    "x": 0.023,
+    "y": 4.0641
+   },
+   "key": "Mango",
+   "rotation": {
+    "x": -69.445,
+    "y": 108.817,
+    "z": 83.266
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -5.57
+  },
+  {
+   "id": 76,
+   "parent": 0,
+   "position": {
+    "x": 1.3646,
+    "y": 4.1142
+   },
+   "key": "Mango",
+   "rotation": {
+    "x": -69.445,
+    "y": 108.817,
+    "z": 83.266
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 0.36
+  },
+  {
+   "id": 79,
+   "parent": 0,
+   "position": {
+    "x": -2.1131,
+    "y": 4.53
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -56.65
+  },
+  {
+   "id": 80,
+   "parent": 0,
+   "position": {
+    "x": -1.9314,
+    "y": 4.2588
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 29.61
+  },
+  {
+   "id": 81,
+   "parent": 0,
+   "position": {
+    "x": -1.8211,
+    "y": 4.4954
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -17.59
+  },
+  {
+   "id": 82,
+   "parent": 0,
+   "position": {
+    "x": -1.5745,
+    "y": 4.6285
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 25.18
+  },
+  {
+   "id": 83,
+   "parent": 0,
+   "position": {
+    "x": -0.7851,
+    "y": 4.3708
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 30.32
+  },
+  {
+   "id": 84,
+   "parent": 0,
+   "position": {
+    "x": -0.6303,
+    "y": 4.1338
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 37.88
+  },
+  {
+   "id": 85,
+   "parent": 0,
+   "position": {
+    "x": -0.477,
+    "y": 4.4549
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 18.77
+  },
+  {
+   "id": 86,
+   "parent": 0,
+   "position": {
+    "x": 0.3478,
+    "y": 4.6369
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -45.45
+  },
+  {
+   "id": 87,
+   "parent": 0,
+   "position": {
+    "x": 0.5684,
+    "y": 4.451
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -47.14
+  },
+  {
+   "id": 88,
+   "parent": 0,
+   "position": {
+    "x": 0.6941,
+    "y": 4.1656
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -11.01
+  },
+  {
+   "id": 89,
+   "parent": 0,
+   "position": {
+    "x": 0.8562,
+    "y": 4.4397
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 1.99
+  },
+  {
+   "id": 90,
+   "parent": 0,
+   "position": {
+    "x": 1.559,
+    "y": 4.7199
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 30.78
+  },
+  {
+   "id": 91,
+   "parent": 0,
+   "position": {
+    "x": 1.8386,
+    "y": 4.594
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 36.98
+  },
+  {
+   "id": 92,
+   "parent": 0,
+   "position": {
+    "x": 1.9901,
+    "y": 4.3322
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 58.26
+  },
+  {
+   "id": 93,
+   "parent": 0,
+   "position": {
+    "x": 2.1444,
+    "y": 4.5835
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 54.42
+  },
+  {
+   "id": 95,
+   "parent": 0,
+   "position": {
+    "x": -2.0641,
+    "y": 5.1623
+   },
+   "key": "Mango",
+   "rotation": {
+    "x": -69.445,
+    "y": 108.817,
+    "z": 83.266
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -52.92
+  },
+  {
+   "id": 96,
+   "parent": 0,
+   "position": {
+    "x": -1.0525,
+    "y": 4.9389
+   },
+   "key": "Mango",
+   "rotation": {
+    "x": -69.445,
+    "y": 108.817,
+    "z": 83.266
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -22.85
+  },
+  {
+   "id": 97,
+   "parent": 0,
+   "position": {
+    "x": -0.08,
+    "y": 5.0263
+   },
+   "key": "Mango",
+   "rotation": {
+    "x": -69.445,
+    "y": 108.817,
+    "z": 83.266
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": 42.7
+  },
+  {
+   "id": 98,
+   "parent": 0,
+   "position": {
+    "x": 0.9272,
+    "y": 5.0044
+   },
+   "key": "Mango",
+   "rotation": {
+    "x": -69.445,
+    "y": 108.817,
+    "z": 83.266
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -3.52
+  },
+  {
+   "id": 99,
+   "parent": 0,
+   "position": {
+    "x": 1.9977,
+    "y": 5.1613
+   },
+   "key": "Mango",
+   "rotation": {
+    "x": -69.445,
+    "y": 108.817,
+    "z": 83.266
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 0,
+   "color": -1,
+   "angle": -2.01
+  },
+  {
+   "id": 100,
+   "parent": 0,
+   "position": {
+    "x": -2.8185,
+    "y": 5.6636
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -57.17
+  },
+  {
+   "id": 101,
+   "parent": 0,
+   "position": {
+    "x": -2.6585,
+    "y": 5.4018
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 34.12
+  },
+  {
+   "id": 102,
+   "parent": 0,
+   "position": {
+    "x": -2.4972,
+    "y": 5.6761
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 24.48
+  },
+  {
+   "id": 103,
+   "parent": 0,
+   "position": {
+    "x": -1.6635,
+    "y": 5.6399
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -22.7
+  },
+  {
+   "id": 104,
+   "parent": 0,
+   "position": {
+    "x": -1.4584,
+    "y": 5.4108
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 32.91
+  },
+  {
+   "id": 105,
+   "parent": 0,
+   "position": {
+    "x": -1.1767,
+    "y": 5.5521
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 45.28
+  },
+  {
+   "id": 106,
+   "parent": 0,
+   "position": {
+    "x": -0.8704,
+    "y": 5.564
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 46.17
+  },
+  {
+   "id": 107,
+   "parent": 0,
+   "position": {
+    "x": -0.605,
+    "y": 5.3989
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 1.52
+  },
+  {
+   "id": 108,
+   "parent": 0,
+   "position": {
+    "x": -0.3733,
+    "y": 5.6101
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -5.37
+  },
+  {
+   "id": 109,
+   "parent": 0,
+   "position": {
+    "x": -0.0567,
+    "y": 5.6878
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -4.27
+  },
+  {
+   "id": 110,
+   "parent": 0,
+   "position": {
+    "x": 0.255,
+    "y": 5.6158
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 27.34
+  },
+  {
+   "id": 111,
+   "parent": 0,
+   "position": {
+    "x": 0.5456,
+    "y": 5.5125
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -19.02
+  },
+  {
+   "id": 112,
+   "parent": 0,
+   "position": {
+    "x": 0.8389,
+    "y": 5.6231
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 20.42
+  },
+  {
+   "id": 113,
+   "parent": 0,
+   "position": {
+    "x": 1.2003,
+    "y": 5.5856
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -23.21
+  },
+  {
+   "id": 114,
+   "parent": 0,
+   "position": {
+    "x": 1.5207,
+    "y": 5.5633
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 51.99
+  },
+  {
+   "id": 115,
+   "parent": 0,
+   "position": {
+    "x": 1.7944,
+    "y": 5.7333
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -18.86
+  },
+  {
+   "id": 116,
+   "parent": 0,
+   "position": {
+    "x": 2.4807,
+    "y": 5.6476
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -57.58
+  },
+  {
+   "id": 117,
+   "parent": 0,
+   "position": {
+    "x": 2.6365,
+    "y": 5.3693
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 14.73
+  },
+  {
+   "id": 118,
+   "parent": 0,
+   "position": {
+    "x": -2.9816,
+    "y": 5.9223
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -14.36
+  },
+  {
+   "id": 119,
+   "parent": 0,
+   "position": {
+    "x": -2.6596,
+    "y": 5.9425
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 15.96
+  },
+  {
+   "id": 120,
+   "parent": 0,
+   "position": {
+    "x": -2.0757,
+    "y": 5.7919
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 17.04
+  },
+  {
+   "id": 121,
+   "parent": 0,
+   "position": {
+    "x": -1.7918,
+    "y": 5.9078
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 66.94
+  },
+  {
+   "id": 122,
+   "parent": 0,
+   "position": {
+    "x": -1.4697,
+    "y": 5.8812
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 2.16
+  },
+  {
+   "id": 123,
+   "parent": 0,
+   "position": {
+    "x": -1.1636,
+    "y": 5.8606
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -0.2
+  },
+  {
+   "id": 124,
+   "parent": 0,
+   "position": {
+    "x": -0.8595,
+    "y": 5.8663
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -1.88
+  },
+  {
+   "id": 125,
+   "parent": 0,
+   "position": {
+    "x": -0.5561,
+    "y": 5.8582
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -3.48
+  },
+  {
+   "id": 126,
+   "parent": 0,
+   "position": {
+    "x": -0.2469,
+    "y": 5.904
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -8.37
+  },
+  {
+   "id": 127,
+   "parent": 0,
+   "position": {
+    "x": 0.128,
+    "y": 5.9099
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 2.91
+  },
+  {
+   "id": 128,
+   "parent": 0,
+   "position": {
+    "x": 0.4325,
+    "y": 5.8814
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 7.03
+  },
+  {
+   "id": 129,
+   "parent": 0,
+   "position": {
+    "x": 0.7356,
+    "y": 5.8973
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -29.72
+  },
+  {
+   "id": 130,
+   "parent": 0,
+   "position": {
+    "x": 1.054,
+    "y": 5.868
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -6.11
+  },
+  {
+   "id": 131,
+   "parent": 0,
+   "position": {
+    "x": 1.3737,
+    "y": 5.8503
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 26.84
+  },
+  {
+   "id": 132,
+   "parent": 0,
+   "position": {
+    "x": 1.6488,
+    "y": 5.9924
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -62.16
+  },
+  {
+   "id": 133,
+   "parent": 0,
+   "position": {
+    "x": 2.1959,
+    "y": 5.7704
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 24.65
+  },
+  {
+   "id": 134,
+   "parent": 0,
+   "position": {
+    "x": 2.7941,
+    "y": 5.6237
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -121.77
+  },
+  {
+   "id": 135,
+   "parent": 0,
+   "position": {
+    "x": 2.9513,
+    "y": 5.8766
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 12.59
+  },
+  {
+   "id": 136,
+   "parent": 0,
+   "position": {
+    "x": -3.0871,
+    "y": 6.2178
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -0.2
+  },
+  {
+   "id": 137,
+   "parent": 0,
+   "position": {
+    "x": -2.8042,
+    "y": 6.2296
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 0.62
+  },
+  {
+   "id": 138,
+   "parent": 0,
+   "position": {
+    "x": -2.3401,
+    "y": 5.9453
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -28.13
+  },
+  {
+   "id": 139,
+   "parent": 0,
+   "position": {
+    "x": -1.913,
+    "y": 6.1839
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 28.5
+  },
+  {
+   "id": 140,
+   "parent": 0,
+   "position": {
+    "x": -1.6084,
+    "y": 6.1719
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -5.84
+  },
+  {
+   "id": 141,
+   "parent": 0,
+   "position": {
+    "x": -1.3056,
+    "y": 6.1521
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -3.41
+  },
+  {
+   "id": 142,
+   "parent": 0,
+   "position": {
+    "x": -1.0024,
+    "y": 6.1464
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -5.17
+  },
+  {
+   "id": 143,
+   "parent": 0,
+   "position": {
+    "x": -0.6954,
+    "y": 6.1448
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -4.61
+  },
+  {
+   "id": 144,
+   "parent": 0,
+   "position": {
+    "x": -0.3876,
+    "y": 6.1662
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -9.41
+  },
+  {
+   "id": 145,
+   "parent": 0,
+   "position": {
+    "x": -0.0605,
+    "y": 6.1554
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -0.05
+  },
+  {
+   "id": 146,
+   "parent": 0,
+   "position": {
+    "x": 0.2663,
+    "y": 6.1712
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 9.77
+  },
+  {
+   "id": 147,
+   "parent": 0,
+   "position": {
+    "x": 0.5769,
+    "y": 6.168
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -30.49
+  },
+  {
+   "id": 148,
+   "parent": 0,
+   "position": {
+    "x": 0.8944,
+    "y": 6.1579
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 10.85
+  },
+  {
+   "id": 149,
+   "parent": 0,
+   "position": {
+    "x": 1.2119,
+    "y": 6.1465
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 19.82
+  },
+  {
+   "id": 150,
+   "parent": 0,
+   "position": {
+    "x": 1.5001,
+    "y": 6.2485
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -18.08
+  },
+  {
+   "id": 151,
+   "parent": 0,
+   "position": {
+    "x": 1.9787,
+    "y": 6.0001
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -13.62
+  },
+  {
+   "id": 152,
+   "parent": 0,
+   "position": {
+    "x": 2.632,
+    "y": 5.9251
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 25.75
+  },
+  {
+   "id": 153,
+   "parent": 0,
+   "position": {
+    "x": 3.0907,
+    "y": 6.1437
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": 45.91
+  },
+  {
+   "id": 154,
+   "parent": 0,
+   "position": {
+    "x": -2.9577,
+    "y": 6.514
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -45.9
+  },
+  {
+   "id": 155,
+   "parent": 0,
+   "position": {
+    "x": -2.5054,
+    "y": 6.2255
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -3.05
+  },
+  {
+   "id": 156,
+   "parent": 0,
+   "position": {
+    "x": -2.205,
+    "y": 6.2327
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 34.29
+  },
+  {
+   "id": 157,
+   "parent": 0,
+   "position": {
+    "x": -1.7514,
+    "y": 6.4531
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 30.17
+  },
+  {
+   "id": 158,
+   "parent": 0,
+   "position": {
+    "x": -1.4448,
+    "y": 6.445
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -1.32
+  },
+  {
+   "id": 159,
+   "parent": 0,
+   "position": {
+    "x": -1.1422,
+    "y": 6.4322
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -3.13
+  },
+  {
+   "id": 160,
+   "parent": 0,
+   "position": {
+    "x": -0.8378,
+    "y": 6.4296
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -4.37
+  },
+  {
+   "id": 161,
+   "parent": 0,
+   "position": {
+    "x": -0.5307,
+    "y": 6.4365
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -6.51
+  },
+  {
+   "id": 162,
+   "parent": 0,
+   "position": {
+    "x": -0.2165,
+    "y": 6.4351
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 0.18
+  },
+  {
+   "id": 163,
+   "parent": 0,
+   "position": {
+    "x": 0.092,
+    "y": 6.4376
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 0.8
+  },
+  {
+   "id": 164,
+   "parent": 0,
+   "position": {
+    "x": 0.4071,
+    "y": 6.445
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 9.73
+  },
+  {
+   "id": 165,
+   "parent": 0,
+   "position": {
+    "x": 0.7149,
+    "y": 6.4391
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 8.33
+  },
+  {
+   "id": 166,
+   "parent": 0,
+   "position": {
+    "x": 1.0226,
+    "y": 6.4403
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 8.98
+  },
+  {
+   "id": 167,
+   "parent": 0,
+   "position": {
+    "x": 1.3279,
+    "y": 6.4893
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -11.25
+  },
+  {
+   "id": 168,
+   "parent": 0,
+   "position": {
+    "x": 1.8144,
+    "y": 6.2687
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -36.76
+  },
+  {
+   "id": 169,
+   "parent": 0,
+   "position": {
+    "x": 2.3452,
+    "y": 6.039
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -19.92
+  },
+  {
+   "id": 170,
+   "parent": 0,
+   "position": {
+    "x": 2.7739,
+    "y": 6.2024
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 27.62
+  },
+  {
+   "id": 171,
+   "parent": 0,
+   "position": {
+    "x": 3.0935,
+    "y": 6.4469
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -1.73
+  },
+  {
+   "id": 172,
+   "parent": 0,
+   "position": {
+    "x": -3.0934,
+    "y": 6.8084
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -1.58
+  },
+  {
+   "id": 173,
+   "parent": 0,
+   "position": {
+    "x": -2.6525,
+    "y": 6.5117
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -1.72
+  },
+  {
+   "id": 174,
+   "parent": 0,
+   "position": {
+    "x": -2.3502,
+    "y": 6.5124
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -4.02
+  },
+  {
+   "id": 175,
+   "parent": 0,
+   "position": {
+    "x": -2.0461,
+    "y": 6.513
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 31.81
+  },
+  {
+   "id": 176,
+   "parent": 0,
+   "position": {
+    "x": -1.59,
+    "y": 6.7345
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 41.45
+  },
+  {
+   "id": 177,
+   "parent": 0,
+   "position": {
+    "x": -1.2844,
+    "y": 6.722
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -1.48
+  },
+  {
+   "id": 178,
+   "parent": 0,
+   "position": {
+    "x": -0.9802,
+    "y": 6.7137
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -2.26
+  },
+  {
+   "id": 179,
+   "parent": 0,
+   "position": {
+    "x": -0.6751,
+    "y": 6.7143
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -3.22
+  },
+  {
+   "id": 180,
+   "parent": 0,
+   "position": {
+    "x": -0.3678,
+    "y": 6.7154
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -2.18
+  },
+  {
+   "id": 181,
+   "parent": 0,
+   "position": {
+    "x": -0.0613,
+    "y": 6.7161
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -2.27
+  },
+  {
+   "id": 182,
+   "parent": 0,
+   "position": {
+    "x": 0.2453,
+    "y": 6.7197
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -2.27
+  },
+  {
+   "id": 183,
+   "parent": 0,
+   "position": {
+    "x": 0.5525,
+    "y": 6.7215
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -1.44
+  },
+  {
+   "id": 184,
+   "parent": 0,
+   "position": {
+    "x": 0.8569,
+    "y": 6.7226
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -2.63
+  },
+  {
+   "id": 185,
+   "parent": 0,
+   "position": {
+    "x": 1.1604,
+    "y": 6.7375
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -11.86
+  },
+  {
+   "id": 186,
+   "parent": 0,
+   "position": {
+    "x": 1.6342,
+    "y": 6.5394
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -40.15
+  },
+  {
+   "id": 187,
+   "parent": 0,
+   "position": {
+    "x": 2.1361,
+    "y": 6.2778
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -15.58
+  },
+  {
+   "id": 188,
+   "parent": 0,
+   "position": {
+    "x": 2.4842,
+    "y": 6.3148
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 27.15
+  },
+  {
+   "id": 189,
+   "parent": 0,
+   "position": {
+    "x": 2.8119,
+    "y": 6.5137
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 31.36
+  },
+  {
+   "id": 190,
+   "parent": 0,
+   "position": {
+    "x": -2.7983,
+    "y": 6.7984
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -46.42
+  },
+  {
+   "id": 191,
+   "parent": 0,
+   "position": {
+    "x": -2.4973,
+    "y": 6.7968
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -0.83
+  },
+  {
+   "id": 192,
+   "parent": 0,
+   "position": {
+    "x": -2.194,
+    "y": 6.7978
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -0.67
+  },
+  {
+   "id": 193,
+   "parent": 0,
+   "position": {
+    "x": -1.8907,
+    "y": 6.7999
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 41.13
+  },
+  {
+   "id": 194,
+   "parent": 0,
+   "position": {
+    "x": -1.431,
+    "y": 7.0118
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 44.74
+  },
+  {
+   "id": 195,
+   "parent": 0,
+   "position": {
+    "x": -1.1273,
+    "y": 7.0021
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -0.1
+  },
+  {
+   "id": 196,
+   "parent": 0,
+   "position": {
+    "x": -0.8223,
+    "y": 6.9984
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -1.23
+  },
+  {
+   "id": 197,
+   "parent": 0,
+   "position": {
+    "x": -0.5161,
+    "y": 6.9988
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -1.77
+  },
+  {
+   "id": 198,
+   "parent": 0,
+   "position": {
+    "x": -0.2093,
+    "y": 6.9996
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -2.36
+  },
+  {
+   "id": 199,
+   "parent": 0,
+   "position": {
+    "x": 0.0977,
+    "y": 7.0015
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -3.4
+  },
+  {
+   "id": 200,
+   "parent": 0,
+   "position": {
+    "x": 0.4054,
+    "y": 7.0039
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -3.9
+  },
+  {
+   "id": 201,
+   "parent": 0,
+   "position": {
+    "x": 0.7135,
+    "y": 7.005
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -4.93
+  },
+  {
+   "id": 202,
+   "parent": 0,
+   "position": {
+    "x": 1.0249,
+    "y": 7.0111
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -11.29
+  },
+  {
+   "id": 203,
+   "parent": 0,
+   "position": {
+    "x": 1.4589,
+    "y": 6.8167
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -24.61
+  },
+  {
+   "id": 204,
+   "parent": 0,
+   "position": {
+    "x": 1.9391,
+    "y": 6.5609
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -40.66
+  },
+  {
+   "id": 205,
+   "parent": 0,
+   "position": {
+    "x": 2.2355,
+    "y": 6.5804
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": 2.36
+  },
+  {
+   "id": 206,
+   "parent": 0,
+   "position": {
+    "x": 2.5362,
+    "y": 6.6226
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -12
+  },
+  {
+   "id": 207,
+   "parent": 0,
+   "position": {
+    "x": 3.0868,
+    "y": 6.754
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 4,
+   "angle": -0.53
+  },
+  {
+   "id": 208,
+   "parent": 0,
+   "position": {
+    "x": -3.084,
+    "y": 7.118
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -1.58
+  },
+  {
+   "id": 209,
+   "parent": 0,
+   "position": {
+    "x": -2.6622,
+    "y": 7.0945
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": 3.49
+  },
+  {
+   "id": 210,
+   "parent": 0,
+   "position": {
+    "x": -2.3519,
+    "y": 7.0857
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": 2.47
+  },
+  {
+   "id": 211,
+   "parent": 0,
+   "position": {
+    "x": -2.0436,
+    "y": 7.0841
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": 1.21
+  },
+  {
+   "id": 212,
+   "parent": 0,
+   "position": {
+    "x": -1.7365,
+    "y": 7.0873
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -0.37
+  },
+  {
+   "id": 213,
+   "parent": 0,
+   "position": {
+    "x": -1.2838,
+    "y": 7.2977
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": 2.22
+  },
+  {
+   "id": 214,
+   "parent": 0,
+   "position": {
+    "x": -0.9742,
+    "y": 7.2849
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": 1.05
+  },
+  {
+   "id": 215,
+   "parent": 0,
+   "position": {
+    "x": -0.6662,
+    "y": 7.2828
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -0.51
+  },
+  {
+   "id": 216,
+   "parent": 0,
+   "position": {
+    "x": -0.358,
+    "y": 7.2831
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -1.62
+  },
+  {
+   "id": 217,
+   "parent": 0,
+   "position": {
+    "x": -0.0495,
+    "y": 7.2841
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -2.62
+  },
+  {
+   "id": 218,
+   "parent": 0,
+   "position": {
+    "x": 0.2597,
+    "y": 7.2864
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -3.58
+  },
+  {
+   "id": 219,
+   "parent": 0,
+   "position": {
+    "x": 0.5696,
+    "y": 7.2879
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -4.35
+  },
+  {
+   "id": 220,
+   "parent": 0,
+   "position": {
+    "x": 0.8861,
+    "y": 7.2899
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -11.13
+  },
+  {
+   "id": 221,
+   "parent": 0,
+   "position": {
+    "x": 1.2942,
+    "y": 7.1627
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -10.97
+  },
+  {
+   "id": 222,
+   "parent": 0,
+   "position": {
+    "x": 1.771,
+    "y": 6.8344
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -43.36
+  },
+  {
+   "id": 223,
+   "parent": 0,
+   "position": {
+    "x": 2.0755,
+    "y": 6.8572
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -0.67
+  },
+  {
+   "id": 224,
+   "parent": 0,
+   "position": {
+    "x": 2.3866,
+    "y": 6.8896
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -8.12
+  },
+  {
+   "id": 225,
+   "parent": 0,
+   "position": {
+    "x": 2.7767,
+    "y": 6.8333
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -0.23
+  },
+  {
+   "id": 239,
+   "parent": 0,
+   "position": {
+    "x": 1.5972,
+    "y": 7.1033
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -10.28
+  },
+  {
+   "id": 240,
+   "parent": 0,
+   "position": {
+    "x": 1.9126,
+    "y": 7.1299
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -1.72
+  },
+  {
+   "id": 241,
+   "parent": 0,
+   "position": {
+    "x": 2.2224,
+    "y": 7.1558
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -2.73
+  },
+  {
+   "id": 242,
+   "parent": 0,
+   "position": {
+    "x": 2.5437,
+    "y": 7.1687
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -34.68
+  },
+  {
+   "id": 243,
+   "parent": 0,
+   "position": {
+    "x": 3.0878,
+    "y": 7.0622
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": 0.16
+  },
+  {
+   "id": 261,
+   "parent": 0,
+   "position": {
+    "x": 2.8422,
+    "y": 7.2582
+   },
+   "key": "Sphere",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 0.33,
+    "y": 0.33,
+    "z": 0.33
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": 7.93
+  }
+ ],
+ "obstacles": [
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": -1.885,
+    "y": 3.1375
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -1.335,
+     "y": 2.8625
+    },
+    {
+     "x": 1.335,
+     "y": -1.3875
+    },
+    {
+     "x": 1.335,
+     "y": -1.9375
+    },
+    {
+     "x": -1.335,
+     "y": 0.4625
+    }
+   ],
+   "_rev": true
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 1.885,
+    "y": 3.1375
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": 1.335,
+     "y": 2.8625
+    },
+    {
+     "x": -1.335,
+     "y": -1.3875
+    },
+    {
+     "x": -1.335,
+     "y": -1.9375
+    },
+    {
+     "x": 1.335,
+     "y": 0.4625
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": -1.5,
+    "y": -0.3
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": 0.4763,
+     "y": 0.275
+    },
+    {
+     "x": 0,
+     "y": 0.55
+    },
+    {
+     "x": -0.4763,
+     "y": 0.275
+    },
+    {
+     "x": -0.4763,
+     "y": -0.275
+    },
+    {
+     "x": 0,
+     "y": -0.55
+    },
+    {
+     "x": 0.4763,
+     "y": -0.275
+    }
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "parent": 0,
+   "start": {
+    "x": -1.5,
+    "y": -0.3
+   },
+   "end": {
+    "x": 1.5,
+    "y": -0.3
+   },
+   "speed": 1.1,
+   "direction": 1
+  }
+ ]
+}

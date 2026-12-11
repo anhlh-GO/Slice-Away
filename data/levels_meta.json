@@ -1,0 +1,9469 @@
+{
+"files": {
+"1": {
+"moves": 30,
+"items": 1,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Watermelon": 1
+},
+"big": 1,
+"obstacles": 1,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 4.45,
+"bottom": 4.45,
+"spread": 0.0,
+"itemsPerMove": 0.03
+},
+"10": {
+"moves": 30,
+"items": 235,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 225,
+"Coconaut": 10
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"snap": 10
+},
+"tut": "",
+"top": 9.62,
+"bottom": 1.43,
+"spread": 6.06,
+"itemsPerMove": 7.83
+},
+"100": {
+"moves": 30,
+"items": 23,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere_Star": 23
+},
+"big": 11,
+"obstacles": 5,
+"routes": 3,
+"mech": {
+"seesaw": 5,
+"moving": 3
+},
+"tut": "",
+"top": 16.54,
+"bottom": 7.84,
+"spread": 5.53,
+"itemsPerMove": 0.77
+},
+"101": {
+"moves": 30,
+"items": 43,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Strawberry": 38,
+"Pyramid": 5
+},
+"big": 43,
+"obstacles": 0,
+"routes": 0,
+"mech": {
+"nail": 10
+},
+"tut": "nail",
+"top": 12.25,
+"bottom": 1.73,
+"spread": 5.68,
+"itemsPerMove": 1.43
+},
+"102": {
+"moves": 30,
+"items": 32,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tomato": 19,
+"Corn": 8,
+"Torus": 5
+},
+"big": 5,
+"obstacles": 0,
+"routes": 0,
+"mech": {
+"nail": 24
+},
+"tut": "",
+"top": 10.29,
+"bottom": 1.02,
+"spread": 5.42,
+"itemsPerMove": 1.07
+},
+"103": {
+"moves": 35,
+"items": 64,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tomato": 37,
+"Lemon": 24,
+"Box": 3
+},
+"big": 5,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"nail": 7,
+"curved": 8
+},
+"tut": "",
+"top": 11.68,
+"bottom": 0.98,
+"spread": 5.84,
+"itemsPerMove": 1.83
+},
+"104": {
+"moves": 30,
+"items": 55,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Plus": 44,
+"Cucumber": 11
+},
+"big": 0,
+"obstacles": 20,
+"routes": 0,
+"mech": {
+"glass": 20
+},
+"tut": "",
+"top": 16.25,
+"bottom": 0.64,
+"spread": 4.99,
+"itemsPerMove": 1.83
+},
+"105": {
+"moves": 38,
+"items": 27,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Carrot": 12,
+"Cucumber": 8,
+"Sphere": 7
+},
+"big": 0,
+"obstacles": 11,
+"routes": 0,
+"mech": {
+"glass": 7,
+"bladeproof": 3,
+"rotator": 4
+},
+"tut": "",
+"top": 12.19,
+"bottom": 3.02,
+"spread": 5.42,
+"itemsPerMove": 0.71
+},
+"106": {
+"moves": 35,
+"items": 61,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 44,
+"Carrot": 12,
+"Corn": 5
+},
+"big": 0,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"nail": 17
+},
+"tut": "",
+"top": 10.5,
+"bottom": 0.5,
+"spread": 5.89,
+"itemsPerMove": 1.74
+},
+"107": {
+"moves": 30,
+"items": 18,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Mango": 12,
+"Banana": 6
+},
+"big": 0,
+"obstacles": 10,
+"routes": 4,
+"mech": {
+"seesaw": 4,
+"moving": 4
+},
+"tut": "",
+"top": 14.26,
+"bottom": 6.75,
+"spread": 4.98,
+"itemsPerMove": 0.6
+},
+"108": {
+"moves": 33,
+"items": 326,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 278,
+"Cone_Star": 48
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"nail": 24
+},
+"tut": "",
+"top": 12.84,
+"bottom": 0.12,
+"spread": 5.8,
+"itemsPerMove": 9.88
+},
+"109": {
+"moves": 34,
+"items": 47,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Tomato": 26,
+"Eggplant": 21
+},
+"big": 0,
+"obstacles": 12,
+"routes": 0,
+"mech": {
+"curved": 4
+},
+"tut": "",
+"top": 10.67,
+"bottom": 0.01,
+"spread": 5.52,
+"itemsPerMove": 1.38
+},
+"11": {
+"moves": 30,
+"items": 42,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere": 42
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"glass": 29
+},
+"tut": "glass",
+"top": 49.05,
+"bottom": 0.91,
+"spread": 4.67,
+"itemsPerMove": 1.4
+},
+"110": {
+"moves": 33,
+"items": 20,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Capsule": 17,
+"Corn": 3
+},
+"big": 1,
+"obstacles": 0,
+"routes": 0,
+"mech": {
+"nail": 23
+},
+"tut": "",
+"top": 7.35,
+"bottom": 0.67,
+"spread": 5.43,
+"itemsPerMove": 0.61
+},
+"111": {
+"moves": 30,
+"items": 24,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Capsule": 15,
+"Box": 6,
+"Sphere": 3
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"glass": 6
+},
+"tut": "",
+"top": 9.36,
+"bottom": 0.86,
+"spread": 4.7,
+"itemsPerMove": 0.8
+},
+"112": {
+"moves": 33,
+"items": 61,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Strawberry": 35,
+"Lemon": 14,
+"Mandarin": 12
+},
+"big": 47,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"rotator": 2,
+"spin": 2,
+"curved": 2
+},
+"tut": "",
+"top": 14.37,
+"bottom": 4.26,
+"spread": 5.86,
+"itemsPerMove": 1.85
+},
+"113": {
+"moves": 35,
+"items": 29,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Orange": 22,
+"Melon": 7
+},
+"big": 0,
+"obstacles": 11,
+"routes": 0,
+"mech": {
+"curved": 8,
+"bladeproof": 2,
+"seesaw": 3
+},
+"tut": "",
+"top": 10.99,
+"bottom": 1.05,
+"spread": 5.53,
+"itemsPerMove": 0.83
+},
+"114": {
+"moves": 35,
+"items": 9,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Orange": 6,
+"Cylinder_Striped": 3
+},
+"big": 3,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"nail": 6
+},
+"tut": "",
+"top": 10.91,
+"bottom": 1.79,
+"spread": 5.32,
+"itemsPerMove": 0.26
+},
+"115": {
+"moves": 30,
+"items": 31,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Cauliflower": 31
+},
+"big": 0,
+"obstacles": 6,
+"routes": 4,
+"mech": {
+"glass": 18,
+"bladeproof": 4,
+"moving": 4
+},
+"tut": "",
+"top": 13.86,
+"bottom": 4.19,
+"spread": 5.38,
+"itemsPerMove": 1.03
+},
+"116": {
+"moves": 30,
+"items": 29,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Carrot": 21,
+"Cauliflower": 8
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"rotator": 3,
+"curved": 3
+},
+"tut": "",
+"top": 21.59,
+"bottom": 7.72,
+"spread": 4.52,
+"itemsPerMove": 0.97
+},
+"117": {
+"moves": 32,
+"items": 17,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Tomato": 13,
+"Cauliflower": 4
+},
+"big": 0,
+"obstacles": 5,
+"routes": 2,
+"mech": {
+"seesaw": 2,
+"moving": 2
+},
+"tut": "",
+"top": 8.54,
+"bottom": 2.56,
+"spread": 4.88,
+"itemsPerMove": 0.53
+},
+"118": {
+"moves": 30,
+"items": 273,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Sphere": 224,
+"Carrot": 23,
+"Box": 20,
+"Plus": 6
+},
+"big": 42,
+"obstacles": 7,
+"routes": 2,
+"mech": {
+"glass": 26,
+"moving": 2
+},
+"tut": "",
+"top": 56.57,
+"bottom": 2.52,
+"spread": 5.94,
+"itemsPerMove": 9.1
+},
+"119": {
+"moves": 30,
+"items": 44,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Apple": 36,
+"Banana": 8
+},
+"big": 1,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"spin": 4,
+"bladeproof": 4
+},
+"tut": "",
+"top": 12.72,
+"bottom": 0.96,
+"spread": 5.62,
+"itemsPerMove": 1.47
+},
+"12": {
+"moves": 30,
+"items": 65,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Box": 33,
+"Sphere": 16,
+"Orange": 9,
+"Apple": 7
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"glass": 49,
+"snap": 65
+},
+"tut": "",
+"top": 15.52,
+"bottom": 1.48,
+"spread": 5.17,
+"itemsPerMove": 2.17
+},
+"120": {
+"moves": 30,
+"items": 43,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Pyramid": 36,
+"Cauliflower": 7
+},
+"big": 0,
+"obstacles": 9,
+"routes": 3,
+"mech": {
+"bladeproof": 3,
+"moving": 3
+},
+"tut": "",
+"top": 14.52,
+"bottom": 6.18,
+"spread": 5.2,
+"itemsPerMove": 1.43
+},
+"121": {
+"moves": 30,
+"items": 26,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Pyramid": 14,
+"Mango": 12
+},
+"big": 14,
+"obstacles": 16,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 10.6,
+"bottom": 0.13,
+"spread": 4.25,
+"itemsPerMove": 0.87
+},
+"122": {
+"moves": 33,
+"items": 36,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Lemon": 29,
+"Pumpkin": 4,
+"Coconaut": 3
+},
+"big": 0,
+"obstacles": 14,
+"routes": 0,
+"mech": {
+"seesaw": 5
+},
+"tut": "",
+"top": 11.27,
+"bottom": 0.25,
+"spread": 5.7,
+"itemsPerMove": 1.09
+},
+"123": {
+"moves": 28,
+"items": 27,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Lemon": 21,
+"Pumpkin": 6
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"spin": 2,
+"curved": 6
+},
+"tut": "",
+"top": 10.29,
+"bottom": 0.59,
+"spread": 5.95,
+"itemsPerMove": 0.96
+},
+"124": {
+"moves": 30,
+"items": 29,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 16,
+"Strawberry": 13
+},
+"big": 13,
+"obstacles": 16,
+"routes": 0,
+"mech": {
+"nail": 29,
+"curved": 16
+},
+"tut": "",
+"top": 7.05,
+"bottom": -0.05,
+"spread": 5.28,
+"itemsPerMove": 0.97
+},
+"125": {
+"moves": 30,
+"items": 20,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Onion": 12,
+"Cone_Star": 4,
+"Cauliflower": 4
+},
+"big": 4,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"nail": 14
+},
+"tut": "",
+"top": 11.49,
+"bottom": 1.24,
+"spread": 5.45,
+"itemsPerMove": 0.67
+},
+"126": {
+"moves": 37,
+"items": 21,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Onion": 14,
+"Cauliflower": 7
+},
+"big": 0,
+"obstacles": 13,
+"routes": 0,
+"mech": {
+"spin": 4,
+"curved": 4,
+"seesaw": 1
+},
+"tut": "",
+"top": 12.37,
+"bottom": 6.0,
+"spread": 5.18,
+"itemsPerMove": 0.57
+},
+"127": {
+"moves": 33,
+"items": 38,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Onion": 31,
+"Cylinder_Striped": 7
+},
+"big": 7,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"nail": 14
+},
+"tut": "",
+"top": 10.0,
+"bottom": 1.29,
+"spread": 5.63,
+"itemsPerMove": 1.15
+},
+"128": {
+"moves": 30,
+"items": 24,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Coconaut": 16,
+"Apple": 8
+},
+"big": 0,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"curved": 3,
+"bladeproof": 1
+},
+"tut": "",
+"top": 8.28,
+"bottom": 0.99,
+"spread": 5.36,
+"itemsPerMove": 0.8
+},
+"129": {
+"moves": 38,
+"items": 40,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Orange": 38,
+"Torus": 2
+},
+"big": 2,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"rotator": 3,
+"bladeproof": 3
+},
+"tut": "",
+"top": 40.97,
+"bottom": 1.58,
+"spread": 0.73,
+"itemsPerMove": 1.05
+},
+"13": {
+"moves": 35,
+"items": 134,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 128,
+"Pyramid": 6
+},
+"big": 4,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"glass": 128
+},
+"tut": "",
+"top": 10.73,
+"bottom": 1.79,
+"spread": 6.11,
+"itemsPerMove": 3.83
+},
+"130": {
+"moves": 34,
+"items": 29,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Onion": 20,
+"Cucumber": 9
+},
+"big": 1,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"bladeproof": 3,
+"curved": 2
+},
+"tut": "",
+"top": 8.76,
+"bottom": -0.41,
+"spread": 5.64,
+"itemsPerMove": 0.85
+},
+"131": {
+"moves": 28,
+"items": 10,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Box": 5,
+"Apple": 5
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"metal": 5
+},
+"tut": "solid",
+"top": 7.92,
+"bottom": 1.09,
+"spread": 2.79,
+"itemsPerMove": 0.36
+},
+"132": {
+"moves": 35,
+"items": 42,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 30,
+"Tomato": 8,
+"Cucumber": 4
+},
+"big": 12,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"metal": 30
+},
+"tut": "",
+"top": 18.77,
+"bottom": 2.6,
+"spread": 5.52,
+"itemsPerMove": 1.2
+},
+"133": {
+"moves": 30,
+"items": 37,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Box": 21,
+"Plus": 16
+},
+"big": 16,
+"obstacles": 2,
+"routes": 0,
+"mech": {
+"metal": 21
+},
+"tut": "",
+"top": 9.55,
+"bottom": 0.39,
+"spread": 4.21,
+"itemsPerMove": 1.23
+},
+"134": {
+"moves": 35,
+"items": 46,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Box": 34,
+"Sphere": 12
+},
+"big": 4,
+"obstacles": 2,
+"routes": 0,
+"mech": {
+"glass": 24,
+"snap": 46,
+"metal": 18,
+"curved": 2
+},
+"tut": "",
+"top": 10.7,
+"bottom": 1.13,
+"spread": 5.4,
+"itemsPerMove": 1.31
+},
+"135": {
+"moves": 30,
+"items": 24,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Avocado": 18,
+"Box": 3,
+"Watermelon": 3
+},
+"big": 3,
+"obstacles": 6,
+"routes": 3,
+"mech": {
+"snap": 3,
+"moving": 3
+},
+"tut": "",
+"top": 8.57,
+"bottom": 0.81,
+"spread": 5.73,
+"itemsPerMove": 0.8
+},
+"136": {
+"moves": 30,
+"items": 49,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Box": 49
+},
+"big": 0,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"metal": 25
+},
+"tut": "",
+"top": 9.41,
+"bottom": 0.39,
+"spread": 5.65,
+"itemsPerMove": 1.63
+},
+"137": {
+"moves": 30,
+"items": 32,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 17,
+"Melon": 9,
+"Coconaut": 6
+},
+"big": 0,
+"obstacles": 3,
+"routes": 2,
+"mech": {
+"metal": 17,
+"moving": 2
+},
+"tut": "",
+"top": 11.51,
+"bottom": 0.66,
+"spread": 5.52,
+"itemsPerMove": 1.07
+},
+"138": {
+"moves": 35,
+"items": 50,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Kiwi": 26,
+"Sphere": 18,
+"Watermelon": 6
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"metal": 18,
+"curved": 8
+},
+"tut": "",
+"top": 9.55,
+"bottom": 0.99,
+"spread": 5.86,
+"itemsPerMove": 1.43
+},
+"139": {
+"moves": 28,
+"items": 40,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Avocado": 26,
+"Cone_Star": 8,
+"Sphere": 4,
+"Box": 2
+},
+"big": 10,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"glass": 6,
+"bladeproof": 2
+},
+"tut": "",
+"top": 14.06,
+"bottom": 0.64,
+"spread": 5.62,
+"itemsPerMove": 1.43
+},
+"14": {
+"moves": 30,
+"items": 71,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Apple": 50,
+"Orange": 15,
+"Coconaut": 6
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"curved": 1
+},
+"tut": "",
+"top": 11.09,
+"bottom": 0.83,
+"spread": 5.78,
+"itemsPerMove": 2.37
+},
+"140": {
+"moves": 35,
+"items": 45,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 22,
+"Mango": 14,
+"Orange": 9
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"snap": 14,
+"metal": 22
+},
+"tut": "",
+"top": 8.7,
+"bottom": 0.7,
+"spread": 5.62,
+"itemsPerMove": 1.29
+},
+"141": {
+"moves": 30,
+"items": 16,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Avocado": 8,
+"Plus": 8
+},
+"big": 8,
+"obstacles": 11,
+"routes": 0,
+"mech": {
+"spin": 9,
+"bladeproof": 4,
+"curved": 8
+},
+"tut": "",
+"top": 7.32,
+"bottom": 3.08,
+"spread": 4.24,
+"itemsPerMove": 0.53
+},
+"142": {
+"moves": 25,
+"items": 22,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere": 22
+},
+"big": 5,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"metal": 17
+},
+"tut": "",
+"top": 9.41,
+"bottom": 0.36,
+"spread": 4.18,
+"itemsPerMove": 0.88
+},
+"143": {
+"moves": 30,
+"items": 44,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Pear": 20,
+"Avocado": 16,
+"Apple": 8
+},
+"big": 2,
+"obstacles": 7,
+"routes": 2,
+"mech": {
+"moving": 2
+},
+"tut": "",
+"top": 13.82,
+"bottom": 0.93,
+"spread": 5.56,
+"itemsPerMove": 1.47
+},
+"144": {
+"moves": 32,
+"items": 23,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Avocado": 17,
+"Pyramid": 6
+},
+"big": 6,
+"obstacles": 9,
+"routes": 1,
+"mech": {
+"moving": 1
+},
+"tut": "",
+"top": 8.78,
+"bottom": -0.07,
+"spread": 5.31,
+"itemsPerMove": 0.72
+},
+"145": {
+"moves": 32,
+"items": 23,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Pomegranete": 10,
+"Avocado": 9,
+"Cylinder": 4
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"nail": 12
+},
+"tut": "",
+"top": 7.72,
+"bottom": 0.12,
+"spread": 4.62,
+"itemsPerMove": 0.72
+},
+"146": {
+"moves": 32,
+"items": 101,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 53,
+"Mandarin": 44,
+"Pomegranete": 4
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"glass": 53,
+"bladeproof": 2
+},
+"tut": "",
+"top": 10.71,
+"bottom": 0.15,
+"spread": 5.96,
+"itemsPerMove": 3.16
+},
+"147": {
+"moves": 30,
+"items": 31,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Apple": 15,
+"Banana": 9,
+"Pomegranete": 7
+},
+"big": 0,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"bladeproof": 3,
+"rotator": 6
+},
+"tut": "",
+"top": 9.77,
+"bottom": 0.59,
+"spread": 5.37,
+"itemsPerMove": 1.03
+},
+"148": {
+"moves": 35,
+"items": 18,
+"queued": 5,
+"kinds": 4,
+"keys": {
+"Carrot": 9,
+"Cucumber": 4,
+"Cauliflower": 3,
+"Pumpkin": 2
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"seesaw": 2,
+"spawner": 1
+},
+"tut": "",
+"top": 13.81,
+"bottom": 6.67,
+"spread": 5.85,
+"itemsPerMove": 0.66
+},
+"149": {
+"moves": 38,
+"items": 52,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Bell_Pepper": 33,
+"Tomato": 11,
+"Eggplant": 8
+},
+"big": 0,
+"obstacles": 11,
+"routes": 0,
+"mech": {
+"bladeproof": 5
+},
+"tut": "",
+"top": 10.52,
+"bottom": 0.72,
+"spread": 5.63,
+"itemsPerMove": 1.37
+},
+"15": {
+"moves": 30,
+"items": 62,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Strawberry": 61,
+"Cylinder_Striped": 1
+},
+"big": 62,
+"obstacles": 5,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 11.7,
+"bottom": 3.24,
+"spread": 5.74,
+"itemsPerMove": 2.07
+},
+"150": {
+"moves": 38,
+"items": 36,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Eggplant": 15,
+"Mushroom": 13,
+"Corn": 8
+},
+"big": 3,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"curved": 2,
+"bladeproof": 3
+},
+"tut": "",
+"top": 9.17,
+"bottom": 0.37,
+"spread": 5.7,
+"itemsPerMove": 0.95
+},
+"151": {
+"moves": 34,
+"items": 40,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Strawberry": 20,
+"Sphere": 11,
+"Pomegranete": 9
+},
+"big": 0,
+"obstacles": 2,
+"routes": 0,
+"mech": {
+"metal": 11
+},
+"tut": "",
+"top": 8.42,
+"bottom": 0.45,
+"spread": 5.2,
+"itemsPerMove": 1.18
+},
+"152": {
+"moves": 36,
+"items": 33,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Carrot": 17,
+"Beet": 13,
+"Pumpkin": 3
+},
+"big": 0,
+"obstacles": 5,
+"routes": 2,
+"mech": {
+"moving": 2
+},
+"tut": "",
+"top": 10.09,
+"bottom": 0.49,
+"spread": 5.49,
+"itemsPerMove": 0.92
+},
+"153": {
+"moves": 32,
+"items": 39,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tomato": 23,
+"Lemon": 9,
+"Cauliflower": 7
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"seesaw": 2
+},
+"tut": "",
+"top": 9.96,
+"bottom": -0.32,
+"spread": 5.56,
+"itemsPerMove": 1.22
+},
+"154": {
+"moves": 32,
+"items": 12,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Pomegranete": 12
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"seesaw": 1
+},
+"tut": "",
+"top": 9.71,
+"bottom": 2.34,
+"spread": 4.93,
+"itemsPerMove": 0.38
+},
+"155": {
+"moves": 35,
+"items": 23,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Bell_Pepper": 14,
+"Patato": 9
+},
+"big": 0,
+"obstacles": 8,
+"routes": 1,
+"mech": {
+"nail": 46,
+"moving": 1
+},
+"tut": "",
+"top": 8.39,
+"bottom": 0.41,
+"spread": 5.28,
+"itemsPerMove": 0.66
+},
+"156": {
+"moves": 30,
+"items": 43,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Mango": 21,
+"Mandarin": 10,
+"Apple": 7,
+"Melon": 5
+},
+"big": 0,
+"obstacles": 5,
+"routes": 5,
+"mech": {
+"bladeproof": 2,
+"moving": 5
+},
+"tut": "",
+"top": 12.67,
+"bottom": 0.98,
+"spread": 5.64,
+"itemsPerMove": 1.43
+},
+"157": {
+"moves": 35,
+"items": 30,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Bell_Pepper": 13,
+"Tomato": 13,
+"Cucumber": 4
+},
+"big": 4,
+"obstacles": 7,
+"routes": 1,
+"mech": {
+"bladeproof": 2,
+"curved": 1,
+"moving": 1
+},
+"tut": "",
+"top": 8.7,
+"bottom": 0.52,
+"spread": 5.54,
+"itemsPerMove": 0.86
+},
+"158": {
+"moves": 35,
+"items": 90,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Kiwi": 43,
+"Sphere": 40,
+"Pomegranete": 7
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"metal": 40
+},
+"tut": "",
+"top": 10.3,
+"bottom": 0.98,
+"spread": 5.83,
+"itemsPerMove": 2.57
+},
+"159": {
+"moves": 36,
+"items": 69,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 39,
+"Sphere_Star": 30
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"spin": 1
+},
+"tut": "",
+"top": 10.49,
+"bottom": 0.78,
+"spread": 6.22,
+"itemsPerMove": 1.92
+},
+"16": {
+"moves": 30,
+"items": 46,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 26,
+"Strawberry": 15,
+"Banana": 5
+},
+"big": 15,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"glass": 13,
+"snap": 20
+},
+"tut": "",
+"top": 18.07,
+"bottom": 0.98,
+"spread": 5.03,
+"itemsPerMove": 1.53
+},
+"160": {
+"moves": 33,
+"items": 9,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Watermelon": 5,
+"Coconaut": 4
+},
+"big": 0,
+"obstacles": 12,
+"routes": 0,
+"mech": {
+"seesaw": 4
+},
+"tut": "",
+"top": 7.34,
+"bottom": 0.52,
+"spread": 4.34,
+"itemsPerMove": 0.27
+},
+"161": {
+"moves": 33,
+"items": 25,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Orange": 25
+},
+"big": 0,
+"obstacles": 16,
+"routes": 0,
+"mech": {
+"ice": 25
+},
+"tut": "ice",
+"top": 9.47,
+"bottom": -0.01,
+"spread": 4.75,
+"itemsPerMove": 0.76
+},
+"162": {
+"moves": 35,
+"items": 19,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Cucumber": 16,
+"Torus": 3
+},
+"big": 3,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"ice": 16
+},
+"tut": "",
+"top": 9.47,
+"bottom": 0.79,
+"spread": 4.65,
+"itemsPerMove": 0.54
+},
+"163": {
+"moves": 30,
+"items": 26,
+"queued": 74,
+"kinds": 3,
+"keys": {
+"Strawberry": 11,
+"Mango": 8,
+"Pear": 7
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"spawner": 2
+},
+"tut": "",
+"top": 10.85,
+"bottom": 1.57,
+"spread": 5.17,
+"itemsPerMove": 3.33
+},
+"164": {
+"moves": 39,
+"items": 23,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Box": 13,
+"Capsule": 10
+},
+"big": 1,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"nail": 20,
+"seesaw": 1
+},
+"tut": "",
+"top": 8.72,
+"bottom": 0.19,
+"spread": 5.46,
+"itemsPerMove": 0.59
+},
+"165": {
+"moves": 32,
+"items": 155,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Blueberry": 128,
+"Orange": 16,
+"Apple": 11
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"ice": 11
+},
+"tut": "",
+"top": 11.26,
+"bottom": 0.7,
+"spread": 5.9,
+"itemsPerMove": 4.84
+},
+"166": {
+"moves": 25,
+"items": 47,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Blueberry": 37,
+"Melon": 10
+},
+"big": 0,
+"obstacles": 13,
+"routes": 1,
+"mech": {
+"moving": 1
+},
+"tut": "",
+"top": 7.54,
+"bottom": 0.37,
+"spread": 5.93,
+"itemsPerMove": 1.88
+},
+"167": {
+"moves": 35,
+"items": 34,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Lemon": 22,
+"Pomegranete": 12
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"spin": 2
+},
+"tut": "",
+"top": 11.21,
+"bottom": 1.42,
+"spread": 5.53,
+"itemsPerMove": 0.97
+},
+"168": {
+"moves": 35,
+"items": 65,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Blueberry": 35,
+"Sphere": 24,
+"Pomegranete": 6
+},
+"big": 35,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"metal": 24
+},
+"tut": "",
+"top": 9.09,
+"bottom": -0.06,
+"spread": 5.86,
+"itemsPerMove": 1.86
+},
+"169": {
+"moves": 38,
+"items": 69,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Blueberry": 30,
+"Sphere": 25,
+"Mango": 14
+},
+"big": 30,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"ice": 30,
+"glass": 25,
+"spin": 1,
+"bladeproof": 1
+},
+"tut": "",
+"top": 13.11,
+"bottom": -0.23,
+"spread": 5.79,
+"itemsPerMove": 1.82
+},
+"17": {
+"moves": 30,
+"items": 30,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Apple": 21,
+"Coconaut": 5,
+"Watermelon": 4
+},
+"big": 3,
+"obstacles": 6,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 13.86,
+"bottom": 1.54,
+"spread": 5.49,
+"itemsPerMove": 1.0
+},
+"170": {
+"moves": 32,
+"items": 22,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Pomegranete": 12,
+"Avocado": 10
+},
+"big": 0,
+"obstacles": 13,
+"routes": 0,
+"mech": {
+"ice": 22
+},
+"tut": "",
+"top": 9.76,
+"bottom": 1.16,
+"spread": 4.92,
+"itemsPerMove": 0.69
+},
+"171": {
+"moves": 32,
+"items": 44,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Avocado": 25,
+"Blueberry": 19
+},
+"big": 15,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"seesaw": 2
+},
+"tut": "",
+"top": 9.25,
+"bottom": 3.53,
+"spread": 5.86,
+"itemsPerMove": 1.38
+},
+"172": {
+"moves": 29,
+"items": 51,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 37,
+"Apple": 14
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"glass": 12,
+"bladeproof": 2
+},
+"tut": "",
+"top": 9.37,
+"bottom": 1.08,
+"spread": 5.65,
+"itemsPerMove": 1.76
+},
+"173": {
+"moves": 37,
+"items": 160,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Blueberry": 149,
+"Coconaut": 6,
+"Banana": 3,
+"Pomegranete": 2
+},
+"big": 3,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"nail": 12,
+"spin": 1
+},
+"tut": "",
+"top": 11.41,
+"bottom": 0.53,
+"spread": 6.21,
+"itemsPerMove": 4.32
+},
+"174": {
+"moves": 32,
+"items": 87,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere": 87
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"spin": 6,
+"bladeproof": 6
+},
+"tut": "",
+"top": 12.53,
+"bottom": 4.24,
+"spread": 6.11,
+"itemsPerMove": 2.72
+},
+"175": {
+"moves": 28,
+"items": 30,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tomato": 13,
+"Pyramid": 10,
+"Beet": 7
+},
+"big": 1,
+"obstacles": 6,
+"routes": 1,
+"mech": {
+"moving": 1
+},
+"tut": "",
+"top": 7.47,
+"bottom": 0.18,
+"spread": 5.48,
+"itemsPerMove": 1.07
+},
+"176": {
+"moves": 38,
+"items": 48,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Plus": 32,
+"Orange": 15,
+"Box": 1
+},
+"big": 2,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"snap": 32,
+"glass": 1,
+"curved": 2
+},
+"tut": "",
+"top": 10.59,
+"bottom": 0.26,
+"spread": 5.33,
+"itemsPerMove": 1.26
+},
+"177": {
+"moves": 35,
+"items": 26,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere_Star": 26
+},
+"big": 1,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"snap": 7,
+"spin": 1,
+"bladeproof": 1,
+"seesaw": 1
+},
+"tut": "",
+"top": 10.69,
+"bottom": 0.23,
+"spread": 5.5,
+"itemsPerMove": 0.74
+},
+"178": {
+"moves": 35,
+"items": 39,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Pomegranete": 18,
+"Mandarin": 14,
+"Melon": 7
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"spin": 1
+},
+"tut": "",
+"top": 14.52,
+"bottom": 1.79,
+"spread": 5.4,
+"itemsPerMove": 1.11
+},
+"179": {
+"moves": 27,
+"items": 36,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Peach": 18,
+"Cylinder": 15,
+"Box": 3
+},
+"big": 3,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"glass": 6,
+"bladeproof": 6
+},
+"tut": "",
+"top": 10.47,
+"bottom": 0.11,
+"spread": 5.55,
+"itemsPerMove": 1.33
+},
+"18": {
+"moves": 32,
+"items": 18,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Orange": 15,
+"Cylinder_Striped": 3
+},
+"big": 3,
+"obstacles": 8,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 8.84,
+"bottom": 2.64,
+"spread": 5.5,
+"itemsPerMove": 0.56
+},
+"180": {
+"moves": 35,
+"items": 19,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Pomegranete": 7,
+"Coconaut": 5,
+"Melon": 4,
+"Watermelon": 3
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"bladeproof": 8
+},
+"tut": "",
+"top": 9.99,
+"bottom": 1.13,
+"spread": 4.99,
+"itemsPerMove": 0.54
+},
+"181": {
+"moves": 25,
+"items": 16,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Lego_Z_Plain": 6,
+"Lego_V_Plain": 4,
+"Lego_T_Plain": 4,
+"Lego_L_Plain": 2
+},
+"big": 0,
+"obstacles": 0,
+"routes": 0,
+"mech": {
+"nail": 17
+},
+"tut": "",
+"top": 8.7,
+"bottom": 0.13,
+"spread": 4.29,
+"itemsPerMove": 0.64
+},
+"182": {
+"moves": 36,
+"items": 9,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Watermelon": 5,
+"Apple": 4
+},
+"big": 0,
+"obstacles": 12,
+"routes": 1,
+"mech": {
+"ice": 9,
+"moving": 1
+},
+"tut": "",
+"top": 9.84,
+"bottom": 2.1,
+"spread": 4.79,
+"itemsPerMove": 0.25
+},
+"183": {
+"moves": 36,
+"items": 45,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Lemon": 37,
+"Sphere": 8
+},
+"big": 34,
+"obstacles": 11,
+"routes": 0,
+"mech": {
+"metal": 8,
+"curved": 1
+},
+"tut": "",
+"top": 10.57,
+"bottom": -0.07,
+"spread": 5.62,
+"itemsPerMove": 1.25
+},
+"184": {
+"moves": 32,
+"items": 39,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere": 39
+},
+"big": 2,
+"obstacles": 6,
+"routes": 1,
+"mech": {
+"glass": 27,
+"spin": 4,
+"bladeproof": 4,
+"moving": 1
+},
+"tut": "",
+"top": 13.63,
+"bottom": 0.0,
+"spread": 5.18,
+"itemsPerMove": 1.22
+},
+"185": {
+"moves": 30,
+"items": 146,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Blueberry": 115,
+"Peach": 31
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"bladeproof": 5,
+"seesaw": 1
+},
+"tut": "",
+"top": 12.63,
+"bottom": 0.27,
+"spread": 6.12,
+"itemsPerMove": 4.87
+},
+"186": {
+"moves": 34,
+"items": 157,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 115,
+"Peach": 28,
+"Sphere_Star": 14
+},
+"big": 3,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"glass": 115
+},
+"tut": "",
+"top": 16.18,
+"bottom": 0.08,
+"spread": 6.01,
+"itemsPerMove": 4.62
+},
+"187": {
+"moves": 30,
+"items": 105,
+"queued": 0,
+"kinds": 6,
+"keys": {
+"Blueberry": 70,
+"Sphere_Star": 14,
+"Lemon": 6,
+"Avocado": 6,
+"Peach": 5,
+"Apple": 4
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 9.76,
+"bottom": 1.15,
+"spread": 6.15,
+"itemsPerMove": 3.5
+},
+"188": {
+"moves": 34,
+"items": 27,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Eggplant": 9,
+"Beet": 9,
+"Patato": 9
+},
+"big": 0,
+"obstacles": 20,
+"routes": 0,
+"mech": {
+"ice": 27
+},
+"tut": "",
+"top": 8.74,
+"bottom": 0.77,
+"spread": 5.55,
+"itemsPerMove": 0.79
+},
+"189": {
+"moves": 29,
+"items": 28,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Peach": 14,
+"Torus": 14
+},
+"big": 0,
+"obstacles": 16,
+"routes": 0,
+"mech": {
+"ice": 14
+},
+"tut": "",
+"top": 7.77,
+"bottom": 0.26,
+"spread": 4.7,
+"itemsPerMove": 0.97
+},
+"19": {
+"moves": 30,
+"items": 14,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Pyramid": 8,
+"Watermelon": 6
+},
+"big": 8,
+"obstacles": 3,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 7.18,
+"bottom": 0.89,
+"spread": 4.86,
+"itemsPerMove": 0.47
+},
+"190": {
+"moves": 34,
+"items": 48,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tomato": 27,
+"Eggplant": 11,
+"Sphere": 10
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"metal": 10,
+"spin": 1
+},
+"tut": "",
+"top": 13.65,
+"bottom": 3.46,
+"spread": 5.75,
+"itemsPerMove": 1.41
+},
+"191": {
+"moves": 34,
+"items": 145,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Strawberry": 104,
+"Peach": 27,
+"Orange": 14
+},
+"big": 0,
+"obstacles": 12,
+"routes": 0,
+"mech": {
+"ice": 10
+},
+"tut": "",
+"top": 10.6,
+"bottom": 0.62,
+"spread": 6.16,
+"itemsPerMove": 4.26
+},
+"192": {
+"moves": 30,
+"items": 337,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 324,
+"Coconaut": 8,
+"Cylinder_Striped": 5
+},
+"big": 2,
+"obstacles": 18,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 11.5,
+"bottom": 0.78,
+"spread": 6.2,
+"itemsPerMove": 11.23
+},
+"193": {
+"moves": 34,
+"items": 39,
+"queued": 0,
+"kinds": 6,
+"keys": {
+"Pomegranete": 11,
+"Lego_L_Plain": 11,
+"Lego_V_Plain": 6,
+"Lego_T_Plain": 4,
+"Lego_Z_Plain": 4,
+"Plus": 3
+},
+"big": 3,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"nail": 12,
+"glass": 11
+},
+"tut": "",
+"top": 12.55,
+"bottom": 0.41,
+"spread": 5.67,
+"itemsPerMove": 1.15
+},
+"194": {
+"moves": 35,
+"items": 67,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Avocado": 32,
+"Peach": 25,
+"Banana": 10
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 10.77,
+"bottom": 0.07,
+"spread": 5.82,
+"itemsPerMove": 1.91
+},
+"195": {
+"moves": 35,
+"items": 84,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 64,
+"Mushroom": 20
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"glass": 48,
+"metal": 16
+},
+"tut": "",
+"top": 12.02,
+"bottom": 0.21,
+"spread": 5.81,
+"itemsPerMove": 2.4
+},
+"196": {
+"moves": 34,
+"items": 24,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Mushroom": 16,
+"Sphere_Star": 8
+},
+"big": 16,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"ice": 8
+},
+"tut": "",
+"top": 9.22,
+"bottom": 0.6,
+"spread": 5.32,
+"itemsPerMove": 0.71
+},
+"197": {
+"moves": 30,
+"items": 66,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Sphere": 35,
+"Peach": 15,
+"Mushroom": 12,
+"Pomegranete": 4
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"ice": 12,
+"metal": 35
+},
+"tut": "",
+"top": 9.24,
+"bottom": -0.14,
+"spread": 6.01,
+"itemsPerMove": 2.2
+},
+"198": {
+"moves": 35,
+"items": 24,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere_Star": 12,
+"Torus": 12
+},
+"big": 0,
+"obstacles": 12,
+"routes": 3,
+"mech": {
+"glass": 6,
+"moving": 3
+},
+"tut": "",
+"top": 7.66,
+"bottom": 1.5,
+"spread": 5.28,
+"itemsPerMove": 0.69
+},
+"199": {
+"moves": 35,
+"items": 16,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Mushroom": 10,
+"Lego_L_Plain": 4,
+"Lego_T_Plain": 2
+},
+"big": 6,
+"obstacles": 17,
+"routes": 0,
+"mech": {
+"nail": 10,
+"spin": 3
+},
+"tut": "",
+"top": 7.9,
+"bottom": 0.75,
+"spread": 5.52,
+"itemsPerMove": 0.46
+},
+"2": {
+"moves": 30,
+"items": 6,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Apple": 6
+},
+"big": 6,
+"obstacles": 6,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 7.35,
+"bottom": 1.36,
+"spread": 2.8,
+"itemsPerMove": 0.2
+},
+"20": {
+"moves": 30,
+"items": 49,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Box": 49
+},
+"big": 4,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"snap": 4,
+"glass": 45
+},
+"tut": "",
+"top": 24.2,
+"bottom": 0.9,
+"spread": 2.51,
+"itemsPerMove": 1.63
+},
+"200": {
+"moves": 34,
+"items": 55,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Sphere": 26,
+"Orange": 8,
+"Cylinder_Striped": 7,
+"Lemon": 7,
+"Pomegranete": 7
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"glass": 26,
+"rotator": 3,
+"curved": 1
+},
+"tut": "",
+"top": 17.41,
+"bottom": 0.49,
+"spread": 5.47,
+"itemsPerMove": 1.62
+},
+"201": {
+"moves": 35,
+"items": 49,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 42,
+"Pumpkin": 4,
+"Bomb": 3
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"bomb": 3,
+"snap": 49,
+"curved": 7
+},
+"tut": "bomb",
+"top": 8.57,
+"bottom": -0.36,
+"spread": 6.25,
+"itemsPerMove": 1.4
+},
+"202": {
+"moves": 25,
+"items": 95,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Strawberry": 84,
+"Donut": 6,
+"Bomb": 5
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"bomb": 5
+},
+"tut": "",
+"top": 8.87,
+"bottom": 0.59,
+"spread": 5.77,
+"itemsPerMove": 3.8
+},
+"203": {
+"moves": 35,
+"items": 43,
+"queued": 0,
+"kinds": 6,
+"keys": {
+"Spiral_Candy": 13,
+"Bomb": 9,
+"Eclear": 6,
+"Spiral_Candy_Stick": 6,
+"Macaron": 5,
+"Donut": 4
+},
+"big": 5,
+"obstacles": 11,
+"routes": 0,
+"mech": {
+"bomb": 9,
+"glass": 19,
+"curved": 10
+},
+"tut": "",
+"top": 9.85,
+"bottom": -0.12,
+"spread": 5.53,
+"itemsPerMove": 1.23
+},
+"204": {
+"moves": 31,
+"items": 82,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Blueberry": 71,
+"Muffin": 11
+},
+"big": 24,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"seesaw": 2
+},
+"tut": "",
+"top": 10.25,
+"bottom": 0.86,
+"spread": 6.0,
+"itemsPerMove": 2.65
+},
+"205": {
+"moves": 35,
+"items": 85,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Spiral_Candy": 68,
+"Donut": 7,
+"Bomb": 7,
+"Box": 3
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"nail": 6,
+"glass": 68,
+"bomb": 7
+},
+"tut": "",
+"top": 10.93,
+"bottom": 0.32,
+"spread": 5.82,
+"itemsPerMove": 2.43
+},
+"206": {
+"moves": 30,
+"items": 29,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Macaron": 29
+},
+"big": 29,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"ice": 15,
+"snap": 29
+},
+"tut": "",
+"top": 11.43,
+"bottom": 1.39,
+"spread": 4.01,
+"itemsPerMove": 0.97
+},
+"207": {
+"moves": 35,
+"items": 26,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Corn": 15,
+"Mushroom": 8,
+"Bomb": 3
+},
+"big": 6,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"bomb": 3,
+"curved": 2
+},
+"tut": "",
+"top": 10.27,
+"bottom": 2.33,
+"spread": 5.34,
+"itemsPerMove": 0.74
+},
+"208": {
+"moves": 33,
+"items": 33,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Eclear": 24,
+"Strawberry": 9
+},
+"big": 9,
+"obstacles": 6,
+"routes": 1,
+"mech": {
+"spin": 1,
+"moving": 1
+},
+"tut": "",
+"top": 10.47,
+"bottom": -0.01,
+"spread": 4.93,
+"itemsPerMove": 1.0
+},
+"209": {
+"moves": 29,
+"items": 21,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 9,
+"Capsule": 6,
+"Carrot": 6
+},
+"big": 9,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"metal": 9
+},
+"tut": "",
+"top": 8.75,
+"bottom": 0.88,
+"spread": 4.67,
+"itemsPerMove": 0.72
+},
+"21": {
+"moves": 30,
+"items": 353,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Sphere": 344,
+"Watermelon": 4,
+"Coconaut": 3,
+"Box": 2
+},
+"big": 2,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"glass": 2,
+"snap": 2
+},
+"tut": "",
+"top": 14.82,
+"bottom": 1.9,
+"spread": 5.81,
+"itemsPerMove": 11.77
+},
+"210": {
+"moves": 35,
+"items": 27,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Muffin": 18,
+"Coconaut": 7,
+"Bomb": 2
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"bomb": 2,
+"snap": 2,
+"curved": 2
+},
+"tut": "",
+"top": 9.7,
+"bottom": 0.63,
+"spread": 5.55,
+"itemsPerMove": 0.77
+},
+"211": {
+"moves": 36,
+"items": 47,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Spiral_Candy": 19,
+"Peach": 16,
+"Jar": 12
+},
+"big": 19,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"glass": 31
+},
+"tut": "",
+"top": 12.65,
+"bottom": 1.37,
+"spread": 5.57,
+"itemsPerMove": 1.31
+},
+"212": {
+"moves": 36,
+"items": 65,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Strawberry": 39,
+"Macaron": 20,
+"Pomegranete": 6
+},
+"big": 3,
+"obstacles": 8,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 9.57,
+"bottom": -0.13,
+"spread": 6.15,
+"itemsPerMove": 1.81
+},
+"213": {
+"moves": 30,
+"items": 92,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Strawberry": 88,
+"Sweet_Cake": 4
+},
+"big": 88,
+"obstacles": 5,
+"routes": 2,
+"mech": {
+"spin": 2,
+"moving": 2
+},
+"tut": "",
+"top": 11.48,
+"bottom": 3.13,
+"spread": 5.92,
+"itemsPerMove": 3.07
+},
+"214": {
+"moves": 30,
+"items": 35,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Spiral_Candy": 21,
+"Macaron": 8,
+"Donut": 6
+},
+"big": 8,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"nail": 12,
+"glass": 21
+},
+"tut": "",
+"top": 18.31,
+"bottom": 0.75,
+"spread": 4.88,
+"itemsPerMove": 1.17
+},
+"215": {
+"moves": 32,
+"items": 8,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Plus": 6,
+"Pumpkin": 2
+},
+"big": 6,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"bladeproof": 2,
+"seesaw": 4
+},
+"tut": "",
+"top": 9.08,
+"bottom": 4.93,
+"spread": 4.37,
+"itemsPerMove": 0.25
+},
+"216": {
+"moves": 30,
+"items": 54,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Spiral_Candy_Stick": 28,
+"Bomb": 11,
+"Orange": 10,
+"Pomegranete": 5
+},
+"big": 0,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"bomb": 11,
+"glass": 28
+},
+"tut": "",
+"top": 10.57,
+"bottom": 0.02,
+"spread": 5.55,
+"itemsPerMove": 1.8
+},
+"217": {
+"moves": 33,
+"items": 44,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Bell_Pepper": 34,
+"Lego_L_Plain": 4,
+"Lego_V_Plain": 4,
+"Lego_T_Plain": 2
+},
+"big": 0,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"ice": 34,
+"snap": 44,
+"curved": 3
+},
+"tut": "",
+"top": 8.5,
+"bottom": 1.14,
+"spread": 4.72,
+"itemsPerMove": 1.33
+},
+"218": {
+"moves": 30,
+"items": 25,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Apple": 8,
+"Banana": 8,
+"Melon": 5,
+"Watermelon": 4
+},
+"big": 0,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"rotator": 4
+},
+"tut": "",
+"top": 33.74,
+"bottom": 9.79,
+"spread": 0.65,
+"itemsPerMove": 0.83
+},
+"219": {
+"moves": 37,
+"items": 92,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Strawberry": 72,
+"Donut": 11,
+"Bomb": 9
+},
+"big": 0,
+"obstacles": 14,
+"routes": 0,
+"mech": {
+"bomb": 9,
+"seesaw": 2
+},
+"tut": "",
+"top": 9.44,
+"bottom": 3.52,
+"spread": 6.13,
+"itemsPerMove": 2.49
+},
+"22": {
+"moves": 35,
+"items": 93,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Orange": 36,
+"Strawberry": 36,
+"Box": 19,
+"Watermelon": 2
+},
+"big": 13,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"snap": 55,
+"glass": 6
+},
+"tut": "",
+"top": 23.83,
+"bottom": 1.65,
+"spread": 5.53,
+"itemsPerMove": 2.66
+},
+"220": {
+"moves": 30,
+"items": 12,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Eggplant": 6,
+"Patato": 6
+},
+"big": 0,
+"obstacles": 12,
+"routes": 0,
+"mech": {
+"nail": 24,
+"spin": 12,
+"curved": 12
+},
+"tut": "",
+"top": 6.95,
+"bottom": 1.57,
+"spread": 5.05,
+"itemsPerMove": 0.4
+},
+"221": {
+"moves": 38,
+"items": 256,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Sphere": 227,
+"Coconaut": 15,
+"Eclear": 11,
+"Muffin": 3
+},
+"big": 0,
+"obstacles": 9,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 10.33,
+"bottom": 0.06,
+"spread": 6.3,
+"itemsPerMove": 6.74
+},
+"222": {
+"moves": 30,
+"items": 61,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Lemon": 38,
+"Avocado": 13,
+"Mango": 8,
+"Coconaut": 2
+},
+"big": 0,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"bladeproof": 6
+},
+"tut": "",
+"top": 9.95,
+"bottom": 0.03,
+"spread": 5.73,
+"itemsPerMove": 2.03
+},
+"223": {
+"moves": 27,
+"items": 84,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Spiral_Candy": 64,
+"Bomb": 12,
+"Donut": 8
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"bomb": 12,
+"glass": 64,
+"curved": 2
+},
+"tut": "",
+"top": 10.5,
+"bottom": -0.56,
+"spread": 5.82,
+"itemsPerMove": 3.11
+},
+"224": {
+"moves": 30,
+"items": 112,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Blueberry": 73,
+"Lemon": 12,
+"Bomb": 12,
+"Sphere": 9,
+"Orange": 6
+},
+"big": 4,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"glass": 9,
+"bomb": 12
+},
+"tut": "",
+"top": 9.36,
+"bottom": -0.26,
+"spread": 6.03,
+"itemsPerMove": 3.73
+},
+"225": {
+"moves": 37,
+"items": 26,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Tomato": 23,
+"Onion": 3
+},
+"big": 3,
+"obstacles": 7,
+"routes": 1,
+"mech": {
+"curved": 3,
+"moving": 1
+},
+"tut": "",
+"top": 13.15,
+"bottom": 0.53,
+"spread": 5.38,
+"itemsPerMove": 0.7
+},
+"226": {
+"moves": 35,
+"items": 38,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Apple": 17,
+"Mushroom": 6,
+"Muffin": 6,
+"Spiral_Candy_Stick": 5,
+"Macaron": 4
+},
+"big": 6,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"glass": 5
+},
+"tut": "",
+"top": 11.52,
+"bottom": 0.47,
+"spread": 5.43,
+"itemsPerMove": 1.09
+},
+"227": {
+"moves": 32,
+"items": 51,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Cucumber": 29,
+"Tomato": 14,
+"Bomb": 8
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"bomb": 8,
+"rotator": 2,
+"curved": 4
+},
+"tut": "",
+"top": 12.3,
+"bottom": 0.56,
+"spread": 5.87,
+"itemsPerMove": 1.59
+},
+"228": {
+"moves": 33,
+"items": 65,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Peach": 24,
+"Sphere": 14,
+"Spiral_Candy": 14,
+"Pomegranete": 7,
+"Spiral_Candy_Stick": 6
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"metal": 14,
+"glass": 20
+},
+"tut": "",
+"top": 10.42,
+"bottom": -0.29,
+"spread": 5.86,
+"itemsPerMove": 1.97
+},
+"229": {
+"moves": 30,
+"items": 36,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Orange": 23,
+"Box": 13
+},
+"big": 6,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"snap": 6,
+"seesaw": 1
+},
+"tut": "",
+"top": 13.93,
+"bottom": 0.28,
+"spread": 5.53,
+"itemsPerMove": 1.2
+},
+"23": {
+"moves": 25,
+"items": 40,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Box": 40
+},
+"big": 0,
+"obstacles": 11,
+"routes": 0,
+"mech": {
+"snap": 40,
+"glass": 15
+},
+"tut": "",
+"top": 8.62,
+"bottom": 0.22,
+"spread": 3.66,
+"itemsPerMove": 1.6
+},
+"230": {
+"moves": 30,
+"items": 35,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Tomato": 26,
+"Cylinder_Striped": 9
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"snap": 9,
+"ice": 26
+},
+"tut": "",
+"top": 9.84,
+"bottom": 0.61,
+"spread": 5.27,
+"itemsPerMove": 1.17
+},
+"231": {
+"moves": 30,
+"items": 44,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Strawberry": 32,
+"Eclear": 12
+},
+"big": 32,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"nail": 24
+},
+"tut": "",
+"top": 10.46,
+"bottom": 2.24,
+"spread": 5.74,
+"itemsPerMove": 1.47
+},
+"232": {
+"moves": 32,
+"items": 35,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Muffin": 27,
+"Sphere_Star": 8
+},
+"big": 8,
+"obstacles": 5,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 9.71,
+"bottom": 0.98,
+"spread": 5.65,
+"itemsPerMove": 1.09
+},
+"233": {
+"moves": 35,
+"items": 69,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Spiral_Candy": 29,
+"Sphere": 16,
+"Spiral_Candy_Stick": 14,
+"Pomegranete": 10
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"metal": 16,
+"glass": 43
+},
+"tut": "",
+"top": 13.92,
+"bottom": 0.51,
+"spread": 5.82,
+"itemsPerMove": 1.97
+},
+"234": {
+"moves": 30,
+"items": 25,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Pomegranete": 18,
+"Donut": 7
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"nail": 14
+},
+"tut": "",
+"top": 9.37,
+"bottom": 1.08,
+"spread": 5.12,
+"itemsPerMove": 0.83
+},
+"235": {
+"moves": 30,
+"items": 47,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Spiral_Candy": 27,
+"Cylinder_Striped": 20
+},
+"big": 0,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"glass": 27,
+"curved": 6
+},
+"tut": "",
+"top": 12.02,
+"bottom": 0.67,
+"spread": 5.82,
+"itemsPerMove": 1.57
+},
+"236": {
+"moves": 32,
+"items": 281,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 256,
+"Mango": 15,
+"Sweet_Cake": 10
+},
+"big": 0,
+"obstacles": 12,
+"routes": 0,
+"mech": {
+"snap": 10,
+"bladeproof": 2,
+"curved": 10
+},
+"tut": "",
+"top": 18.13,
+"bottom": 1.82,
+"spread": 6.12,
+"itemsPerMove": 8.78
+},
+"237": {
+"moves": 30,
+"items": 164,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 155,
+"Coconaut": 7,
+"Bomb": 2
+},
+"big": 0,
+"obstacles": 16,
+"routes": 0,
+"mech": {
+"bomb": 2,
+"spin": 14
+},
+"tut": "",
+"top": 10.5,
+"bottom": 0.66,
+"spread": 6.25,
+"itemsPerMove": 5.47
+},
+"238": {
+"moves": 32,
+"items": 18,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Macaron": 10,
+"Watermelon": 8
+},
+"big": 0,
+"obstacles": 11,
+"routes": 0,
+"mech": {
+"ice": 10
+},
+"tut": "",
+"top": 7.46,
+"bottom": 1.12,
+"spread": 4.77,
+"itemsPerMove": 0.56
+},
+"239": {
+"moves": 35,
+"items": 39,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 26,
+"Orange": 12,
+"Donut": 1
+},
+"big": 1,
+"obstacles": 5,
+"routes": 3,
+"mech": {
+"glass": 26,
+"bladeproof": 1,
+"moving": 3
+},
+"tut": "",
+"top": 15.51,
+"bottom": 1.31,
+"spread": 5.21,
+"itemsPerMove": 1.11
+},
+"24": {
+"moves": 35,
+"items": 68,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Apple": 35,
+"Banana": 27,
+"Watermelon": 3,
+"Coconaut": 3
+},
+"big": 0,
+"obstacles": 2,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 18.41,
+"bottom": 2.51,
+"spread": 5.65,
+"itemsPerMove": 1.94
+},
+"240": {
+"moves": 25,
+"items": 79,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 47,
+"Apple": 32
+},
+"big": 3,
+"obstacles": 7,
+"routes": 1,
+"mech": {
+"metal": 12,
+"moving": 1
+},
+"tut": "",
+"top": 19.95,
+"bottom": 1.48,
+"spread": 5.84,
+"itemsPerMove": 3.16
+},
+"241": {
+"moves": 33,
+"items": 75,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Apple": 44,
+"Cylinder_Striped": 16,
+"Spiral_Candy_Stick": 15
+},
+"big": 17,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"snap": 75,
+"nail": 12,
+"glass": 15
+},
+"tut": "",
+"top": 25.38,
+"bottom": 0.96,
+"spread": 5.31,
+"itemsPerMove": 2.27
+},
+"242": {
+"moves": 35,
+"items": 23,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Peach": 18,
+"Bomb": 5
+},
+"big": 18,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"bomb": 5,
+"spin": 6
+},
+"tut": "",
+"top": 14.62,
+"bottom": 5.41,
+"spread": 5.11,
+"itemsPerMove": 0.66
+},
+"243": {
+"moves": 32,
+"items": 27,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Eclear": 22,
+"Sphere_Star": 4,
+"Muffin": 1
+},
+"big": 1,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"ice": 27,
+"bladeproof": 4,
+"seesaw": 1
+},
+"tut": "",
+"top": 15.01,
+"bottom": 2.28,
+"spread": 5.51,
+"itemsPerMove": 0.84
+},
+"244": {
+"moves": 30,
+"items": 109,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Spiral_Candy": 109
+},
+"big": 0,
+"obstacles": 18,
+"routes": 0,
+"mech": {
+"glass": 109,
+"bladeproof": 18
+},
+"tut": "",
+"top": 10.69,
+"bottom": 0.2,
+"spread": 5.96,
+"itemsPerMove": 3.63
+},
+"245": {
+"moves": 35,
+"items": 28,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Lego_L_Plain": 9,
+"Lego_V_Plain": 8,
+"Lego_T_Plain": 6,
+"Lego_Z_Plain": 5
+},
+"big": 0,
+"obstacles": 14,
+"routes": 0,
+"mech": {
+"nail": 40,
+"glass": 5
+},
+"tut": "",
+"top": 7.55,
+"bottom": -0.25,
+"spread": 5.59,
+"itemsPerMove": 0.8
+},
+"246": {
+"moves": 30,
+"items": 23,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Donut": 11,
+"Bomb": 8,
+"Eclear": 2,
+"Sweet_Cake": 2
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"bomb": 8,
+"nail": 2
+},
+"tut": "",
+"top": 9.8,
+"bottom": 1.89,
+"spread": 5.09,
+"itemsPerMove": 0.77
+},
+"247": {
+"moves": 33,
+"items": 45,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Tomato": 19,
+"Beet": 10,
+"Bell_Pepper": 10,
+"Eggplant": 6
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"bladeproof": 5
+},
+"tut": "",
+"top": 10.13,
+"bottom": 0.37,
+"spread": 5.61,
+"itemsPerMove": 1.36
+},
+"248": {
+"moves": 30,
+"items": 45,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Spiral_Candy": 22,
+"Peach": 14,
+"Orange": 7,
+"Banana": 2
+},
+"big": 1,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"glass": 22
+},
+"tut": "",
+"top": 10.71,
+"bottom": 0.46,
+"spread": 5.72,
+"itemsPerMove": 1.5
+},
+"249": {
+"moves": 31,
+"items": 18,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Lemon": 11,
+"Torus": 7
+},
+"big": 14,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"ice": 7,
+"bladeproof": 2
+},
+"tut": "",
+"top": 8.94,
+"bottom": 1.12,
+"spread": 5.35,
+"itemsPerMove": 0.58
+},
+"25": {
+"moves": 30,
+"items": 57,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Mandarin": 45,
+"Pear": 12
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 11.67,
+"bottom": 1.47,
+"spread": 5.67,
+"itemsPerMove": 1.9
+},
+"250": {
+"moves": 30,
+"items": 58,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Spiral_Candy": 30,
+"Muffin": 28
+},
+"big": 14,
+"obstacles": 7,
+"routes": 1,
+"mech": {
+"glass": 30,
+"moving": 1
+},
+"tut": "",
+"top": 9.28,
+"bottom": 0.03,
+"spread": 5.81,
+"itemsPerMove": 1.93
+},
+"251": {
+"moves": 30,
+"items": 11,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Mango": 3,
+"Pomegranete": 3,
+"Pear": 2,
+"Banana": 2,
+"Watermelon": 1
+},
+"big": 0,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"nail": 10,
+"bouncer": 3
+},
+"tut": "bouncer",
+"top": 8.6,
+"bottom": 1.81,
+"spread": 3.69,
+"itemsPerMove": 0.37
+},
+"252": {
+"moves": 35,
+"items": 31,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Cactus_Ball": 31
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"bouncer": 3
+},
+"tut": "",
+"top": 19.5,
+"bottom": 0.98,
+"spread": 5.83,
+"itemsPerMove": 0.89
+},
+"253": {
+"moves": 38,
+"items": 22,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Wooden_Log": 14,
+"Wooden_Mossy_Cube": 4,
+"Cactus_Ball": 2,
+"Pine_Tree": 2
+},
+"big": 4,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"nail": 4,
+"curved": 2,
+"bouncer": 2
+},
+"tut": "",
+"top": 8.03,
+"bottom": 1.24,
+"spread": 5.14,
+"itemsPerMove": 0.58
+},
+"254": {
+"moves": 26,
+"items": 20,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Peach": 20
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"bouncer": 2
+},
+"tut": "",
+"top": 10.13,
+"bottom": -0.0,
+"spread": 5.59,
+"itemsPerMove": 0.77
+},
+"255": {
+"moves": 38,
+"items": 15,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Cactus_Ball": 9,
+"Bamboo": 6
+},
+"big": 2,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"nail": 4,
+"snap": 10,
+"bouncer": 3,
+"curved": 3
+},
+"tut": "",
+"top": 11.15,
+"bottom": 3.89,
+"spread": 5.72,
+"itemsPerMove": 0.39
+},
+"256": {
+"moves": 30,
+"items": 116,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Acorn": 111,
+"Mushroom": 5
+},
+"big": 72,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"spin": 4
+},
+"tut": "",
+"top": 12.5,
+"bottom": 1.67,
+"spread": 5.99,
+"itemsPerMove": 3.87
+},
+"257": {
+"moves": 37,
+"items": 25,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Bamboo": 21,
+"Wooden_Log": 4
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"snap": 12
+},
+"tut": "",
+"top": 12.92,
+"bottom": 1.45,
+"spread": 5.77,
+"itemsPerMove": 0.68
+},
+"258": {
+"moves": 32,
+"items": 9,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Wooden_Log": 8,
+"Cactus_Long": 1
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"nail": 15,
+"snap": 1
+},
+"tut": "",
+"top": 11.27,
+"bottom": 3.22,
+"spread": 3.39,
+"itemsPerMove": 0.28
+},
+"259": {
+"moves": 30,
+"items": 19,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Mango": 10,
+"Bamboo": 9
+},
+"big": 5,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"snap": 19,
+"seesaw": 1
+},
+"tut": "",
+"top": 9.27,
+"bottom": 0.85,
+"spread": 5.52,
+"itemsPerMove": 0.63
+},
+"26": {
+"moves": 35,
+"items": 8,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Pear": 8
+},
+"big": 8,
+"obstacles": 9,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 20.02,
+"bottom": 6.95,
+"spread": 3.21,
+"itemsPerMove": 0.23
+},
+"260": {
+"moves": 25,
+"items": 91,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Acorn": 49,
+"Wooden_Cube": 28,
+"Wooden_Mossy_Cube": 8,
+"Wooden_Log": 5,
+"Pine_Tree": 1
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"snap": 37,
+"nail": 36,
+"curved": 2,
+"bouncer": 2
+},
+"tut": "",
+"top": 10.1,
+"bottom": 0.55,
+"spread": 5.8,
+"itemsPerMove": 3.64
+},
+"261": {
+"moves": 28,
+"items": 239,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Sphere": 211,
+"Wooden_Cube": 14,
+"Wooden_Mossy_Cube": 7,
+"Bomb": 7
+},
+"big": 1,
+"obstacles": 11,
+"routes": 0,
+"mech": {
+"snap": 21,
+"nail": 14,
+"bomb": 7
+},
+"tut": "",
+"top": 13.77,
+"bottom": 0.96,
+"spread": 6.15,
+"itemsPerMove": 8.54
+},
+"262": {
+"moves": 30,
+"items": 26,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Cactus_Ball": 26
+},
+"big": 0,
+"obstacles": 12,
+"routes": 0,
+"mech": {
+"snap": 26,
+"ice": 14
+},
+"tut": "",
+"top": 7.88,
+"bottom": 0.93,
+"spread": 5.81,
+"itemsPerMove": 0.87
+},
+"263": {
+"moves": 33,
+"items": 94,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Acorn": 66,
+"Sphere": 24,
+"Pyramid": 2,
+"Wooden_Log": 2
+},
+"big": 72,
+"obstacles": 12,
+"routes": 0,
+"mech": {
+"glass": 24,
+"snap": 2,
+"curved": 4
+},
+"tut": "",
+"top": 11.38,
+"bottom": 0.27,
+"spread": 5.94,
+"itemsPerMove": 2.85
+},
+"264": {
+"moves": 30,
+"items": 16,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Cactus_Ball": 8,
+"Bamboo": 6,
+"Pomegranete": 2
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"snap": 1,
+"bouncer": 1
+},
+"tut": "",
+"top": 9.3,
+"bottom": 1.24,
+"spread": 5.1,
+"itemsPerMove": 0.53
+},
+"265": {
+"moves": 27,
+"items": 24,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Wooden_Cube": 21,
+"Watermelon": 3
+},
+"big": 0,
+"obstacles": 11,
+"routes": 4,
+"mech": {
+"snap": 21,
+"bladeproof": 4,
+"moving": 4
+},
+"tut": "",
+"top": 9.16,
+"bottom": 0.88,
+"spread": 4.86,
+"itemsPerMove": 0.89
+},
+"266": {
+"moves": 32,
+"items": 117,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Acorn": 105,
+"Sphere": 9,
+"Pine_Tree": 3
+},
+"big": 9,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"nail": 15,
+"metal": 9
+},
+"tut": "",
+"top": 10.44,
+"bottom": 2.7,
+"spread": 6.07,
+"itemsPerMove": 3.66
+},
+"267": {
+"moves": 32,
+"items": 144,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Acorn": 131,
+"Wooden_Log": 10,
+"Bamboo": 3
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"snap": 11
+},
+"tut": "",
+"top": 9.33,
+"bottom": 0.13,
+"spread": 5.1,
+"itemsPerMove": 4.5
+},
+"268": {
+"moves": 25,
+"items": 2,
+"queued": 12,
+"kinds": 2,
+"keys": {
+"Cactus_Long": 1,
+"Cactus_Ball": 1
+},
+"big": 0,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"bouncer": 2,
+"spawner": 1
+},
+"tut": "",
+"top": 9.73,
+"bottom": 8.62,
+"spread": 1.23,
+"itemsPerMove": 0.56
+},
+"269": {
+"moves": 34,
+"items": 41,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 24,
+"Wooden_Log": 17
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"metal": 24
+},
+"tut": "",
+"top": 10.2,
+"bottom": 1.1,
+"spread": 5.89,
+"itemsPerMove": 1.21
+},
+"27": {
+"moves": 35,
+"items": 59,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Orange": 36,
+"Strawberry": 15,
+"Watermelon": 8
+},
+"big": 15,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"snap": 59
+},
+"tut": "",
+"top": 18.86,
+"bottom": 2.01,
+"spread": 5.85,
+"itemsPerMove": 1.69
+},
+"270": {
+"moves": 27,
+"items": 23,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Avocado": 11,
+"Bamboo": 8,
+"Coconaut": 4
+},
+"big": 0,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"snap": 8,
+"bouncer": 1
+},
+"tut": "",
+"top": 10.73,
+"bottom": 5.23,
+"spread": 5.17,
+"itemsPerMove": 0.85
+},
+"271": {
+"moves": 34,
+"items": 43,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Patato": 20,
+"Wooden_Mossy_Cube": 12,
+"Bomb": 11
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"bomb": 11,
+"snap": 12
+},
+"tut": "",
+"top": 9.4,
+"bottom": 0.55,
+"spread": 5.09,
+"itemsPerMove": 1.26
+},
+"272": {
+"moves": 32,
+"items": 105,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Blueberry": 86,
+"Bamboo": 10,
+"Wooden_Cube": 9
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"ice": 9,
+"snap": 10
+},
+"tut": "",
+"top": 9.51,
+"bottom": 0.96,
+"spread": 6.15,
+"itemsPerMove": 3.28
+},
+"273": {
+"moves": 32,
+"items": 95,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Jar": 76,
+"Strawberry": 18,
+"Cactus_Long": 1
+},
+"big": 19,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"glass": 76,
+"bladeproof": 2
+},
+"tut": "",
+"top": 16.79,
+"bottom": -0.08,
+"spread": 5.64,
+"itemsPerMove": 2.97
+},
+"274": {
+"moves": 35,
+"items": 55,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Acorn": 27,
+"Mushroom": 27,
+"Wooden_Log": 1
+},
+"big": 27,
+"obstacles": 7,
+"routes": 2,
+"mech": {
+"curved": 5,
+"bladeproof": 2,
+"moving": 2
+},
+"tut": "",
+"top": 12.79,
+"bottom": 6.42,
+"spread": 5.74,
+"itemsPerMove": 1.57
+},
+"275": {
+"moves": 30,
+"items": 17,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Mango": 11,
+"Cactus_Ball": 6
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"bouncer": 2
+},
+"tut": "",
+"top": 10.88,
+"bottom": 0.11,
+"spread": 5.0,
+"itemsPerMove": 0.57
+},
+"276": {
+"moves": 30,
+"items": 96,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Acorn": 79,
+"Cactus_Ball": 16,
+"Pine_Tree": 1
+},
+"big": 79,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"nail": 2
+},
+"tut": "",
+"top": 10.43,
+"bottom": 0.24,
+"spread": 5.97,
+"itemsPerMove": 3.2
+},
+"277": {
+"moves": 32,
+"items": 33,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Apple": 20,
+"Acorn": 12,
+"Wooden_Cube": 1
+},
+"big": 13,
+"obstacles": 14,
+"routes": 4,
+"mech": {
+"spin": 4,
+"moving": 4
+},
+"tut": "",
+"top": 11.75,
+"bottom": 3.13,
+"spread": 5.35,
+"itemsPerMove": 1.03
+},
+"278": {
+"moves": 34,
+"items": 6,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Plus": 2,
+"Pomegranete": 2,
+"Wooden_Cube": 2
+},
+"big": 4,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"snap": 6,
+"seesaw": 6
+},
+"tut": "",
+"top": 8.11,
+"bottom": 1.27,
+"spread": 3.5,
+"itemsPerMove": 0.18
+},
+"279": {
+"moves": 27,
+"items": 11,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sweet_Cake": 7,
+"Pumpkin": 2,
+"Cylinder_Striped": 2
+},
+"big": 2,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"snap": 2,
+"nail": 29
+},
+"tut": "",
+"top": 8.93,
+"bottom": -0.02,
+"spread": 4.45,
+"itemsPerMove": 0.41
+},
+"28": {
+"moves": 30,
+"items": 4,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere": 4
+},
+"big": 4,
+"obstacles": 6,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 22.95,
+"bottom": 12.02,
+"spread": 2.96,
+"itemsPerMove": 0.13
+},
+"280": {
+"moves": 30,
+"items": 7,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Watermelon": 5,
+"Wooden_Log": 2
+},
+"big": 0,
+"obstacles": 11,
+"routes": 0,
+"mech": {
+"curved": 2,
+"bouncer": 3
+},
+"tut": "",
+"top": 11.04,
+"bottom": 2.34,
+"spread": 4.8,
+"itemsPerMove": 0.23
+},
+"281": {
+"moves": 30,
+"items": 62,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Acorn": 46,
+"Cactus_Ball": 12,
+"Bomb": 4
+},
+"big": 46,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"bomb": 4
+},
+"tut": "",
+"top": 11.44,
+"bottom": 0.51,
+"spread": 5.76,
+"itemsPerMove": 2.07
+},
+"282": {
+"moves": 26,
+"items": 18,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tomato": 8,
+"Cucumber": 6,
+"Eggplant": 4
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"ice": 18
+},
+"tut": "",
+"top": 9.33,
+"bottom": 0.44,
+"spread": 4.04,
+"itemsPerMove": 0.69
+},
+"283": {
+"moves": 35,
+"items": 135,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Sphere": 117,
+"Box": 6,
+"Wooden_Cube": 5,
+"Orange": 4,
+"Wooden_Mossy_Cube": 3
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"glass": 6,
+"ice": 4
+},
+"tut": "",
+"top": 15.24,
+"bottom": 1.14,
+"spread": 4.92,
+"itemsPerMove": 3.86
+},
+"284": {
+"moves": 30,
+"items": 120,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Acorn": 114,
+"Wooden_Cube": 4,
+"Pine_Tree": 2
+},
+"big": 114,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"bladeproof": 1
+},
+"tut": "",
+"top": 9.06,
+"bottom": 1.55,
+"spread": 6.07,
+"itemsPerMove": 4.0
+},
+"285": {
+"moves": 34,
+"items": 29,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Peach": 25,
+"Wooden_Log": 4
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"bladeproof": 2,
+"bouncer": 2
+},
+"tut": "",
+"top": 10.58,
+"bottom": -0.28,
+"spread": 5.54,
+"itemsPerMove": 0.85
+},
+"286": {
+"moves": 30,
+"items": 27,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Wooden_Log": 17,
+"Box": 10
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"metal": 10
+},
+"tut": "",
+"top": 7.91,
+"bottom": 0.73,
+"spread": 5.42,
+"itemsPerMove": 0.9
+},
+"287": {
+"moves": 32,
+"items": 2,
+"queued": 12,
+"kinds": 2,
+"keys": {
+"Watermelon": 1,
+"Spiral_Candy_Stick": 1
+},
+"big": 0,
+"obstacles": 15,
+"routes": 0,
+"mech": {
+"glass": 1,
+"rotator": 4,
+"spawner": 1,
+"bouncer": 4
+},
+"tut": "",
+"top": 11.06,
+"bottom": 9.78,
+"spread": 0.9,
+"itemsPerMove": 0.44
+},
+"288": {
+"moves": 30,
+"items": 23,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Cylinder_Striped": 15,
+"Bomb": 4,
+"Sphere_Star": 4
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"bomb": 4,
+"nail": 15,
+"curved": 4
+},
+"tut": "",
+"top": 8.09,
+"bottom": -0.04,
+"spread": 4.06,
+"itemsPerMove": 0.77
+},
+"289": {
+"moves": 35,
+"items": 18,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Cylinder": 10,
+"Bamboo": 8
+},
+"big": 0,
+"obstacles": 13,
+"routes": 0,
+"mech": {
+"metal": 10,
+"bladeproof": 13
+},
+"tut": "",
+"top": 8.15,
+"bottom": 1.46,
+"spread": 3.65,
+"itemsPerMove": 0.51
+},
+"29": {
+"moves": 32,
+"items": 52,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Box": 36,
+"Orange": 16
+},
+"big": 52,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"snap": 52,
+"glass": 36
+},
+"tut": "",
+"top": 37.49,
+"bottom": 2.09,
+"spread": 4.27,
+"itemsPerMove": 1.62
+},
+"290": {
+"moves": 30,
+"items": 22,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Pear": 16,
+"Wooden_Cube": 6
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"bouncer": 2
+},
+"tut": "",
+"top": 10.91,
+"bottom": 4.68,
+"spread": 5.47,
+"itemsPerMove": 0.73
+},
+"291": {
+"moves": 29,
+"items": 31,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Strawberry": 12,
+"Spiral_Candy_Stick": 11,
+"Wooden_Mossy_Cube": 4,
+"Cactus_Ball": 4
+},
+"big": 16,
+"obstacles": 1,
+"routes": 0,
+"mech": {
+"snap": 12,
+"glass": 11,
+"bladeproof": 1
+},
+"tut": "",
+"top": 8.05,
+"bottom": 0.41,
+"spread": 5.65,
+"itemsPerMove": 1.07
+},
+"292": {
+"moves": 35,
+"items": 180,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Sphere": 164,
+"Box": 4,
+"Orange": 4,
+"Wooden_Cube": 4,
+"Wooden_Log": 4
+},
+"big": 0,
+"obstacles": 22,
+"routes": 0,
+"mech": {
+"glass": 15,
+"ice": 4
+},
+"tut": "",
+"top": 9.97,
+"bottom": -0.53,
+"spread": 6.16,
+"itemsPerMove": 5.14
+},
+"293": {
+"moves": 30,
+"items": 72,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 65,
+"Pyramid": 6,
+"Bamboo": 1
+},
+"big": 7,
+"obstacles": 2,
+"routes": 0,
+"mech": {
+"snap": 4,
+"bladeproof": 2
+},
+"tut": "",
+"top": 10.74,
+"bottom": 1.04,
+"spread": 5.59,
+"itemsPerMove": 2.4
+},
+"294": {
+"moves": 30,
+"items": 142,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Acorn": 133,
+"Pine_Tree": 6,
+"Wooden_Log": 3
+},
+"big": 0,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"nail": 6
+},
+"tut": "",
+"top": 9.3,
+"bottom": 0.52,
+"spread": 6.09,
+"itemsPerMove": 4.73
+},
+"295": {
+"moves": 26,
+"items": 17,
+"queued": 21,
+"kinds": 3,
+"keys": {
+"Lemon": 15,
+"Apple": 1,
+"Bomb": 1
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"bomb": 1,
+"spawner": 1,
+"bouncer": 3
+},
+"tut": "",
+"top": 9.8,
+"bottom": -0.52,
+"spread": 5.34,
+"itemsPerMove": 1.46
+},
+"296": {
+"moves": 25,
+"items": 12,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Carrot": 8,
+"Bamboo": 4
+},
+"big": 0,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"bouncer": 1
+},
+"tut": "",
+"top": 10.11,
+"bottom": 3.1,
+"spread": 3.88,
+"itemsPerMove": 0.48
+},
+"297": {
+"moves": 29,
+"items": 38,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Spiral_Candy_Stick": 33,
+"Muffin": 3,
+"Box": 2
+},
+"big": 2,
+"obstacles": 8,
+"routes": 1,
+"mech": {
+"glass": 33,
+"moving": 1
+},
+"tut": "",
+"top": 13.07,
+"bottom": 0.91,
+"spread": 5.4,
+"itemsPerMove": 1.31
+},
+"298": {
+"moves": 35,
+"items": 6,
+"queued": 22,
+"kinds": 2,
+"keys": {
+"Donut": 3,
+"Macaron": 3
+},
+"big": 0,
+"obstacles": 12,
+"routes": 1,
+"mech": {
+"curved": 8,
+"spawner": 1,
+"seesaw": 1,
+"bouncer": 1,
+"moving": 1
+},
+"tut": "",
+"top": 9.22,
+"bottom": 7.97,
+"spread": 3.05,
+"itemsPerMove": 0.8
+},
+"299": {
+"moves": 35,
+"items": 11,
+"queued": 11,
+"kinds": 3,
+"keys": {
+"Spiral_Candy": 5,
+"Pomegranete": 4,
+"Bamboo": 2
+},
+"big": 2,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"glass": 5,
+"bouncer": 2,
+"spawner": 1
+},
+"tut": "",
+"top": 9.99,
+"bottom": 4.64,
+"spread": 3.66,
+"itemsPerMove": 0.63
+},
+"3": {
+"moves": 30,
+"items": 6,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere_Star": 6
+},
+"big": 6,
+"obstacles": 3,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 5.83,
+"bottom": 2.66,
+"spread": 3.69,
+"itemsPerMove": 0.2
+},
+"30": {
+"moves": 32,
+"items": 272,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 270,
+"Cylinder_Striped": 2
+},
+"big": 2,
+"obstacles": 11,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 9.38,
+"bottom": 2.0,
+"spread": 6.2,
+"itemsPerMove": 8.5
+},
+"300": {
+"moves": 30,
+"items": 25,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Wooden_Cube": 11,
+"Bomb": 5,
+"Coconaut": 5,
+"Wooden_Mossy_Cube": 4
+},
+"big": 15,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"nail": 15,
+"bomb": 5,
+"ice": 5
+},
+"tut": "",
+"top": 9.18,
+"bottom": 0,
+"spread": 5.12,
+"itemsPerMove": 0.83
+},
+"301": {
+"moves": 34,
+"items": 0,
+"queued": 18,
+"kinds": 0,
+"keys": {},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"spawner": 4
+},
+"tut": "spawner",
+"top": 0,
+"bottom": 0,
+"spread": 0,
+"itemsPerMove": 0.53
+},
+"302": {
+"moves": 32,
+"items": 12,
+"queued": 33,
+"kinds": 2,
+"keys": {
+"Baston_Candy": 6,
+"Gingerbread": 6
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"snap": 6,
+"spawner": 1,
+"curved": 1
+},
+"tut": "",
+"top": 5.71,
+"bottom": 0.6,
+"spread": 4.92,
+"itemsPerMove": 1.41
+},
+"303": {
+"moves": 31,
+"items": 14,
+"queued": 32,
+"kinds": 1,
+"keys": {
+"Christmas_Sphere": 14
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"glass": 14,
+"spawner": 2
+},
+"tut": "",
+"top": 4.77,
+"bottom": 1.42,
+"spread": 5.31,
+"itemsPerMove": 1.48
+},
+"304": {
+"moves": 35,
+"items": 25,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Peach": 17,
+"Gingerbread": 6,
+"Bamboo": 2
+},
+"big": 0,
+"obstacles": 14,
+"routes": 4,
+"mech": {
+"moving": 4
+},
+"tut": "",
+"top": 8.13,
+"bottom": 0.5,
+"spread": 5.61,
+"itemsPerMove": 0.71
+},
+"305": {
+"moves": 28,
+"items": 17,
+"queued": 16,
+"kinds": 3,
+"keys": {
+"Baston_Candy": 8,
+"Christmas_Sphere": 7,
+"Pumpkin": 2
+},
+"big": 0,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"glass": 7,
+"bladeproof": 1,
+"spawner": 1
+},
+"tut": "",
+"top": 9.84,
+"bottom": 0.92,
+"spread": 5.37,
+"itemsPerMove": 1.18
+},
+"306": {
+"moves": 29,
+"items": 19,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Wooden_Cube": 10,
+"Box": 6,
+"Horse_Toy": 3
+},
+"big": 3,
+"obstacles": 13,
+"routes": 0,
+"mech": {
+"metal": 6
+},
+"tut": "",
+"top": 8.38,
+"bottom": 0.95,
+"spread": 4.11,
+"itemsPerMove": 0.66
+},
+"307": {
+"moves": 32,
+"items": 8,
+"queued": 24,
+"kinds": 1,
+"keys": {
+"Ski": 8
+},
+"big": 0,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"ice": 8,
+"bouncer": 3,
+"spawner": 2
+},
+"tut": "",
+"top": 2.41,
+"bottom": 0.39,
+"spread": 4.41,
+"itemsPerMove": 1.0
+},
+"308": {
+"moves": 32,
+"items": 37,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tree_Ball": 19,
+"Torus": 10,
+"Snowball": 8
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"glass": 19,
+"bladeproof": 2
+},
+"tut": "",
+"top": 9.81,
+"bottom": 0.07,
+"spread": 5.32,
+"itemsPerMove": 1.16
+},
+"309": {
+"moves": 30,
+"items": 26,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Sphere_Star": 12,
+"Bomb": 6,
+"Cone_Star": 4,
+"Gingerbread": 4
+},
+"big": 4,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"bomb": 6
+},
+"tut": "",
+"top": 10.43,
+"bottom": 1.31,
+"spread": 5.54,
+"itemsPerMove": 0.87
+},
+"31": {
+"moves": 30,
+"items": 32,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere_Star": 31,
+"Box": 1
+},
+"big": 8,
+"obstacles": 6,
+"routes": 4,
+"mech": {
+"glass": 1,
+"moving": 4
+},
+"tut": "moving",
+"top": 14.49,
+"bottom": 5.96,
+"spread": 5.53,
+"itemsPerMove": 1.07
+},
+"310": {
+"moves": 25,
+"items": 47,
+"queued": 55,
+"kinds": 5,
+"keys": {
+"Wooden_Cube": 32,
+"Wooden_Mossy_Cube": 8,
+"Star": 5,
+"Pine_Tree": 1,
+"Snowman": 1
+},
+"big": 1,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"nail": 57,
+"spawner": 5
+},
+"tut": "",
+"top": 8.11,
+"bottom": -0.47,
+"spread": 5.68,
+"itemsPerMove": 4.08
+},
+"311": {
+"moves": 30,
+"items": 11,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Plus": 6,
+"Star": 5
+},
+"big": 6,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"nail": 24
+},
+"tut": "",
+"top": 9.6,
+"bottom": 0.5,
+"spread": 3.32,
+"itemsPerMove": 0.37
+},
+"312": {
+"moves": 32,
+"items": 42,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Cucumber": 16,
+"Onion": 16,
+"Beet": 10
+},
+"big": 0,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"seesaw": 2
+},
+"tut": "",
+"top": 10.15,
+"bottom": -0.26,
+"spread": 5.73,
+"itemsPerMove": 1.31
+},
+"313": {
+"moves": 32,
+"items": 43,
+"queued": 20,
+"kinds": 3,
+"keys": {
+"Christmas_Sphere": 20,
+"Horse_Toy": 16,
+"Wooden_Log": 7
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"glass": 20,
+"nail": 7,
+"curved": 3,
+"spawner": 2
+},
+"tut": "",
+"top": 33.65,
+"bottom": 0.33,
+"spread": 9.27,
+"itemsPerMove": 1.97
+},
+"314": {
+"moves": 28,
+"items": 23,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Avocado": 9,
+"Corn": 8,
+"Lemon": 6
+},
+"big": 0,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"nail": 31,
+"snap": 5,
+"curved": 5
+},
+"tut": "",
+"top": 8.39,
+"bottom": 0.14,
+"spread": 5.76,
+"itemsPerMove": 0.82
+},
+"315": {
+"moves": 32,
+"items": 12,
+"queued": 30,
+"kinds": 2,
+"keys": {
+"Banana": 8,
+"Watermelon": 4
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"spawner": 2
+},
+"tut": "",
+"top": 5.76,
+"bottom": 1.2,
+"spread": 5.05,
+"itemsPerMove": 1.31
+},
+"316": {
+"moves": 28,
+"items": 24,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Christmas_Sphere": 16,
+"Capsule": 8
+},
+"big": 8,
+"obstacles": 11,
+"routes": 0,
+"mech": {
+"ice": 8,
+"snap": 4,
+"glass": 16
+},
+"tut": "",
+"top": 11.62,
+"bottom": 1.38,
+"spread": 4.98,
+"itemsPerMove": 0.86
+},
+"317": {
+"moves": 33,
+"items": 89,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Gingerbread": 47,
+"Blueberry": 41,
+"Star": 1
+},
+"big": 5,
+"obstacles": 6,
+"routes": 4,
+"mech": {
+"bladeproof": 2,
+"moving": 4
+},
+"tut": "",
+"top": 22.51,
+"bottom": 1.34,
+"spread": 5.66,
+"itemsPerMove": 2.7
+},
+"318": {
+"moves": 34,
+"items": 22,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tree_Ball": 12,
+"Muffin": 8,
+"Horse_Toy": 2
+},
+"big": 2,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"glass": 12
+},
+"tut": "",
+"top": 7.34,
+"bottom": 0.36,
+"spread": 5.8,
+"itemsPerMove": 0.65
+},
+"319": {
+"moves": 30,
+"items": 75,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Acorn": 47,
+"Cactus_Ball": 15,
+"Bomb": 13
+},
+"big": 47,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"bomb": 13
+},
+"tut": "",
+"top": 8.97,
+"bottom": 0.41,
+"spread": 6.05,
+"itemsPerMove": 2.5
+},
+"32": {
+"moves": 30,
+"items": 10,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Coconaut": 10
+},
+"big": 0,
+"obstacles": 7,
+"routes": 3,
+"mech": {
+"snap": 10,
+"moving": 3
+},
+"tut": "",
+"top": 10.71,
+"bottom": 7.22,
+"spread": 5.32,
+"itemsPerMove": 0.33
+},
+"320": {
+"moves": 32,
+"items": 21,
+"queued": 21,
+"kinds": 2,
+"keys": {
+"Snowball": 15,
+"Pomegranete": 6
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"bladeproof": 1,
+"spawner": 3
+},
+"tut": "",
+"top": 6.05,
+"bottom": -0.25,
+"spread": 5.37,
+"itemsPerMove": 1.31
+},
+"321": {
+"moves": 35,
+"items": 30,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Bell_Pepper": 13,
+"Patato": 11,
+"Bomb": 5,
+"Pumpkin": 1
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"bomb": 5
+},
+"tut": "",
+"top": 11.29,
+"bottom": 1.01,
+"spread": 4.94,
+"itemsPerMove": 0.86
+},
+"322": {
+"moves": 32,
+"items": 20,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Mango": 11,
+"Cactus_Ball": 6,
+"Cactus_Long": 3
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"rotator": 1
+},
+"tut": "",
+"top": 13.35,
+"bottom": -0.24,
+"spread": 4.69,
+"itemsPerMove": 0.62
+},
+"323": {
+"moves": 33,
+"items": 29,
+"queued": 24,
+"kinds": 3,
+"keys": {
+"Acorn": 22,
+"Christmas_Sphere": 6,
+"Box": 1
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"ice": 22,
+"glass": 7,
+"snap": 6,
+"spin": 2,
+"curved": 2,
+"spawner": 2
+},
+"tut": "",
+"top": 8.52,
+"bottom": 0.13,
+"spread": 3.63,
+"itemsPerMove": 1.61
+},
+"324": {
+"moves": 32,
+"items": 26,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tomato": 16,
+"Carrot": 6,
+"Bamboo": 4
+},
+"big": 6,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"bouncer": 1
+},
+"tut": "",
+"top": 10.87,
+"bottom": 3.05,
+"spread": 5.06,
+"itemsPerMove": 0.81
+},
+"325": {
+"moves": 32,
+"items": 25,
+"queued": 23,
+"kinds": 6,
+"keys": {
+"Sphere": 7,
+"Snowball": 7,
+"Wooden_Log": 3,
+"Gingerbread": 3,
+"Pumpkin": 3,
+"Ski": 2
+},
+"big": 5,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"metal": 7,
+"nail": 7,
+"ice": 3,
+"spawner": 3
+},
+"tut": "",
+"top": 8.89,
+"bottom": 0.6,
+"spread": 5.57,
+"itemsPerMove": 1.5
+},
+"326": {
+"moves": 36,
+"items": 0,
+"queued": 96,
+"kinds": 0,
+"keys": {},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"spawner": 5,
+"curved": 2
+},
+"tut": "",
+"top": 0,
+"bottom": 0,
+"spread": 0,
+"itemsPerMove": 2.67
+},
+"327": {
+"moves": 30,
+"items": 25,
+"queued": 8,
+"kinds": 2,
+"keys": {
+"Tree_Ball": 23,
+"Watermelon": 2
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"ice": 2,
+"glass": 23,
+"spawner": 1
+},
+"tut": "",
+"top": 7.75,
+"bottom": 0.13,
+"spread": 4.71,
+"itemsPerMove": 1.1
+},
+"328": {
+"moves": 32,
+"items": 0,
+"queued": 34,
+"kinds": 0,
+"keys": {},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"spawner": 5,
+"bladeproof": 3
+},
+"tut": "",
+"top": 0,
+"bottom": 0,
+"spread": 0,
+"itemsPerMove": 1.06
+},
+"329": {
+"moves": 35,
+"items": 42,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Christmas_Sphere": 32,
+"Bomb": 6,
+"Lego_T_Plain": 2,
+"Gingerbread": 1,
+"Lego_V_Plain": 1
+},
+"big": 1,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"glass": 32,
+"snap": 33,
+"bomb": 6
+},
+"tut": "",
+"top": 12.63,
+"bottom": 0.92,
+"spread": 5.79,
+"itemsPerMove": 1.2
+},
+"33": {
+"moves": 38,
+"items": 36,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 31,
+"Watermelon": 5
+},
+"big": 31,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"glass": 22
+},
+"tut": "",
+"top": 38.48,
+"bottom": 5.17,
+"spread": 4.7,
+"itemsPerMove": 0.95
+},
+"330": {
+"moves": 27,
+"items": 0,
+"queued": 152,
+"kinds": 0,
+"keys": {},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"bouncer": 4,
+"spawner": 2
+},
+"tut": "",
+"top": 0,
+"bottom": 0,
+"spread": 0,
+"itemsPerMove": 5.63
+},
+"331": {
+"moves": 30,
+"items": 36,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Peach": 14,
+"Kiwi": 13,
+"Bomb": 6,
+"Sweet_Cake": 3
+},
+"big": 0,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"bomb": 6,
+"snap": 36,
+"curved": 1
+},
+"tut": "",
+"top": 8.27,
+"bottom": 1.55,
+"spread": 5.32,
+"itemsPerMove": 1.2
+},
+"332": {
+"moves": 34,
+"items": 5,
+"queued": 34,
+"kinds": 1,
+"keys": {
+"Wooden_Log": 5
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"spawner": 3
+},
+"tut": "",
+"top": 5.64,
+"bottom": 1.06,
+"spread": 4.35,
+"itemsPerMove": 1.15
+},
+"333": {
+"moves": 31,
+"items": 53,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tree_Ball": 39,
+"Apple": 12,
+"Snowman": 2
+},
+"big": 2,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"nail": 12,
+"snap": 51,
+"glass": 39
+},
+"tut": "",
+"top": 13.49,
+"bottom": 1.72,
+"spread": 5.69,
+"itemsPerMove": 1.71
+},
+"334": {
+"moves": 34,
+"items": 24,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Carrot": 16,
+"Gingerbread": 4,
+"Baston_Candy": 4
+},
+"big": 2,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"seesaw": 3
+},
+"tut": "",
+"top": 10.13,
+"bottom": 1.65,
+"spread": 5.04,
+"itemsPerMove": 0.71
+},
+"335": {
+"moves": 35,
+"items": 10,
+"queued": 36,
+"kinds": 3,
+"keys": {
+"Orange": 4,
+"Watermelon": 4,
+"Sphere": 2
+},
+"big": 2,
+"obstacles": 13,
+"routes": 0,
+"mech": {
+"glass": 2,
+"spawner": 2
+},
+"tut": "",
+"top": 6.96,
+"bottom": -2.11,
+"spread": 10.27,
+"itemsPerMove": 1.31
+},
+"336": {
+"moves": 28,
+"items": 8,
+"queued": 36,
+"kinds": 4,
+"keys": {
+"Lego_V_Plain": 4,
+"Lego_Z_Plain": 2,
+"Horse_Toy": 1,
+"Lego_T_Plain": 1
+},
+"big": 1,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"nail": 30,
+"spawner": 3
+},
+"tut": "",
+"top": 8.84,
+"bottom": 1.67,
+"spread": 4.24,
+"itemsPerMove": 1.57
+},
+"337": {
+"moves": 30,
+"items": 15,
+"queued": 3,
+"kinds": 3,
+"keys": {
+"Muffin": 6,
+"Star": 6,
+"Ski": 3
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"spawner": 1
+},
+"tut": "",
+"top": 6.95,
+"bottom": -0.13,
+"spread": 5.15,
+"itemsPerMove": 0.6
+},
+"338": {
+"moves": 29,
+"items": 1,
+"queued": 39,
+"kinds": 1,
+"keys": {
+"Snowball": 1
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"nail": 1,
+"spawner": 6,
+"bouncer": 1
+},
+"tut": "",
+"top": 7.1,
+"bottom": 7.1,
+"spread": 0.0,
+"itemsPerMove": 1.38
+},
+"339": {
+"moves": 36,
+"items": 0,
+"queued": 55,
+"kinds": 0,
+"keys": {},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"spawner": 8
+},
+"tut": "",
+"top": 0,
+"bottom": 0,
+"spread": 0,
+"itemsPerMove": 1.53
+},
+"34": {
+"moves": 33,
+"items": 22,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Cylinder": 10,
+"Orange": 10,
+"Sphere": 2
+},
+"big": 6,
+"obstacles": 6,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 9.9,
+"bottom": 1.63,
+"spread": 5.2,
+"itemsPerMove": 0.67
+},
+"340": {
+"moves": 25,
+"items": 112,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Kiwi": 72,
+"Cucumber": 19,
+"Bell_Pepper": 8,
+"Wooden_Log": 8,
+"Onion": 5
+},
+"big": 0,
+"obstacles": 0,
+"routes": 0,
+"mech": {
+"nail": 50
+},
+"tut": "",
+"top": 15.65,
+"bottom": 0.03,
+"spread": 5.73,
+"itemsPerMove": 4.48
+},
+"341": {
+"moves": 30,
+"items": 9,
+"queued": 13,
+"kinds": 3,
+"keys": {
+"Gingerbread": 5,
+"Pomegranete": 2,
+"Baston_Candy": 2
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"bouncer": 1,
+"spawner": 1
+},
+"tut": "",
+"top": 7.89,
+"bottom": 1.12,
+"spread": 3.45,
+"itemsPerMove": 0.73
+},
+"342": {
+"moves": 32,
+"items": 17,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Pomegranete": 7,
+"Horse_Toy": 4,
+"Bomb": 4,
+"Pumpkin": 1,
+"Watermelon": 1
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"bomb": 4
+},
+"tut": "",
+"top": 8.59,
+"bottom": 0.65,
+"spread": 5.53,
+"itemsPerMove": 0.53
+},
+"343": {
+"moves": 30,
+"items": 16,
+"queued": 35,
+"kinds": 2,
+"keys": {
+"Star": 12,
+"Watermelon": 4
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"bladeproof": 2,
+"spawner": 1,
+"rotator": 1
+},
+"tut": "",
+"top": 7.57,
+"bottom": 0.65,
+"spread": 4.74,
+"itemsPerMove": 1.7
+},
+"344": {
+"moves": 33,
+"items": 19,
+"queued": 20,
+"kinds": 2,
+"keys": {
+"Tree_Ball": 18,
+"Snowman": 1
+},
+"big": 1,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"snap": 1,
+"glass": 18,
+"spawner": 1
+},
+"tut": "",
+"top": 4.3,
+"bottom": -0.02,
+"spread": 5.74,
+"itemsPerMove": 1.18
+},
+"345": {
+"moves": 30,
+"items": 7,
+"queued": 30,
+"kinds": 3,
+"keys": {
+"Spiral_Candy_Stick": 3,
+"Baston_Candy": 2,
+"Donut": 2
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"glass": 3,
+"seesaw": 1,
+"spawner": 2
+},
+"tut": "",
+"top": 6.01,
+"bottom": 1.27,
+"spread": 3.15,
+"itemsPerMove": 1.23
+},
+"346": {
+"moves": 32,
+"items": 3,
+"queued": 42,
+"kinds": 1,
+"keys": {
+"Macaron": 3
+},
+"big": 3,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"bouncer": 2,
+"spawner": 3
+},
+"tut": "",
+"top": 4.75,
+"bottom": 1.43,
+"spread": 1.16,
+"itemsPerMove": 1.41
+},
+"347": {
+"moves": 32,
+"items": 7,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Donut": 4,
+"Gingerbread": 3
+},
+"big": 3,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"nail": 3,
+"curved": 1
+},
+"tut": "",
+"top": 7.85,
+"bottom": 0.97,
+"spread": 4.27,
+"itemsPerMove": 0.22
+},
+"348": {
+"moves": 35,
+"items": 59,
+"queued": 28,
+"kinds": 3,
+"keys": {
+"Snowball": 47,
+"Wooden_Log": 8,
+"Orange": 4
+},
+"big": 0,
+"obstacles": 9,
+"routes": 0,
+"mech": {
+"ice": 4,
+"spawner": 3
+},
+"tut": "",
+"top": 8.01,
+"bottom": 0.09,
+"spread": 4.65,
+"itemsPerMove": 2.49
+},
+"349": {
+"moves": 35,
+"items": 83,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Strawberry": 72,
+"Snowball": 6,
+"Cactus_Ball": 4,
+"Wooden_Log": 1
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"nail": 6,
+"curved": 4,
+"spin": 2,
+"bladeproof": 2
+},
+"tut": "",
+"top": 11.81,
+"bottom": 1.39,
+"spread": 6.01,
+"itemsPerMove": 2.37
+},
+"35": {
+"moves": 31,
+"items": 25,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Cylinder": 11,
+"Mango": 11,
+"Box": 3
+},
+"big": 5,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"snap": 11
+},
+"tut": "",
+"top": 9.65,
+"bottom": 2.04,
+"spread": 5.59,
+"itemsPerMove": 0.81
+},
+"350": {
+"moves": 30,
+"items": 33,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 19,
+"Box": 14
+},
+"big": 1,
+"obstacles": 12,
+"routes": 0,
+"mech": {
+"glass": 19,
+"bladeproof": 12,
+"curved": 12
+},
+"tut": "",
+"top": 9.02,
+"bottom": 0.99,
+"spread": 5.81,
+"itemsPerMove": 1.1
+},
+"36": {
+"moves": 35,
+"items": 79,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Strawberry": 64,
+"Banana": 10,
+"Watermelon": 2,
+"Pyramid": 2,
+"Box": 1
+},
+"big": 2,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"cube": 3
+},
+"tut": "",
+"top": 12.38,
+"bottom": 1.45,
+"spread": 6.35,
+"itemsPerMove": 2.26
+},
+"37": {
+"moves": 27,
+"items": 116,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Strawberry": 90,
+"Orange": 16,
+"Box": 6,
+"Watermelon": 4
+},
+"big": 0,
+"obstacles": 5,
+"routes": 3,
+"mech": {
+"cube": 2,
+"moving": 3
+},
+"tut": "",
+"top": 13.84,
+"bottom": 2.9,
+"spread": 6.05,
+"itemsPerMove": 4.3
+},
+"38": {
+"moves": 32,
+"items": 25,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Apple": 8,
+"Melon": 6,
+"Orange": 5,
+"Banana": 4,
+"Cylinder": 2
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 11.09,
+"bottom": 0.67,
+"spread": 5.11,
+"itemsPerMove": 0.78
+},
+"39": {
+"moves": 35,
+"items": 7,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 4,
+"Watermelon": 3
+},
+"big": 6,
+"obstacles": 5,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 10.78,
+"bottom": 1.99,
+"spread": 4.7,
+"itemsPerMove": 0.2
+},
+"4": {
+"moves": 30,
+"items": 16,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Apple": 13,
+"Watermelon": 3
+},
+"big": 0,
+"obstacles": 2,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 6.67,
+"bottom": 1.75,
+"spread": 5.3,
+"itemsPerMove": 0.53
+},
+"40": {
+"moves": 30,
+"items": 32,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Kiwi": 14,
+"Mango": 14,
+"Melon": 4
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"spin": 2,
+"curved": 6
+},
+"tut": "",
+"top": 8.27,
+"bottom": 0.58,
+"spread": 5.5,
+"itemsPerMove": 1.07
+},
+"41": {
+"moves": 30,
+"items": 38,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Mango": 11,
+"Sphere": 10,
+"Kiwi": 9,
+"Orange": 8
+},
+"big": 6,
+"obstacles": 7,
+"routes": 2,
+"mech": {
+"glass": 10,
+"moving": 2
+},
+"tut": "",
+"top": 15.95,
+"bottom": 4.97,
+"spread": 5.84,
+"itemsPerMove": 1.27
+},
+"42": {
+"moves": 34,
+"items": 69,
+"queued": 0,
+"kinds": 4,
+"keys": {
+"Sphere": 52,
+"Coconaut": 9,
+"Pyramid": 6,
+"Sphere_Star": 2
+},
+"big": 8,
+"obstacles": 11,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 12.24,
+"bottom": 0.89,
+"spread": 5.48,
+"itemsPerMove": 2.03
+},
+"43": {
+"moves": 30,
+"items": 3,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Torus": 3
+},
+"big": 3,
+"obstacles": 4,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 5.09,
+"bottom": 2.2,
+"spread": 3.25,
+"itemsPerMove": 0.1
+},
+"44": {
+"moves": 33,
+"items": 9,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Watermelon": 5,
+"Torus": 4
+},
+"big": 4,
+"obstacles": 4,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 9.28,
+"bottom": 1.29,
+"spread": 4.38,
+"itemsPerMove": 0.27
+},
+"45": {
+"moves": 35,
+"items": 24,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Torus": 12,
+"Melon": 6,
+"Coconaut": 6
+},
+"big": 12,
+"obstacles": 4,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 22.55,
+"bottom": 1.17,
+"spread": 4.58,
+"itemsPerMove": 0.69
+},
+"46": {
+"moves": 35,
+"items": 16,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Orange": 10,
+"Watermelon": 4,
+"Pyramid": 2
+},
+"big": 2,
+"obstacles": 7,
+"routes": 1,
+"mech": {
+"moving": 1
+},
+"tut": "",
+"top": 10.73,
+"bottom": 2.49,
+"spread": 5.3,
+"itemsPerMove": 0.46
+},
+"47": {
+"moves": 30,
+"items": 27,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere": 27
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 17.35,
+"bottom": 9.25,
+"spread": 5.17,
+"itemsPerMove": 0.9
+},
+"48": {
+"moves": 30,
+"items": 13,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Cylinder": 9,
+"Pyramid": 4
+},
+"big": 4,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"snap": 13
+},
+"tut": "",
+"top": 6.44,
+"bottom": 2.15,
+"spread": 4.93,
+"itemsPerMove": 0.43
+},
+"49": {
+"moves": 30,
+"items": 42,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Apple": 32,
+"Sphere_Star": 6,
+"Cone_Star": 4
+},
+"big": 4,
+"obstacles": 20,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 13.03,
+"bottom": 0.88,
+"spread": 5.63,
+"itemsPerMove": 1.4
+},
+"5": {
+"moves": 28,
+"items": 30,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Banana": 16,
+"Apple": 14
+},
+"big": 4,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"snap": 30,
+"curved": 2
+},
+"tut": "",
+"top": 7.63,
+"bottom": 0.51,
+"spread": 5.58,
+"itemsPerMove": 1.07
+},
+"50": {
+"moves": 32,
+"items": 82,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 44,
+"Tomato": 38
+},
+"big": 10,
+"obstacles": 14,
+"routes": 0,
+"mech": {
+"glass": 44
+},
+"tut": "",
+"top": 20.36,
+"bottom": 6.4,
+"spread": 5.96,
+"itemsPerMove": 2.56
+},
+"51": {
+"moves": 30,
+"items": 18,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Tomato": 18
+},
+"big": 0,
+"obstacles": 15,
+"routes": 0,
+"mech": {
+"seesaw": 12
+},
+"tut": "seesaw",
+"top": 17.57,
+"bottom": 10.1,
+"spread": 1.87,
+"itemsPerMove": 0.6
+},
+"52": {
+"moves": 30,
+"items": 24,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tomato": 16,
+"Pear": 5,
+"Melon": 3
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"seesaw": 1
+},
+"tut": "",
+"top": 11.09,
+"bottom": 3.05,
+"spread": 4.55,
+"itemsPerMove": 0.8
+},
+"53": {
+"moves": 30,
+"items": 22,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Mango": 13,
+"Coconaut": 6,
+"Watermelon": 3
+},
+"big": 0,
+"obstacles": 7,
+"routes": 6,
+"mech": {
+"moving": 6
+},
+"tut": "",
+"top": 16.15,
+"bottom": 10.39,
+"spread": 5.56,
+"itemsPerMove": 0.73
+},
+"54": {
+"moves": 35,
+"items": 327,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 288,
+"Sphere_Star": 39
+},
+"big": 5,
+"obstacles": 9,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 15.37,
+"bottom": 0.38,
+"spread": 5.62,
+"itemsPerMove": 9.34
+},
+"55": {
+"moves": 28,
+"items": 48,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Coconaut": 21,
+"Box": 20,
+"Melon": 3,
+"Pyramid": 2,
+"Watermelon": 2
+},
+"big": 2,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"glass": 20,
+"snap": 22,
+"seesaw": 1
+},
+"tut": "",
+"top": 35.79,
+"bottom": 2.45,
+"spread": 4.97,
+"itemsPerMove": 1.71
+},
+"56": {
+"moves": 30,
+"items": 8,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Cucumber": 8
+},
+"big": 8,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"seesaw": 8
+},
+"tut": "",
+"top": 35.28,
+"bottom": 12.7,
+"spread": 3.7,
+"itemsPerMove": 0.27
+},
+"57": {
+"moves": 30,
+"items": 9,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere": 9
+},
+"big": 3,
+"obstacles": 6,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 8.29,
+"bottom": 1.7,
+"spread": 4.8,
+"itemsPerMove": 0.3
+},
+"58": {
+"moves": 30,
+"items": 11,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Coconaut": 11
+},
+"big": 0,
+"obstacles": 6,
+"routes": 2,
+"mech": {
+"moving": 2
+},
+"tut": "",
+"top": 11.45,
+"bottom": 4.94,
+"spread": 4.65,
+"itemsPerMove": 0.37
+},
+"59": {
+"moves": 30,
+"items": 76,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Tomato": 76
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"bladeproof": 6,
+"curved": 8
+},
+"tut": "bladeproof",
+"top": 13.77,
+"bottom": -0.25,
+"spread": 5.68,
+"itemsPerMove": 2.53
+},
+"6": {
+"moves": 30,
+"items": 25,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Apple": 20,
+"Watermelon": 5
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 16.01,
+"bottom": 2.07,
+"spread": 5.22,
+"itemsPerMove": 0.83
+},
+"60": {
+"moves": 33,
+"items": 40,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Torus": 36,
+"Pumpkin": 4
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 29.03,
+"bottom": 4.42,
+"spread": 5.05,
+"itemsPerMove": 1.21
+},
+"61": {
+"moves": 35,
+"items": 14,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Coconaut": 8,
+"Melon": 6
+},
+"big": 0,
+"obstacles": 12,
+"routes": 0,
+"mech": {
+"seesaw": 8
+},
+"tut": "",
+"top": 7.85,
+"bottom": 1.01,
+"spread": 5.17,
+"itemsPerMove": 0.4
+},
+"62": {
+"moves": 30,
+"items": 43,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Orange": 28,
+"Apple": 15
+},
+"big": 0,
+"obstacles": 14,
+"routes": 2,
+"mech": {
+"seesaw": 4,
+"moving": 2
+},
+"tut": "",
+"top": 19.06,
+"bottom": 9.71,
+"spread": 5.38,
+"itemsPerMove": 1.43
+},
+"63": {
+"moves": 30,
+"items": 15,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Plus": 15
+},
+"big": 15,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"snap": 15
+},
+"tut": "",
+"top": 8.71,
+"bottom": 1.68,
+"spread": 4.28,
+"itemsPerMove": 0.5
+},
+"64": {
+"moves": 32,
+"items": 41,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Orange": 19,
+"Mango": 16,
+"Coconaut": 6
+},
+"big": 0,
+"obstacles": 11,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 12.99,
+"bottom": 2.28,
+"spread": 5.55,
+"itemsPerMove": 1.28
+},
+"65": {
+"moves": 28,
+"items": 56,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tomato": 38,
+"Cucumber": 10,
+"Pumpkin": 8
+},
+"big": 0,
+"obstacles": 10,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 18.58,
+"bottom": 0.85,
+"spread": 4.84,
+"itemsPerMove": 2.0
+},
+"66": {
+"moves": 30,
+"items": 26,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Tomato": 26
+},
+"big": 4,
+"obstacles": 11,
+"routes": 1,
+"mech": {
+"moving": 1
+},
+"tut": "",
+"top": 20.69,
+"bottom": 10.04,
+"spread": 5.08,
+"itemsPerMove": 0.87
+},
+"67": {
+"moves": 35,
+"items": 43,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Orange": 21,
+"Eggplant": 20,
+"Box": 2
+},
+"big": 2,
+"obstacles": 24,
+"routes": 0,
+"mech": {
+"snap": 2,
+"seesaw": 12,
+"cube": 10
+},
+"tut": "",
+"top": 17.75,
+"bottom": 6.49,
+"spread": 5.45,
+"itemsPerMove": 1.23
+},
+"68": {
+"moves": 35,
+"items": 5,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Melon": 4,
+"Watermelon": 1
+},
+"big": 5,
+"obstacles": 7,
+"routes": 7,
+"mech": {
+"moving": 7
+},
+"tut": "",
+"top": 10.88,
+"bottom": 3.93,
+"spread": 3.25,
+"itemsPerMove": 0.14
+},
+"69": {
+"moves": 30,
+"items": 31,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Orange": 16,
+"Apple": 15
+},
+"big": 0,
+"obstacles": 12,
+"routes": 6,
+"mech": {
+"moving": 6
+},
+"tut": "",
+"top": 13.49,
+"bottom": 3.55,
+"spread": 5.51,
+"itemsPerMove": 1.03
+},
+"7": {
+"moves": 30,
+"items": 17,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Orange": 14,
+"Watermelon": 3
+},
+"big": 0,
+"obstacles": 3,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 7.83,
+"bottom": 1.49,
+"spread": 4.74,
+"itemsPerMove": 0.57
+},
+"70": {
+"moves": 30,
+"items": 19,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Plus": 18,
+"Box": 1
+},
+"big": 19,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"snap": 19
+},
+"tut": "",
+"top": 10.4,
+"bottom": 1.95,
+"spread": 4.8,
+"itemsPerMove": 0.63
+},
+"71": {
+"moves": 30,
+"items": 19,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Tomato": 19
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"rotator": 1
+},
+"tut": "rotate",
+"top": 11.78,
+"bottom": 7.93,
+"spread": 4.76,
+"itemsPerMove": 0.63
+},
+"72": {
+"moves": 30,
+"items": 33,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Orange": 24,
+"Kiwi": 7,
+"Coconaut": 2
+},
+"big": 0,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"rotator": 1
+},
+"tut": "",
+"top": 10.2,
+"bottom": 4.81,
+"spread": 5.51,
+"itemsPerMove": 1.1
+},
+"73": {
+"moves": 30,
+"items": 20,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Eggplant": 8,
+"Cucumber": 6,
+"Tomato": 6
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 9.57,
+"bottom": 2.44,
+"spread": 4.16,
+"itemsPerMove": 0.67
+},
+"74": {
+"moves": 25,
+"items": 47,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Lemon": 45,
+"Melon": 2
+},
+"big": 0,
+"obstacles": 11,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 9.49,
+"bottom": 4.56,
+"spread": 5.73,
+"itemsPerMove": 1.88
+},
+"75": {
+"moves": 25,
+"items": 30,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Torus": 30
+},
+"big": 6,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"snap": 30,
+"bladeproof": 1
+},
+"tut": "",
+"top": 13.66,
+"bottom": 2.49,
+"spread": 5.26,
+"itemsPerMove": 1.2
+},
+"76": {
+"moves": 30,
+"items": 49,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Lemon": 33,
+"Mango": 16
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {
+"rotator": 2
+},
+"tut": "",
+"top": 10.23,
+"bottom": 0.27,
+"spread": 5.01,
+"itemsPerMove": 1.63
+},
+"77": {
+"moves": 30,
+"items": 15,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Orange": 8,
+"Coconaut": 6,
+"Watermelon": 1
+},
+"big": 0,
+"obstacles": 8,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 10.59,
+"bottom": 5.67,
+"spread": 5.32,
+"itemsPerMove": 0.5
+},
+"78": {
+"moves": 30,
+"items": 53,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Lemon": 20,
+"Orange": 17,
+"Mandarin": 16
+},
+"big": 0,
+"obstacles": 4,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 8.92,
+"bottom": 0.15,
+"spread": 5.77,
+"itemsPerMove": 1.77
+},
+"79": {
+"moves": 30,
+"items": 14,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Eggplant": 8,
+"Pear": 6
+},
+"big": 0,
+"obstacles": 19,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 8.03,
+"bottom": 0.58,
+"spread": 4.85,
+"itemsPerMove": 0.47
+},
+"8": {
+"moves": 30,
+"items": 117,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Sphere": 103,
+"Cylinder": 12,
+"Box": 2
+},
+"big": 2,
+"obstacles": 5,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 7.68,
+"bottom": 1.0,
+"spread": 3.65,
+"itemsPerMove": 3.9
+},
+"80": {
+"moves": 26,
+"items": 10,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Box": 8,
+"Plus": 2
+},
+"big": 2,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"snap": 10
+},
+"tut": "",
+"top": 7.07,
+"bottom": 2.01,
+"spread": 3.07,
+"itemsPerMove": 0.38
+},
+"81": {
+"moves": 30,
+"items": 45,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Sphere": 31,
+"Sphere_Star": 14
+},
+"big": 7,
+"obstacles": 6,
+"routes": 0,
+"mech": {
+"glass": 31,
+"seesaw": 1
+},
+"tut": "",
+"top": 19.64,
+"bottom": 4.92,
+"spread": 5.18,
+"itemsPerMove": 1.5
+},
+"82": {
+"moves": 30,
+"items": 16,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere_Star": 16
+},
+"big": 0,
+"obstacles": 15,
+"routes": 0,
+"mech": {
+"rotator": 4
+},
+"tut": "",
+"top": 12.09,
+"bottom": 6.95,
+"spread": 5.13,
+"itemsPerMove": 0.53
+},
+"83": {
+"moves": 18,
+"items": 34,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Lemon": 17,
+"Banana": 14,
+"Coconaut": 3
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"snap": 14
+},
+"tut": "",
+"top": 8.7,
+"bottom": 0.16,
+"spread": 5.31,
+"itemsPerMove": 1.89
+},
+"84": {
+"moves": 25,
+"items": 16,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Plus": 8,
+"Eggplant": 8
+},
+"big": 8,
+"obstacles": 4,
+"routes": 0,
+"mech": {
+"snap": 8
+},
+"tut": "",
+"top": 8.79,
+"bottom": 1.36,
+"spread": 4.71,
+"itemsPerMove": 0.64
+},
+"85": {
+"moves": 30,
+"items": 170,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Patato": 167,
+"Cylinder_Striped": 3
+},
+"big": 3,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"snap": 3
+},
+"tut": "",
+"top": 22.2,
+"bottom": 3.13,
+"spread": 6.19,
+"itemsPerMove": 5.67
+},
+"86": {
+"moves": 34,
+"items": 28,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Patato": 14,
+"Cucumber": 10,
+"Eggplant": 4
+},
+"big": 0,
+"obstacles": 6,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 9.89,
+"bottom": 0.95,
+"spread": 5.0,
+"itemsPerMove": 0.82
+},
+"87": {
+"moves": 30,
+"items": 17,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Cone_Star": 15,
+"Pyramid": 2
+},
+"big": 2,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"snap": 15
+},
+"tut": "",
+"top": 9.0,
+"bottom": 1.43,
+"spread": 4.6,
+"itemsPerMove": 0.57
+},
+"88": {
+"moves": 30,
+"items": 92,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Tomato": 73,
+"Patato": 12,
+"Eggplant": 7
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"snap": 2
+},
+"tut": "",
+"top": 10.89,
+"bottom": 0.74,
+"spread": 5.89,
+"itemsPerMove": 3.07
+},
+"89": {
+"moves": 32,
+"items": 17,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Apple": 12,
+"Watermelon": 3,
+"Pumpkin": 2
+},
+"big": 0,
+"obstacles": 5,
+"routes": 0,
+"mech": {
+"bladeproof": 5
+},
+"tut": "",
+"top": 8.29,
+"bottom": 1.67,
+"spread": 5.59,
+"itemsPerMove": 0.53
+},
+"9": {
+"moves": 30,
+"items": 13,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Orange": 10,
+"Watermelon": 2,
+"Banana": 1
+},
+"big": 1,
+"obstacles": 3,
+"routes": 0,
+"mech": {
+"curved": 2
+},
+"tut": "",
+"top": 7.63,
+"bottom": 1.7,
+"spread": 4.37,
+"itemsPerMove": 0.43
+},
+"90": {
+"moves": 30,
+"items": 29,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Sphere": 29
+},
+"big": 29,
+"obstacles": 10,
+"routes": 0,
+"mech": {
+"glass": 19,
+"seesaw": 1
+},
+"tut": "",
+"top": 35.08,
+"bottom": 6.97,
+"spread": 4.44,
+"itemsPerMove": 0.97
+},
+"91": {
+"moves": 30,
+"items": 155,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Cylinder": 155
+},
+"big": 0,
+"obstacles": 16,
+"routes": 4,
+"mech": {
+"glass": 128,
+"moving": 4
+},
+"tut": "",
+"top": 22.04,
+"bottom": 4.08,
+"spread": 5.97,
+"itemsPerMove": 5.17
+},
+"92": {
+"moves": 30,
+"items": 20,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Cylinder_Striped": 10,
+"Sphere": 10
+},
+"big": 11,
+"obstacles": 7,
+"routes": 0,
+"mech": {
+"rotator": 4
+},
+"tut": "",
+"top": 14.18,
+"bottom": 6.39,
+"spread": 5.32,
+"itemsPerMove": 0.67
+},
+"93": {
+"moves": 30,
+"items": 7,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Melon": 4,
+"Watermelon": 3
+},
+"big": 0,
+"obstacles": 6,
+"routes": 2,
+"mech": {
+"seesaw": 2,
+"moving": 2
+},
+"tut": "",
+"top": 7.08,
+"bottom": 2.26,
+"spread": 4.72,
+"itemsPerMove": 0.23
+},
+"94": {
+"moves": 20,
+"items": 2,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Pumpkin": 2
+},
+"big": 0,
+"obstacles": 4,
+"routes": 1,
+"mech": {
+"moving": 1
+},
+"tut": "",
+"top": 7.68,
+"bottom": 7.68,
+"spread": 3.43,
+"itemsPerMove": 0.1
+},
+"95": {
+"moves": 30,
+"items": 21,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Cucumber": 9,
+"Eggplant": 6,
+"Pumpkin": 6
+},
+"big": 0,
+"obstacles": 9,
+"routes": 6,
+"mech": {
+"moving": 6
+},
+"tut": "",
+"top": 10.58,
+"bottom": 6.92,
+"spread": 5.94,
+"itemsPerMove": 0.7
+},
+"96": {
+"moves": 30,
+"items": 8,
+"queued": 0,
+"kinds": 2,
+"keys": {
+"Corn": 6,
+"Watermelon": 2
+},
+"big": 0,
+"obstacles": 6,
+"routes": 2,
+"mech": {
+"moving": 2
+},
+"tut": "",
+"top": 7.53,
+"bottom": 2.08,
+"spread": 4.11,
+"itemsPerMove": 0.27
+},
+"97": {
+"moves": 25,
+"items": 21,
+"queued": 0,
+"kinds": 1,
+"keys": {
+"Patato": 21
+},
+"big": 0,
+"obstacles": 12,
+"routes": 7,
+"mech": {
+"moving": 7
+},
+"tut": "",
+"top": 10.36,
+"bottom": 6.31,
+"spread": 5.41,
+"itemsPerMove": 0.84
+},
+"98": {
+"moves": 37,
+"items": 22,
+"queued": 0,
+"kinds": 5,
+"keys": {
+"Kiwi": 11,
+"Eggplant": 5,
+"Watermelon": 3,
+"Melon": 2,
+"Coconaut": 1
+},
+"big": 0,
+"obstacles": 5,
+"routes": 1,
+"mech": {
+"snap": 22,
+"cube": 5,
+"moving": 1
+},
+"tut": "",
+"top": 10.91,
+"bottom": 7.08,
+"spread": 5.82,
+"itemsPerMove": 0.59
+},
+"99": {
+"moves": 34,
+"items": 37,
+"queued": 0,
+"kinds": 3,
+"keys": {
+"Mandarin": 22,
+"Eggplant": 9,
+"Orange": 6
+},
+"big": 6,
+"obstacles": 10,
+"routes": 0,
+"mech": {},
+"tut": "",
+"top": 11.21,
+"bottom": 6.06,
+"spread": 5.78,
+"itemsPerMove": 1.09
+}
+},
+"slots": [
+{
+"n": 1,
+"file": 1,
+"tag": 0
+},
+{
+"n": 2,
+"file": 2,
+"tag": 0
+},
+{
+"n": 3,
+"file": 3,
+"tag": 0
+},
+{
+"n": 4,
+"file": 4,
+"tag": 0
+},
+{
+"n": 5,
+"file": 5,
+"tag": 1
+},
+{
+"n": 6,
+"file": 6,
+"tag": 0
+},
+{
+"n": 7,
+"file": 7,
+"tag": 0
+},
+{
+"n": 8,
+"file": 8,
+"tag": 0
+},
+{
+"n": 9,
+"file": 9,
+"tag": 2
+},
+{
+"n": 10,
+"file": 10,
+"tag": 0
+},
+{
+"n": 11,
+"file": 11,
+"tag": 0
+},
+{
+"n": 12,
+"file": 12,
+"tag": 0
+},
+{
+"n": 13,
+"file": 13,
+"tag": 0
+},
+{
+"n": 14,
+"file": 14,
+"tag": 0
+},
+{
+"n": 15,
+"file": 15,
+"tag": 1
+},
+{
+"n": 16,
+"file": 16,
+"tag": 0
+},
+{
+"n": 17,
+"file": 17,
+"tag": 0
+},
+{
+"n": 18,
+"file": 18,
+"tag": 0
+},
+{
+"n": 19,
+"file": 19,
+"tag": 2
+},
+{
+"n": 20,
+"file": 20,
+"tag": 0
+},
+{
+"n": 21,
+"file": 21,
+"tag": 0
+},
+{
+"n": 22,
+"file": 22,
+"tag": 0
+},
+{
+"n": 23,
+"file": 23,
+"tag": 0
+},
+{
+"n": 24,
+"file": 24,
+"tag": 0
+},
+{
+"n": 25,
+"file": 25,
+"tag": 1
+},
+{
+"n": 26,
+"file": 26,
+"tag": 0
+},
+{
+"n": 27,
+"file": 27,
+"tag": 0
+},
+{
+"n": 28,
+"file": 28,
+"tag": 0
+},
+{
+"n": 29,
+"file": 29,
+"tag": 2
+},
+{
+"n": 30,
+"file": 30,
+"tag": 0
+},
+{
+"n": 31,
+"file": 31,
+"tag": 0
+},
+{
+"n": 32,
+"file": 32,
+"tag": 0
+},
+{
+"n": 33,
+"file": 33,
+"tag": 0
+},
+{
+"n": 34,
+"file": 34,
+"tag": 0
+},
+{
+"n": 35,
+"file": 35,
+"tag": 1
+},
+{
+"n": 36,
+"file": 36,
+"tag": 0
+},
+{
+"n": 37,
+"file": 37,
+"tag": 0
+},
+{
+"n": 38,
+"file": 38,
+"tag": 0
+},
+{
+"n": 39,
+"file": 39,
+"tag": 2
+},
+{
+"n": 40,
+"file": 40,
+"tag": 0
+},
+{
+"n": 41,
+"file": 41,
+"tag": 0
+},
+{
+"n": 42,
+"file": 42,
+"tag": 0
+},
+{
+"n": 43,
+"file": 43,
+"tag": 0
+},
+{
+"n": 44,
+"file": 44,
+"tag": 0
+},
+{
+"n": 45,
+"file": 45,
+"tag": 1
+},
+{
+"n": 46,
+"file": 46,
+"tag": 0
+},
+{
+"n": 47,
+"file": 47,
+"tag": 0
+},
+{
+"n": 48,
+"file": 48,
+"tag": 0
+},
+{
+"n": 49,
+"file": 49,
+"tag": 2
+},
+{
+"n": 50,
+"file": 50,
+"tag": 0
+},
+{
+"n": 51,
+"file": 51,
+"tag": 0
+},
+{
+"n": 52,
+"file": 52,
+"tag": 0
+},
+{
+"n": 53,
+"file": 53,
+"tag": 0
+},
+{
+"n": 54,
+"file": 54,
+"tag": 0
+},
+{
+"n": 55,
+"file": 55,
+"tag": 1
+},
+{
+"n": 56,
+"file": 56,
+"tag": 0
+},
+{
+"n": 57,
+"file": 57,
+"tag": 0
+},
+{
+"n": 58,
+"file": 58,
+"tag": 0
+},
+{
+"n": 59,
+"file": 59,
+"tag": 2
+},
+{
+"n": 60,
+"file": 60,
+"tag": 0
+},
+{
+"n": 61,
+"file": 61,
+"tag": 0
+},
+{
+"n": 62,
+"file": 62,
+"tag": 0
+},
+{
+"n": 63,
+"file": 63,
+"tag": 0
+},
+{
+"n": 64,
+"file": 64,
+"tag": 0
+},
+{
+"n": 65,
+"file": 65,
+"tag": 1
+},
+{
+"n": 66,
+"file": 66,
+"tag": 0
+},
+{
+"n": 67,
+"file": 67,
+"tag": 0
+},
+{
+"n": 68,
+"file": 68,
+"tag": 0
+},
+{
+"n": 69,
+"file": 69,
+"tag": 2
+},
+{
+"n": 70,
+"file": 70,
+"tag": 0
+},
+{
+"n": 71,
+"file": 71,
+"tag": 0
+},
+{
+"n": 72,
+"file": 72,
+"tag": 0
+},
+{
+"n": 73,
+"file": 73,
+"tag": 0
+},
+{
+"n": 74,
+"file": 74,
+"tag": 0
+},
+{
+"n": 75,
+"file": 75,
+"tag": 1
+},
+{
+"n": 76,
+"file": 76,
+"tag": 0
+},
+{
+"n": 77,
+"file": 77,
+"tag": 0
+},
+{
+"n": 78,
+"file": 78,
+"tag": 0
+},
+{
+"n": 79,
+"file": 79,
+"tag": 2
+},
+{
+"n": 80,
+"file": 80,
+"tag": 0
+},
+{
+"n": 81,
+"file": 81,
+"tag": 0
+},
+{
+"n": 82,
+"file": 82,
+"tag": 0
+},
+{
+"n": 83,
+"file": 83,
+"tag": 0
+},
+{
+"n": 84,
+"file": 84,
+"tag": 0
+},
+{
+"n": 85,
+"file": 85,
+"tag": 1
+},
+{
+"n": 86,
+"file": 86,
+"tag": 0
+},
+{
+"n": 87,
+"file": 87,
+"tag": 0
+},
+{
+"n": 88,
+"file": 88,
+"tag": 0
+},
+{
+"n": 89,
+"file": 89,
+"tag": 2
+},
+{
+"n": 90,
+"file": 90,
+"tag": 0
+},
+{
+"n": 91,
+"file": 91,
+"tag": 0
+},
+{
+"n": 92,
+"file": 92,
+"tag": 0
+},
+{
+"n": 93,
+"file": 93,
+"tag": 0
+},
+{
+"n": 94,
+"file": 94,
+"tag": 0
+},
+{
+"n": 95,
+"file": 95,
+"tag": 1
+},
+{
+"n": 96,
+"file": 96,
+"tag": 0
+},
+{
+"n": 97,
+"file": 97,
+"tag": 0
+},
+{
+"n": 98,
+"file": 98,
+"tag": 0
+},
+{
+"n": 99,
+"file": 99,
+"tag": 2
+},
+{
+"n": 100,
+"file": 100,
+"tag": 0
+},
+{
+"n": 101,
+"file": 101,
+"tag": 0
+},
+{
+"n": 102,
+"file": 104,
+"tag": 0
+},
+{
+"n": 103,
+"file": 117,
+"tag": 0
+},
+{
+"n": 104,
+"file": 120,
+"tag": 0
+},
+{
+"n": 105,
+"file": 125,
+"tag": 1
+},
+{
+"n": 106,
+"file": 111,
+"tag": 0
+},
+{
+"n": 107,
+"file": 140,
+"tag": 0
+},
+{
+"n": 108,
+"file": 162,
+"tag": 0
+},
+{
+"n": 109,
+"file": 159,
+"tag": 2
+},
+{
+"n": 110,
+"file": 128,
+"tag": 0
+},
+{
+"n": 111,
+"file": 134,
+"tag": 0
+},
+{
+"n": 112,
+"file": 122,
+"tag": 0
+},
+{
+"n": 113,
+"file": 148,
+"tag": 0
+},
+{
+"n": 114,
+"file": 103,
+"tag": 0
+},
+{
+"n": 115,
+"file": 115,
+"tag": 1
+},
+{
+"n": 116,
+"file": 133,
+"tag": 0
+},
+{
+"n": 117,
+"file": 143,
+"tag": 0
+},
+{
+"n": 118,
+"file": 127,
+"tag": 0
+},
+{
+"n": 119,
+"file": 109,
+"tag": 2
+},
+{
+"n": 120,
+"file": 211,
+"tag": 0
+},
+{
+"n": 121,
+"file": 113,
+"tag": 0
+},
+{
+"n": 122,
+"file": 150,
+"tag": 0
+},
+{
+"n": 123,
+"file": 141,
+"tag": 0
+},
+{
+"n": 124,
+"file": 136,
+"tag": 0
+},
+{
+"n": 125,
+"file": 165,
+"tag": 1
+},
+{
+"n": 126,
+"file": 110,
+"tag": 0
+},
+{
+"n": 127,
+"file": 152,
+"tag": 0
+},
+{
+"n": 128,
+"file": 108,
+"tag": 0
+},
+{
+"n": 129,
+"file": 139,
+"tag": 2
+},
+{
+"n": 130,
+"file": 121,
+"tag": 0
+},
+{
+"n": 131,
+"file": 130,
+"tag": 0
+},
+{
+"n": 132,
+"file": 100,
+"tag": 0
+},
+{
+"n": 133,
+"file": 151,
+"tag": 0
+},
+{
+"n": 134,
+"file": 206,
+"tag": 0
+},
+{
+"n": 135,
+"file": 155,
+"tag": 1
+},
+{
+"n": 136,
+"file": 137,
+"tag": 0
+},
+{
+"n": 137,
+"file": 203,
+"tag": 0
+},
+{
+"n": 138,
+"file": 116,
+"tag": 0
+},
+{
+"n": 139,
+"file": 209,
+"tag": 2
+},
+{
+"n": 140,
+"file": 194,
+"tag": 0
+},
+{
+"n": 141,
+"file": 146,
+"tag": 0
+},
+{
+"n": 142,
+"file": 126,
+"tag": 0
+},
+{
+"n": 143,
+"file": 102,
+"tag": 0
+},
+{
+"n": 144,
+"file": 188,
+"tag": 0
+},
+{
+"n": 145,
+"file": 135,
+"tag": 1
+},
+{
+"n": 146,
+"file": 142,
+"tag": 0
+},
+{
+"n": 147,
+"file": 112,
+"tag": 0
+},
+{
+"n": 148,
+"file": 157,
+"tag": 0
+},
+{
+"n": 149,
+"file": 229,
+"tag": 2
+},
+{
+"n": 150,
+"file": 176,
+"tag": 0
+},
+{
+"n": 151,
+"file": 132,
+"tag": 0
+},
+{
+"n": 152,
+"file": 106,
+"tag": 0
+},
+{
+"n": 153,
+"file": 123,
+"tag": 0
+},
+{
+"n": 154,
+"file": 207,
+"tag": 0
+},
+{
+"n": 155,
+"file": 235,
+"tag": 1
+},
+{
+"n": 156,
+"file": 131,
+"tag": 0
+},
+{
+"n": 157,
+"file": 181,
+"tag": 0
+},
+{
+"n": 158,
+"file": 182,
+"tag": 0
+},
+{
+"n": 159,
+"file": 149,
+"tag": 2
+},
+{
+"n": 160,
+"file": 144,
+"tag": 0
+},
+{
+"n": 161,
+"file": 257,
+"tag": 0
+},
+{
+"n": 162,
+"file": 177,
+"tag": 0
+},
+{
+"n": 163,
+"file": 114,
+"tag": 0
+},
+{
+"n": 164,
+"file": 184,
+"tag": 0
+},
+{
+"n": 165,
+"file": 105,
+"tag": 1
+},
+{
+"n": 166,
+"file": 138,
+"tag": 0
+},
+{
+"n": 167,
+"file": 164,
+"tag": 0
+},
+{
+"n": 168,
+"file": 163,
+"tag": 0
+},
+{
+"n": 169,
+"file": 119,
+"tag": 2
+},
+{
+"n": 170,
+"file": 273,
+"tag": 0
+},
+{
+"n": 171,
+"file": 222,
+"tag": 0
+},
+{
+"n": 172,
+"file": 196,
+"tag": 0
+},
+{
+"n": 173,
+"file": 166,
+"tag": 0
+},
+{
+"n": 174,
+"file": 223,
+"tag": 0
+},
+{
+"n": 175,
+"file": 145,
+"tag": 1
+},
+{
+"n": 176,
+"file": 172,
+"tag": 0
+},
+{
+"n": 177,
+"file": 158,
+"tag": 0
+},
+{
+"n": 178,
+"file": 118,
+"tag": 0
+},
+{
+"n": 179,
+"file": 129,
+"tag": 2
+},
+{
+"n": 180,
+"file": 264,
+"tag": 0
+},
+{
+"n": 181,
+"file": 147,
+"tag": 0
+},
+{
+"n": 182,
+"file": 217,
+"tag": 0
+},
+{
+"n": 183,
+"file": 153,
+"tag": 0
+},
+{
+"n": 184,
+"file": 220,
+"tag": 0
+},
+{
+"n": 185,
+"file": 205,
+"tag": 1
+},
+{
+"n": 186,
+"file": 168,
+"tag": 0
+},
+{
+"n": 187,
+"file": 198,
+"tag": 0
+},
+{
+"n": 188,
+"file": 154,
+"tag": 0
+},
+{
+"n": 189,
+"file": 199,
+"tag": 2
+},
+{
+"n": 190,
+"file": 156,
+"tag": 0
+},
+{
+"n": 191,
+"file": 124,
+"tag": 0
+},
+{
+"n": 192,
+"file": 160,
+"tag": 0
+},
+{
+"n": 193,
+"file": 216,
+"tag": 0
+},
+{
+"n": 194,
+"file": 191,
+"tag": 0
+},
+{
+"n": 195,
+"file": 195,
+"tag": 1
+},
+{
+"n": 196,
+"file": 252,
+"tag": 0
+},
+{
+"n": 197,
+"file": 183,
+"tag": 0
+},
+{
+"n": 198,
+"file": 258,
+"tag": 0
+},
+{
+"n": 199,
+"file": 179,
+"tag": 2
+},
+{
+"n": 200,
+"file": 193,
+"tag": 0
+},
+{
+"n": 201,
+"file": 270,
+"tag": 0
+},
+{
+"n": 202,
+"file": 208,
+"tag": 0
+},
+{
+"n": 203,
+"file": 170,
+"tag": 0
+},
+{
+"n": 204,
+"file": 278,
+"tag": 0
+},
+{
+"n": 205,
+"file": 175,
+"tag": 1
+},
+{
+"n": 206,
+"file": 174,
+"tag": 0
+},
+{
+"n": 207,
+"file": 224,
+"tag": 0
+},
+{
+"n": 208,
+"file": 214,
+"tag": 0
+},
+{
+"n": 209,
+"file": 259,
+"tag": 2
+},
+{
+"n": 210,
+"file": 186,
+"tag": 0
+},
+{
+"n": 211,
+"file": 167,
+"tag": 0
+},
+{
+"n": 212,
+"file": 238,
+"tag": 0
+},
+{
+"n": 213,
+"file": 171,
+"tag": 0
+},
+{
+"n": 214,
+"file": 232,
+"tag": 0
+},
+{
+"n": 215,
+"file": 225,
+"tag": 1
+},
+{
+"n": 216,
+"file": 180,
+"tag": 0
+},
+{
+"n": 217,
+"file": 201,
+"tag": 0
+},
+{
+"n": 218,
+"file": 161,
+"tag": 0
+},
+{
+"n": 219,
+"file": 279,
+"tag": 2
+},
+{
+"n": 220,
+"file": 187,
+"tag": 0
+},
+{
+"n": 221,
+"file": 244,
+"tag": 0
+},
+{
+"n": 222,
+"file": 202,
+"tag": 0
+},
+{
+"n": 223,
+"file": 298,
+"tag": 0
+},
+{
+"n": 224,
+"file": 197,
+"tag": 0
+},
+{
+"n": 225,
+"file": 245,
+"tag": 1
+},
+{
+"n": 226,
+"file": 190,
+"tag": 0
+},
+{
+"n": 227,
+"file": 263,
+"tag": 0
+},
+{
+"n": 228,
+"file": 218,
+"tag": 0
+},
+{
+"n": 229,
+"file": 239,
+"tag": 2
+},
+{
+"n": 230,
+"file": 290,
+"tag": 0
+},
+{
+"n": 231,
+"file": 210,
+"tag": 0
+},
+{
+"n": 232,
+"file": 173,
+"tag": 0
+},
+{
+"n": 233,
+"file": 312,
+"tag": 0
+},
+{
+"n": 234,
+"file": 213,
+"tag": 0
+},
+{
+"n": 235,
+"file": 285,
+"tag": 1
+},
+{
+"n": 236,
+"file": 318,
+"tag": 0
+},
+{
+"n": 237,
+"file": 243,
+"tag": 0
+},
+{
+"n": 238,
+"file": 178,
+"tag": 0
+},
+{
+"n": 239,
+"file": 269,
+"tag": 2
+},
+{
+"n": 240,
+"file": 226,
+"tag": 0
+},
+{
+"n": 241,
+"file": 221,
+"tag": 0
+},
+{
+"n": 242,
+"file": 251,
+"tag": 0
+},
+{
+"n": 243,
+"file": 246,
+"tag": 0
+},
+{
+"n": 244,
+"file": 268,
+"tag": 0
+},
+{
+"n": 245,
+"file": 215,
+"tag": 1
+},
+{
+"n": 246,
+"file": 254,
+"tag": 0
+},
+{
+"n": 247,
+"file": 297,
+"tag": 0
+},
+{
+"n": 248,
+"file": 247,
+"tag": 0
+},
+{
+"n": 249,
+"file": 219,
+"tag": 2
+},
+{
+"n": 250,
+"file": 286,
+"tag": 0
+},
+{
+"n": 251,
+"file": 233,
+"tag": 0
+},
+{
+"n": 252,
+"file": 200,
+"tag": 0
+},
+{
+"n": 253,
+"file": 272,
+"tag": 0
+},
+{
+"n": 254,
+"file": 227,
+"tag": 0
+},
+{
+"n": 255,
+"file": 275,
+"tag": 1
+},
+{
+"n": 256,
+"file": 308,
+"tag": 0
+},
+{
+"n": 257,
+"file": 241,
+"tag": 0
+},
+{
+"n": 258,
+"file": 284,
+"tag": 0
+},
+{
+"n": 259,
+"file": 169,
+"tag": 2
+},
+{
+"n": 260,
+"file": 303,
+"tag": 0
+},
+{
+"n": 261,
+"file": 291,
+"tag": 0
+},
+{
+"n": 262,
+"file": 250,
+"tag": 0
+},
+{
+"n": 263,
+"file": 192,
+"tag": 0
+},
+{
+"n": 264,
+"file": 204,
+"tag": 0
+},
+{
+"n": 265,
+"file": 345,
+"tag": 1
+},
+{
+"n": 266,
+"file": 280,
+"tag": 0
+},
+{
+"n": 267,
+"file": 300,
+"tag": 0
+},
+{
+"n": 268,
+"file": 234,
+"tag": 0
+},
+{
+"n": 269,
+"file": 189,
+"tag": 2
+},
+{
+"n": 270,
+"file": 236,
+"tag": 0
+},
+{
+"n": 271,
+"file": 281,
+"tag": 0
+},
+{
+"n": 272,
+"file": 212,
+"tag": 0
+},
+{
+"n": 273,
+"file": 248,
+"tag": 0
+},
+{
+"n": 274,
+"file": 302,
+"tag": 0
+},
+{
+"n": 275,
+"file": 185,
+"tag": 1
+},
+{
+"n": 276,
+"file": 274,
+"tag": 0
+},
+{
+"n": 277,
+"file": 231,
+"tag": 0
+},
+{
+"n": 278,
+"file": 296,
+"tag": 0
+},
+{
+"n": 279,
+"file": 289,
+"tag": 2
+},
+{
+"n": 280,
+"file": 282,
+"tag": 0
+},
+{
+"n": 281,
+"file": 293,
+"tag": 0
+},
+{
+"n": 282,
+"file": 277,
+"tag": 0
+},
+{
+"n": 283,
+"file": 253,
+"tag": 0
+},
+{
+"n": 284,
+"file": 271,
+"tag": 0
+},
+{
+"n": 285,
+"file": 305,
+"tag": 1
+},
+{
+"n": 286,
+"file": 228,
+"tag": 0
+},
+{
+"n": 287,
+"file": 262,
+"tag": 0
+},
+{
+"n": 288,
+"file": 287,
+"tag": 0
+},
+{
+"n": 289,
+"file": 309,
+"tag": 2
+},
+{
+"n": 290,
+"file": 306,
+"tag": 0
+},
+{
+"n": 291,
+"file": 267,
+"tag": 0
+},
+{
+"n": 292,
+"file": 240,
+"tag": 0
+},
+{
+"n": 293,
+"file": 230,
+"tag": 0
+},
+{
+"n": 294,
+"file": 333,
+"tag": 0
+},
+{
+"n": 295,
+"file": 335,
+"tag": 1
+},
+{
+"n": 296,
+"file": 347,
+"tag": 0
+},
+{
+"n": 297,
+"file": 256,
+"tag": 0
+},
+{
+"n": 298,
+"file": 331,
+"tag": 0
+},
+{
+"n": 299,
+"file": 299,
+"tag": 2
+},
+{
+"n": 300,
+"file": 321,
+"tag": 0
+},
+{
+"n": 301,
+"file": 314,
+"tag": 0
+},
+{
+"n": 302,
+"file": 334,
+"tag": 0
+},
+{
+"n": 303,
+"file": 292,
+"tag": 0
+},
+{
+"n": 304,
+"file": 310,
+"tag": 0
+},
+{
+"n": 305,
+"file": 265,
+"tag": 1
+},
+{
+"n": 306,
+"file": 322,
+"tag": 0
+},
+{
+"n": 307,
+"file": 288,
+"tag": 0
+},
+{
+"n": 308,
+"file": 260,
+"tag": 0
+},
+{
+"n": 309,
+"file": 249,
+"tag": 2
+},
+{
+"n": 310,
+"file": 337,
+"tag": 0
+},
+{
+"n": 311,
+"file": 304,
+"tag": 0
+},
+{
+"n": 312,
+"file": 316,
+"tag": 0
+},
+{
+"n": 313,
+"file": 328,
+"tag": 0
+},
+{
+"n": 314,
+"file": 237,
+"tag": 0
+},
+{
+"n": 315,
+"file": 255,
+"tag": 1
+},
+{
+"n": 316,
+"file": 317,
+"tag": 0
+},
+{
+"n": 317,
+"file": 341,
+"tag": 0
+},
+{
+"n": 318,
+"file": 311,
+"tag": 0
+},
+{
+"n": 319,
+"file": 329,
+"tag": 2
+},
+{
+"n": 320,
+"file": 266,
+"tag": 0
+},
+{
+"n": 321,
+"file": 324,
+"tag": 0
+},
+{
+"n": 322,
+"file": 320,
+"tag": 0
+},
+{
+"n": 323,
+"file": 261,
+"tag": 0
+},
+{
+"n": 324,
+"file": 301,
+"tag": 0
+},
+{
+"n": 325,
+"file": 315,
+"tag": 1
+},
+{
+"n": 326,
+"file": 340,
+"tag": 0
+},
+{
+"n": 327,
+"file": 343,
+"tag": 0
+},
+{
+"n": 328,
+"file": 342,
+"tag": 0
+},
+{
+"n": 329,
+"file": 349,
+"tag": 2
+},
+{
+"n": 330,
+"file": 350,
+"tag": 0
+},
+{
+"n": 331,
+"file": 276,
+"tag": 0
+},
+{
+"n": 332,
+"file": 344,
+"tag": 0
+},
+{
+"n": 333,
+"file": 294,
+"tag": 0
+},
+{
+"n": 334,
+"file": 283,
+"tag": 0
+},
+{
+"n": 335,
+"file": 295,
+"tag": 1
+},
+{
+"n": 336,
+"file": 326,
+"tag": 0
+},
+{
+"n": 337,
+"file": 107,
+"tag": 0
+},
+{
+"n": 338,
+"file": 346,
+"tag": 0
+},
+{
+"n": 339,
+"file": 319,
+"tag": 2
+},
+{
+"n": 340,
+"file": 307,
+"tag": 0
+},
+{
+"n": 341,
+"file": 332,
+"tag": 0
+},
+{
+"n": 342,
+"file": 242,
+"tag": 0
+},
+{
+"n": 343,
+"file": 338,
+"tag": 0
+},
+{
+"n": 344,
+"file": 327,
+"tag": 0
+},
+{
+"n": 345,
+"file": 115,
+"tag": 1
+},
+{
+"n": 346,
+"file": 313,
+"tag": 0
+},
+{
+"n": 347,
+"file": 348,
+"tag": 0
+},
+{
+"n": 348,
+"file": 117,
+"tag": 0
+},
+{
+"n": 349,
+"file": 339,
+"tag": 2
+},
+{
+"n": 350,
+"file": 330,
+"tag": 0
+}
+]
+}

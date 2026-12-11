@@ -1,0 +1,279 @@
+{
+"Booster_Hammer": [
+"Booster_Hammer"
+],
+"Booster_KnifeStorm": [
+"Booster_KnifeStorm"
+],
+"Booster_Tilt": [
+"Booster_Tilt"
+],
+"Booster_Unlimited": [
+"Booster_Unlimited"
+],
+"Booster_Wind": [
+"Booster_Wind"
+],
+"Game_Bomb_Explode": [
+"Bomb_Explosion_Soft_01"
+],
+"Game_Bomb_Fuse": [
+"Bomb Activation"
+],
+"Game_Bomb_Fuse_Tick": [
+"Bomb_Ticking_Cut"
+],
+"Game_Bomb_Touch": [
+"Bomb_Touch_Metal_Soft_01"
+],
+"Game_Ice_Break_fix": [
+"Ice_Break_01",
+"Ice_Break_02",
+"Ice_Break_03",
+"Ice_Break_04",
+"Ice_Break_05",
+"Ice_Break_06"
+],
+"Game_Ice_Crack": [
+"Ice_Crack_01",
+"Ice_Crack_02",
+"Ice_Crack_03",
+"Ice_Crack_04",
+"Ice_Crack_05",
+"Ice_Crack_06"
+],
+"Grind_Candy": [
+"Candy_Shatter_Clean_Bright_01",
+"Candy_Shatter_Clean_Bright_02",
+"Candy_Shatter_Clean_Bright_03",
+"Candy_Shatter_Clean_Bright_04"
+],
+"Grind_Firm_fix": [
+"Grind_Firm_01",
+"Grind_Firm_02",
+"Grind_Firm_03",
+"Grind_Firm_04",
+"Grind_Firm_05",
+"Grind_Firm_06",
+"Grind_Firm_07",
+"Grind_Firm_08"
+],
+"Grind_Generic_fix": [
+"Grind_Generic_01",
+"Grind_Generic_02",
+"Grind_Generic_03",
+"Grind_Generic_04",
+"Grind_Generic_05",
+"Grind_Generic_06",
+"Grind_Generic_07",
+"Grind_Generic_08"
+],
+"Grind_Glass": [
+"Glass Bottle Break",
+"Glass Break 9610"
+],
+"Grind_Juicy_Low_fix": [
+"Grind_Juicy_Low_01",
+"Grind_Juicy_Low_02",
+"Grind_Juicy_Low_03",
+"Grind_Juicy_Low_04",
+"Grind_Juicy_Low_05",
+"Grind_Juicy_Low_06",
+"Grind_Juicy_Low_07",
+"Grind_Juicy_Low_08"
+],
+"Grind_Juicy_fix": [
+"Grind_Juicy_01",
+"Grind_Juicy_02",
+"Grind_Juicy_03",
+"Grind_Juicy_04",
+"Grind_Juicy_05",
+"Grind_Juicy_06",
+"Grind_Juicy_07",
+"Grind_Juicy_08"
+],
+"Grind_Metal_fix": [
+"Grind_Metal_01",
+"Grind_Metal_02",
+"Grind_Metal_03",
+"Grind_Metal_04",
+"Grind_Metal_05",
+"Grind_Metal_06",
+"Grind_Metal_07",
+"Grind_Metal_08"
+],
+"Grind_Primitive_fix": [
+"Grind_Primitive_01",
+"Grind_Primitive_02",
+"Grind_Primitive_03",
+"Grind_Primitive_04",
+"Grind_Primitive_05",
+"Grind_Primitive_06",
+"Grind_Primitive_07",
+"Grind_Primitive_08"
+],
+"Grind_Soft_fix": [
+"Grind_Soft_01",
+"Grind_Soft_02",
+"Grind_Soft_03",
+"Grind_Soft_04",
+"Grind_Soft_05",
+"Grind_Soft_06",
+"Grind_Soft_07",
+"Grind_Soft_08"
+],
+"Grinder_Catch": [
+"Game Fruit Splat 01"
+],
+"Grinder_Run": [
+"Grinder_Run"
+],
+"Knife_Bladeproof": [
+"OBJECT_METAL_Impact_Sword_Plate_07",
+"OBJECT_METAL_Impact_Sword_Plate_08"
+],
+"Knife_Swish": [
+"Knife_slash_01",
+"Knife_slash_02",
+"Knife_slash_03",
+"Knife_slash_04"
+],
+"Knife_Swish_Low": [
+"Knife_slash_01",
+"Knife_slash_02",
+"Knife_slash_03",
+"Knife_slash_04"
+],
+"Nail_Pop": [
+"Nail_Pop_01",
+"Nail_Pop_02",
+"Nail_Pop_03",
+"Nail_Pop_04",
+"Nail_Pop_05",
+"Nail_Pop_06"
+],
+"Slice_Candy": [
+"Candy_Shatter_Clean_Bright_01",
+"Candy_Shatter_Clean_Bright_02",
+"Candy_Shatter_Clean_Bright_03",
+"Candy_Shatter_Clean_Bright_04"
+],
+"Slice_Carrot": [
+"Tomato Squirt MS 04",
+"Dagger Backstab"
+],
+"Slice_Empty": [
+"Knife Swish 4",
+"Knife_slash_01",
+"Knife_slash_02",
+"Knife_slash_03",
+"Knife_slash_04"
+],
+"Slice_Empty_Soft": [
+"Swish_01",
+"Swish_02",
+"Swish_03",
+"Swish_04",
+"Swish_05",
+"Swish_06"
+],
+"Slice_Firm": [
+"Apple Smash 01",
+"Apple Smash 02",
+"Apple Smash 03"
+],
+"Slice_Fluffy": [
+"Slice_Fluffy_01",
+"Slice_Fluffy_02",
+"Slice_Fluffy_03",
+"Slice_Fluffy_04",
+"Slice_Fluffy_05",
+"Slice_Fluffy_06"
+],
+"Slice_Glass": [
+"Glass Bottle Break",
+"Glass Break 9610"
+],
+"Slice_Juicy_Hard_Knife": [
+"Sword Stab Through Flesh 02"
+],
+"Slice_Juicy_Knife": [
+"Fruit Slice 01",
+"Fruit Slice 02",
+"Fruit Slice 03"
+],
+"Slice_Juicy_Low": [
+"Blood Squish 9",
+"Blood Squish 8"
+],
+"Slice_Mango": [
+"Fruit Slice 03"
+],
+"Slice_Metal": [
+"Sword Metal Shield Stab",
+"Sword Metal Shield Stab"
+],
+"Slice_Primitive": [
+"Cut_Slice_057"
+],
+"Slice_SmallPiece": [
+"Cut Slice 118"
+],
+"Slice_Soft": [
+"Fruit Slice 02",
+"Fruit Slice 01"
+],
+"Info_Audio_Music_Game": [
+"Gameplay Slice"
+],
+"Info_Audio_Music_Meta": [
+"HomeScreen Slice"
+],
+"Info_Audio_SFX_Common_Booster_Button_Click": [
+"Audio_SFX_Common_Booster_Button_Click_Cut"
+],
+"Info_Audio_SFX_Common_Booster_Confirm": [
+"Audio_SFX_Common_Booster_Confirm_Cut"
+],
+"Info_Audio_SFX_Common_Button_Generic_Click": [
+"Audio_SFX_Common_Generic_Button_Click_1"
+],
+"Info_Audio_SFX_Common_Coin": [
+"Audio_SFX_Common_Coin_Cut"
+],
+"Info_Audio_SFX_Common_Coin_Hit": [
+"Audio_SFX_Common_Coin_Hit"
+],
+"Info_Audio_SFX_Common_Game_Generic_Warning": [
+"Audio_SFX_Common_Game_Warning_Cut"
+],
+"Info_Audio_SFX_Common_Game_Level_Fail": [
+"Audio_SFX_Common_Game_Fail_1",
+"Audio_SFX_Common_Game_Fail_2",
+"Audio_SFX_Common_Game_Fail_3"
+],
+"Info_Audio_SFX_Common_Game_Level_Win": [
+"Audio_SFX_Common_Game_Win_Level_1_OK"
+],
+"Info_Audio_SFX_Common_Hard_Level_Intro_Background": [
+"Audio_SFX_Common_Hard_Intro_Background"
+],
+"Info_Audio_SFX_Common_Main_Menu_Page_Click": [
+"Audio_SFX_Common_Main_Menu_Page_Click_Cut"
+],
+"Info_Audio_SFX_Common_Whoosh": [
+"Audio_SFX_Common_Whoosh 04_Cut_OK",
+"Audio_SFX_Common_Whoosh 07_Cut_OK",
+"Audio_SFX_Common_Whoosh 08_Cut_OK"
+],
+"Info_Audio_SFX_Common_Whoosh_Rand": [
+"Audio_SFX_Common_Whoosh 04_Cut_OK",
+"Audio_SFX_Common_Whoosh 07_Cut_OK"
+],
+"Info_Audio_Stinger_Common_Game_Level_Win_Fireworks": [
+"Audio_Stinger_Common_Win_Game_Level_Fireworks"
+],
+"Info_Audio_Stinger_Common_SuperHard_Level_Intro_Background": [
+"Audio_Stinger_Common_SuperHard_Intro_Background_Fireplace"
+]
+}

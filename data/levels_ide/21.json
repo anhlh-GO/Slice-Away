@@ -1,0 +1,540 @@
+{
+ "name": "21 Capsule Steps",
+ "tag": 0,
+ "tutorialKey": "",
+ "moveCount": 30,
+ "passPercent": 1,
+ "killDroppedPieces": true,
+ "basket": {
+  "x": 0,
+  "y": -3.5
+ },
+ "parents": [],
+ "spawns": [
+  {
+   "id": 1,
+   "parent": 0,
+   "position": {
+    "x": 1.06,
+    "y": 6.7633
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 2,
+   "parent": 0,
+   "position": {
+    "x": -0.1591,
+    "y": 6.818
+   },
+   "key": "Capsule",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 85
+   },
+   "scale": {
+    "x": 1.1,
+    "y": 1.1,
+    "z": 1.1
+   },
+   "itemGroup": 0,
+   "color": 0,
+   "angle": 0.24
+  },
+  {
+   "id": 3,
+   "parent": 0,
+   "position": {
+    "x": -1.3618,
+    "y": 6.9192
+   },
+   "key": "Capsule",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 85
+   },
+   "scale": {
+    "x": 1.1,
+    "y": 1.1,
+    "z": 1.1
+   },
+   "itemGroup": 0,
+   "color": 0,
+   "angle": 0.41
+  },
+  {
+   "id": 5,
+   "parent": 0,
+   "position": {
+    "x": -1.06,
+    "y": 5.0633
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 6,
+   "parent": 0,
+   "position": {
+    "x": 0.1657,
+    "y": 5.1185
+   },
+   "key": "Capsule",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 95
+   },
+   "scale": {
+    "x": 1.1,
+    "y": 1.1,
+    "z": 1.1
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -0.24
+  },
+  {
+   "id": 7,
+   "parent": 0,
+   "position": {
+    "x": 1.5199,
+    "y": 5.1635
+   },
+   "key": "Capsule",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 95
+   },
+   "scale": {
+    "x": 0.9343,
+    "y": 0.9343,
+    "z": 0.9343
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -0.08
+  },
+  {
+   "id": 8,
+   "parent": 0,
+   "position": {
+    "x": 2.6244,
+    "y": 5.3239
+   },
+   "key": "Capsule",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 95
+   },
+   "scale": {
+    "x": 1.1,
+    "y": 1.1,
+    "z": 1.1
+   },
+   "itemGroup": 0,
+   "color": 1,
+   "angle": -0.32
+  },
+  {
+   "id": 9,
+   "parent": 0,
+   "position": {
+    "x": 1.06,
+    "y": 3.3633
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 10,
+   "parent": 0,
+   "position": {
+    "x": -0.1653,
+    "y": 3.4185
+   },
+   "key": "Capsule",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 85
+   },
+   "scale": {
+    "x": 1.1,
+    "y": 1.1,
+    "z": 1.1
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": 0.24
+  },
+  {
+   "id": 11,
+   "parent": 0,
+   "position": {
+    "x": -1.4797,
+    "y": 3.4601
+   },
+   "key": "Capsule",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 85
+   },
+   "scale": {
+    "x": 0.9343,
+    "y": 0.9343,
+    "z": 0.9343
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": 0.09
+  },
+  {
+   "id": 12,
+   "parent": 0,
+   "position": {
+    "x": -2.6167,
+    "y": 3.6243
+   },
+   "key": "Capsule",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 85
+   },
+   "scale": {
+    "x": 1.1,
+    "y": 1.1,
+    "z": 1.1
+   },
+   "itemGroup": 0,
+   "color": 2,
+   "angle": -0.02
+  },
+  {
+   "id": 13,
+   "parent": 0,
+   "position": {
+    "x": -1.06,
+    "y": 1.6633
+   },
+   "key": "Box",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   },
+   "itemGroup": 3,
+   "color": -1,
+   "snap": true,
+   "freezeRotX": true,
+   "freezeRotY": true
+  },
+  {
+   "id": 14,
+   "parent": 0,
+   "position": {
+    "x": 0.1657,
+    "y": 1.7185
+   },
+   "key": "Capsule",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 95
+   },
+   "scale": {
+    "x": 1.1,
+    "y": 1.1,
+    "z": 1.1
+   },
+   "itemGroup": 0,
+   "color": 3,
+   "angle": -0.24
+  },
+  {
+   "id": 15,
+   "parent": 0,
+   "position": {
+    "x": 1.5199,
+    "y": 1.7635
+   },
+   "key": "Capsule",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 95
+   },
+   "scale": {
+    "x": 0.9343,
+    "y": 0.9343,
+    "z": 0.9343
+   },
+   "itemGroup": 0,
+   "color": 3,
+   "angle": -0.09
+  },
+  {
+   "id": 16,
+   "parent": 0,
+   "position": {
+    "x": 2.6244,
+    "y": 1.9239
+   },
+   "key": "Capsule",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 95
+   },
+   "scale": {
+    "x": 1.1,
+    "y": 1.1,
+    "z": 1.1
+   },
+   "itemGroup": 0,
+   "color": 3,
+   "angle": -0.32
+  }
+ ],
+ "obstacles": [
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": -0.82,
+    "y": 6.125
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -2.4,
+     "y": 0.475
+    },
+    {
+     "x": 2.4,
+     "y": 0.075
+    },
+    {
+     "x": 2.4,
+     "y": -0.475
+    },
+    {
+     "x": -2.4,
+     "y": -0.075
+    }
+   ],
+   "_rev": true
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 0.82,
+    "y": 4.425
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -2.4,
+     "y": 0.075
+    },
+    {
+     "x": 2.4,
+     "y": 0.475
+    },
+    {
+     "x": 2.4,
+     "y": -0.075
+    },
+    {
+     "x": -2.4,
+     "y": -0.475
+    }
+   ],
+   "_rev": true
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": -0.82,
+    "y": 2.725
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -2.4,
+     "y": 0.475
+    },
+    {
+     "x": 2.4,
+     "y": 0.075
+    },
+    {
+     "x": 2.4,
+     "y": -0.475
+    },
+    {
+     "x": -2.4,
+     "y": -0.075
+    }
+   ],
+   "_rev": true
+  },
+  {
+   "id": 10,
+   "type": 0,
+   "form": 1,
+   "parent": 0,
+   "position": {
+    "x": 0.82,
+    "y": 1.025
+   },
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 0.2
+   },
+   "speed": 32,
+   "mass": 0,
+   "spin": 0,
+   "shape": [
+    {
+     "x": -2.4,
+     "y": 0.075
+    },
+    {
+     "x": 2.4,
+     "y": 0.475
+    },
+    {
+     "x": 2.4,
+     "y": -0.075
+    },
+    {
+     "x": -2.4,
+     "y": -0.475
+    }
+   ],
+   "_rev": true
+  }
+ ],
+ "routes": []
+}
