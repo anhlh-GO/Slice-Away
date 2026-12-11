@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      full_shots:
+        description: 'Chụp lại ảnh của mọi level'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,6 +30,17 @@ jobs:
           # cache-bust scripts/styles so players get the new build right away
           V=${GITHUB_SHA::8}
           sed -i -E "s#((src|href)=\"(js|css|vendor)/[^\"]+\.(js|css))\"#\1?v=$V\"#g" _site/index.html
+      # level screenshots for the Google Sheet: only levels whose JSON changed since the last deploy are redrawn
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Level screenshots
+        run: |
+          mkdir -p /tmp/prev
+          if git fetch -q --depth 1 origin gh-pages; then git --work-tree=/tmp/prev checkout FETCH_HEAD -- shots 2>/dev/null || true; fi
+          cd tools/shots && npm ci --silent && npx playwright-core install --with-deps chromium > /dev/null && cd ../..
+          FULL=""; [ "${{ inputs.full_shots }}" = "true" ] && FULL="--full"
+          node tools/shots/render.mjs --site _site --out _site/shots --prev /tmp/prev/shots $FULL
       - name: Publish to gh-pages
         run: |
           cd _site

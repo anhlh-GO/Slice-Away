@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Slice Away – exported 3D items</title>
+<style>
+body{margin:0;background:#1d2433;color:#e8eefc;font:13px system-ui,sans-serif}
+header{padding:10px 14px;display:flex;gap:12px;align-items:center;position:sticky;top:0;background:#1d2433;z-index:2}
+select,input{background:#2b3550;color:#fff;border:1px solid #445;border-radius:6px;padding:4px 8px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;padding:8px 14px}
+.c{background:#283149;border-radius:8px;padding:4px;text-align:center}
+.c img{width:100%;aspect-ratio:1;display:block}
+.c b{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c small{color:#9fb0d0;font-size:11px}
+</style></head><body>
+<header><b>Exported items</b>
+<select id="grp"><option value="normal">normal (all colours)</option><option value="default">one per item</option><option value="glass">glass</option><option value="heavy">heavy</option><option value="light">light</option><option value="metal">metal</option><option value="other">breakable / bomb / props</option><option value="all">all</option></select>
+<input id="q" placeholder="filter…"><span id="n"></span></header>
+<div id="grid"></div>
+<script type="module">
+// Reads the exported .glb files directly (minimal GLB parser) so this page also checks the export.
+import * as THREE from '../vendor/three.module.min.js';
+const BASE = '../export/items3d/';
+const idx = await (await fetch(BASE + 'index.json')).json();
+const SZ = 256;
+const R = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+R.setSize(SZ, SZ); R.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
+scene.add(new THREE.HemisphereLight(0xffffff, 0x445566, 1.6));
+const dl = new THREE.DirectionalLight(0xffffff, 2.2); dl.position.set(2, 3, 4); scene.add(dl);
+const cam = new THREE.PerspectiveCamera(30, 1, 0.01, 100);
+const CT = { 5126: Float32Array, 5125: Uint32Array, 5123: Uint16Array };
+const NC = { SCALAR: 1, VEC2: 2, VEC3: 3 };
+const cache = new Map();
+async function loadGLB(file) {
+  const buf = await (await fetch(BASE + encodeURI(file))).arrayBuffer();
+  const dv = new DataView(buf); const jl = dv.getUint32(12, true);
+  const g = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 20, jl)));
+  const bo = 20 + jl + 8;
+  const acc = i => { const a = g.accessors[i], v = g.bufferViews[a.bufferView]; return new CT[a.componentType](buf.slice(bo + v.byteOffset, bo + v.byteOffset + a.count * NC[a.type] * 4)); };
+  const texs = await Promise.all((g.images || []).map(async im => {
+    const v = g.bufferViews[im.bufferView];
+    const bmp = await createImageBitmap(new Blob([new Uint8Array(buf, bo + v.byteOffset, v.byteLength)], { type: 'image/png' }), { imageOrientation: 'none' });
+    const t = new THREE.Texture(bmp); t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.needsUpdate = true; return t;
+  }));
+  const grp = new THREE.Group();
+  for (const p of g.meshes[0].primitives) {
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(acc(p.attributes.POSITION), 3));
+    geo.setAttribute('normal', new THREE.BufferAttribute(acc(p.attributes.NORMAL), 3));
+    geo.setAttribute('uv', new THREE.BufferAttribute(acc(p.attributes.TEXCOORD_0), 2));
+    geo.setIndex(new THREE.BufferAttribute(acc(p.indices), 1));
+    const m = g.materials[p.material], pb = m.pbrMetallicRoughness, c = pb.baseColorFactor;
+    const mat = new THREE.MeshStandardMaterial({ roughness: pb.roughnessFactor, metalness: pb.metallicFactor, transparent: m.alphaMode === 'BLEND', opacity: c[3] });
+    mat.color.setRGB(c[0], c[1], c[2], THREE.LinearSRGBColorSpace);
+    if (pb.baseColorTexture) mat.map = texs[g.textures[pb.baseColorTexture.index].source];
+    if (m.emissiveFactor) mat.emissive.setRGB(...m.emissiveFactor, THREE.LinearSRGBColorSpace);
+    grp.add(new THREE.Mesh(geo, mat));
+  }
+  return grp;
+}
+async function thumb(file) {
+  if (cache.has(file)) return cache.get(file);
+  const obj = await loadGLB(file);
+  obj.rotation.set(0.25, -0.5, 0);
+  scene.add(obj);
+  const box = new THREE.Box3().setFromObject(obj), s = box.getBoundingSphere(new THREE.Sphere());
+  cam.position.copy(s.center).add(new THREE.Vector3(0, 0, s.radius / Math.tan(THREE.MathUtils.degToRad(15)) * 1.05));
+  cam.lookAt(s.center); R.render(scene, cam);
+  const url = R.domElement.toDataURL('image/png');
+  scene.remove(obj); cache.set(file, url); return url;
+}
+window.__thumb = thumb; window.__idx = idx; window.__R = R;
+function rows() {
+  const g = document.getElementById('grp').value, q = document.getElementById('q').value.toLowerCase();
+  let r = idx.items;
+  if (g === 'default') { const seen = new Set(); r = r.filter(x => x.group === 'normal' && !seen.has(x.key) && seen.add(x.key)); }
+  else if (g === 'other') r = r.filter(x => ['breakable', 'bomb', 'prop'].includes(x.group));
+  else if (g !== 'all') r = r.filter(x => x.group === g);
+  if (q) r = r.filter(x => (x.key + x.name).toLowerCase().includes(q));
+  return r;
+}
+let gen = 0;
+async function draw() {
+  const my = ++gen, list = rows(), el = document.getElementById('grid');
+  document.getElementById('n').textContent = list.length + ' files';
+  el.innerHTML = '';
+  for (const r of list) {
+    const c = document.createElement('div'); c.className = 'c';
+    c.innerHTML = `<img><b title="${r.name}">${r.key}</b><small>${r.group}${r.color >= 0 ? ' · c' + r.color : ''} · ${r.size_xyz.map(v => v.toFixed(2)).join('×')}</small>`;
+    c.title = r.file; el.appendChild(c);
+  }
+  const imgs = el.querySelectorAll('img');
+  for (let i = 0; i < list.length; i++) { if (my !== gen) return; imgs[i].src = await thumb(list[i].file); }
+  window.__done = true;
+}
+document.getElementById('grp').onchange = draw; document.getElementById('q').oninput = draw;
+draw();
+</script></body></html>

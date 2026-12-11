@@ -12,6 +12,8 @@ const persist = () => localStorage.setItem(SAVE_KEY, JSON.stringify(save));
 Object.assign(audioState, { sound: save.sound, music: save.music, haptic: save.haptic });
 
 const params = new URLSearchParams(location.search);
+// ?shot=1: screenshot mode for tools/shots/render.mjs (no intro popups, no sound; window.__shot(n, set) loads a level)
+const SHOT = params.has('shot');
 const TAG_NAMES = ['normal', 'hard', 'superhard'];
 const MECHANICS = {
   glass: ['ui_glass', 'Glass', 'Hit the <b>Glass</b> with your blade to break it!'],
@@ -110,6 +112,7 @@ async function boot() {
   document.addEventListener('pointerdown', () => unlockAudio(), { capture: true });
   await wait(300);
   $('loading').classList.add('hidden');
+  if (SHOT) window.__shot = async (n, set) => { LEVEL_SET = SETS[set] || 'levels'; await startLevel(n); };
   const q = parseInt(params.get('level'));
   if (q > 0) startLevel(q); else showHome();
 }
@@ -194,6 +197,7 @@ async function startLevel(n, viaTransition = false) {
       await showBoosterIntro(i); showTutBooster(i); break;
     }
   };
+  if (SHOT) return;   // screenshot mode: no banners / tutorials
   if (viaTransition) setTimeout(intro, 450); else intro();
 }
 
