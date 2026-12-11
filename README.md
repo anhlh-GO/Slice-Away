@@ -10,7 +10,7 @@ No SDK / ads / analytics / IAP / mediation code is included.
 - **Bonus round (every 10 levels):** first wins bank their leftover moves as knives; after level 10/20/30… *Play Bonus* opens a
   fruit-slicing round (free-drawn blade, combos, bombs, Crystal and Lightning fruit). Logic `js/bonus.js`, tuning `js/bonus-config.js`.
   Coins fly into the wallet on every win and on the Bonus summary. Console: `__slice.startBonus(0)`.
-- **Level sets (Settings → Cheat):** original, redesigned, and the Falcon IDE set (`data/levels_ide`, levels 1–30).
+- **Level sets (Settings → Cheat):** original, redesigned, and the Falcon IDE set (`data/levels_ide`, levels 1–50, synced from slice-away-ide with `tools/sync_main.py`).
 - **Audio / UI / FX:** original clips (`assets/audio`), sprites (`assets/ui`), BangoPro font.
 
 ## Run

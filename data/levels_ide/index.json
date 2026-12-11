@@ -388,5 +388,265 @@
    "wins": 3,
    "runs": 3
   }
+ },
+ "31": {
+  "name": "Sliding Shelves",
+  "items": 13,
+  "obstacles": 3,
+  "idea": "MOVING (taught). Three trays slide left and right, each the other way from the one above. Each carries a big fruit between kiwis and strawberries, held in by low lips; cut pieces slip over the lips onto the tray below.",
+  "bot": {
+   "won": true,
+   "used": 24,
+   "final": 1,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "32": {
+  "name": "Breathing Neck",
+  "items": 39,
+  "obstacles": 9,
+  "idea": "MOVING. A deep funnel whose neck is two sliding jaws: shut they leave 0.5, open 1.6. A melon is wedged on them under a heap of apples and mandarins that only pours while the jaws are open; under it a row of blocks with 0.6 slots catches the whole apples.",
+  "bot": {
+   "won": true,
+   "used": 20,
+   "final": 0.999,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "33": {
+  "name": "Tulip",
+  "items": 51,
+  "obstacles": 5,
+  "idea": "PICTURE. A big tulip in a pot: a wide cup on a stem holds a head of snapped tomatoes (5, 4, 3, 2) and a lemon bud. Pieces roll off the cup onto two wide leaves, then onto the rim of the pot; whole tomatoes stick in the 0.57 slots between the pot and the walls.",
+  "bot": {
+   "won": true,
+   "used": 17,
+   "final": 0.999,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "34": {
+  "name": "Marble Hopper",
+  "items": 190,
+  "obstacles": 3,
+  "idea": "BALLS + MOVING. A hopper of coloured marbles in three bands split by rows of mangoes, its 1.1 neck plugged by a coconut. The mangoes plug the neck again on the way down. A hexagon slides back and forth through the pour.",
+  "bot": {
+   "won": true,
+   "used": 11,
+   "final": 1,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "35": {
+  "name": "Twin Lifts",
+  "items": 51,
+  "obstacles": 7,
+  "idea": "HARD, MOVING. Two lift cups ride up and down out of step beside a central tower; each holds a watermelon over a 0.7 slot and only drops pieces as it rides. The tower cup holds kiwis behind a mango across its mouth.",
+  "bot": {
+   "won": true,
+   "used": 20,
+   "final": 0.997,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "36": {
+  "name": "Brick Wall",
+  "items": 54,
+  "obstacles": 5,
+  "idea": "STACK. A wall of snapped bricks in running bond on a ledge between two wall blocks, three melons on top in a row of lemons. Cut the bottom course and the wall folds; whole bricks stick in the 0.7 slots.",
+  "bot": {
+   "won": true,
+   "used": 26,
+   "final": 0.999,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "37": {
+  "name": "Rainbow Silo",
+  "items": 252,
+  "obstacles": 6,
+  "idea": "BALLS + GLASS. A silo of rainbow marbles with mangoes and two pomegranates on top stands on three wide snapped glass slabs over the 0.8 slots of a grill. Break the glass and the marbles pour; the fruit sticks in the slots.",
+  "bot": {
+   "won": true,
+   "used": 18,
+   "final": 0.998,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "38": {
+  "name": "Birthday Cake",
+  "items": 60,
+  "obstacles": 1,
+  "idea": "PICTURE. A three-tier cake on a plate: two rows of mandarins, a cake board, a row of peaches, a board, three lemons and a tomato cherry. The boards are snapped planks; whole mandarins stick in the 0.52 slots between the plate and the walls.",
+  "bot": {
+   "won": true,
+   "used": 18,
+   "final": 0.998,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "39": {
+  "name": "Shuttle Vault",
+  "items": 25,
+  "obstacles": 6,
+  "idea": "SUPER HARD, MOVING. A vault whose floor is two shuttling halves: shut they leave 0.6, open 1.0. A pomegranate sits on it under a heap of mangoes that never fit through: every one must be cut. On the walls two more pomegranates wait behind 0.9 necks.",
+  "bot": {
+   "won": true,
+   "used": 30,
+   "final": 0.996,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "40": {
+  "name": "Glass Checkers",
+  "items": 30,
+  "obstacles": 5,
+  "idea": "GLASS. A checkerboard: five columns where snapped oranges and glass blocks take turns, on a grill with 0.6 slots. Break a glass and the column above it drops; whole oranges stick in the grill.",
+  "bot": {
+   "won": true,
+   "used": 16,
+   "final": 1,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "41": {
+  "name": "Windmill",
+  "items": 22,
+  "obstacles": 3,
+  "idea": "SPINNING (taught). A windmill turns slowly under a funnel neck 1.05 wide plugged by a melon, under a heap of peaches with a mango in every few that plugs the neck again. Pieces land on the turning sails and are swept to either side.",
+  "bot": {
+   "won": true,
+   "used": 17,
+   "final": 0.995,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "42": {
+  "name": "Paddle Gates",
+  "items": 36,
+  "obstacles": 7,
+  "idea": "SPINNING. Two cups, each with a coconut wedged in a 1.1 neck; under each neck a paddle turns, blocking it when flat. A heap of oranges over a mango sits on the middle block between them.",
+  "bot": {
+   "won": true,
+   "used": 20,
+   "final": 0.999,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "43": {
+  "name": "Zigzag Slide",
+  "items": 29,
+  "obstacles": 3,
+  "idea": "SLOPES. Four thick shelves at 30 degrees from alternate walls make a zigzag. Mangoes stick in the 0.75 gaps at the shelf tips; peaches and tomatoes roll down the steps.",
+  "bot": {
+   "won": true,
+   "used": 17,
+   "final": 0.998,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "44": {
+  "name": "Donut Stack",
+  "items": 62,
+  "obstacles": 4,
+  "idea": "STACK. Three donuts in a deep U with a 1.2 slot; each donut ring is full of strawberries. Cut a donut and its berries spill; the halves wedge until cut again.",
+  "bot": {
+   "won": true,
+   "used": 29,
+   "final": 0.998,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "45": {
+  "name": "Hex Mill",
+  "items": 26,
+  "obstacles": 7,
+  "idea": "HARD, SPINNING. A field of hexagons with two spinning bars among them; two melons sit in 1.0 notches between the hexagons under a heap of oranges that do not fit either. The bars sweep the notches clear in turn.",
+  "bot": {
+   "won": true,
+   "used": 28,
+   "final": 0.998,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "46": {
+  "name": "Coconut Pyramid",
+  "items": 45,
+  "obstacles": 3,
+  "idea": "STACK + MOVING. A pyramid of coconuts on a floor whose middle block slides from side to side, opening a 0.65 gap on one side, then the other. Lemons fill the corners.",
+  "bot": {
+   "won": true,
+   "used": 26,
+   "final": 0.998,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "47": {
+  "name": "Candy Hourglass",
+  "items": 180,
+  "obstacles": 3,
+  "idea": "BALLS + SPINNING. An hourglass of marbles: its 0.9 waist is plugged by a pomegranate, and in the lower bulb a paddle turns under the stream.",
+  "bot": {
+   "won": true,
+   "used": 23,
+   "final": 0.999,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "48": {
+  "name": "Fruit House",
+  "items": 35,
+  "obstacles": 7,
+  "idea": "PICTURE + GLASS. A house of snapped apples with a tomato roof on a row of posts; its door is two glass blocks. Break the door and the house sinks into the 0.45 slots of the street.",
+  "bot": {
+   "won": true,
+   "used": 28,
+   "final": 0.997,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "49": {
+  "name": "Rotor Shaft",
+  "items": 22,
+  "obstacles": 8,
+  "idea": "SUPER HARD, SPINNING. A tall shaft with three stages: each a melon wedged in a 0.8 neck, a heap of oranges and kiwis above it and a slow rotor under it. The oranges do not fit the necks either; each stage only clears once its rotor has swept the pieces out.",
+  "bot": {
+   "won": true,
+   "used": 19,
+   "final": 1,
+   "wins": 4,
+   "runs": 4
+  }
+ },
+ "50": {
+  "name": "Grand Cascade",
+  "items": 75,
+  "obstacles": 9,
+  "idea": "FINALE. Everything at once: a top shelf slides with a watermelon, two wide glass slabs hold a band of marbles and oranges over 0.9 slots, and a windmill turns at the bottom under a melon in a 1.1 neck.",
+  "bot": {
+   "won": true,
+   "used": 16,
+   "final": 1,
+   "wins": 4,
+   "runs": 4
+  }
  }
 }

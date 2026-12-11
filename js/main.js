@@ -47,16 +47,18 @@ function levelFile(n) {
   return L[(n - 101) % L.length];
 }
 function levelTag(n, json) {
-  if (LEVEL_SET === 'levels_ide' && n <= 30 && json) return json.tag || 0;
+  if (LEVEL_SET === 'levels_ide' && n <= IDE_COUNT && json) return json.tag || 0;
   const T = A.order.StageLevelTags || {};
   if ((T.SuperHardLevels || []).includes(n)) return 2;
   if ((T.HardLevels || []).includes(n)) return 1;
   return json ? (json.tag || 0) : 0;
 }
 // level set: original (data/levels), redesigned (data/levels_new, same slot -> file mapping) or the Falcon IDE
-// remake of the first 30 (data/levels_ide; other slots fall back to the original).
+// levels (data/levels_ide, synced from slice-away-ide; IDE_COUNT of them, read from its index.json; later slots fall
+// back to the original).
 // Picked in the cheat popup (remembered), or forced with ?set=new / ?set=ide / ?set=old.
 const SET_KEY = 'sliceaway_levelset';
+let IDE_COUNT = 30;
 const SETS = { old: 'levels', new: 'levels_new', ide: 'levels_ide' };
 const SET_NAME = { levels: 'Bản gốc', levels_new: 'Bản mới', levels_ide: 'Bản IDE' };
 let LEVEL_SET = SETS[params.get('set')] || (SET_NAME[localStorage.getItem(SET_KEY)] ? localStorage.getItem(SET_KEY) : 'levels');
@@ -82,6 +84,7 @@ const h = (html) => { const t = document.createElement('template'); t.innerHTML 
 // ---------- boot ----------
 async function boot() {
   await loadAll(() => {});
+  IDE_COUNT = await fetch('data/levels_ide/index.json').then(r => r.json()).then(o => Object.keys(o).length).catch(() => IDE_COUNT);
   A.bframes = await fetch('assets/ui/bframes/_meta.json').then(r => r.json()).catch(() => ({}));
   game = new Game($('gl'), $('fx'), {
     onMoves: n => {
@@ -189,7 +192,7 @@ async function startLevel(n, viaTransition = false) {
   const tag = levelTag(n, json);
   cur = { n, json, tag };
   game.load(json, tag);
-  game.setLevelLabel(LEVEL_SET === 'levels_new' ? `Level ${n} · NEW` : LEVEL_SET === 'levels_ide' && n <= 30 ? `Level ${n} · IDE` : `Level ${n}`);
+  game.setLevelLabel(LEVEL_SET === 'levels_new' ? `Level ${n} · NEW` : LEVEL_SET === 'levels_ide' && n <= IDE_COUNT ? `Level ${n} · IDE` : `Level ${n}`);
   $('hud').classList.remove('hidden');
   $('hud').className = 'hud ' + TAG_NAMES[tag];
   $('movesNum').textContent = game.moves; $('moves').className = 'moves';
