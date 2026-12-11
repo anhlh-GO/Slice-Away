@@ -112,7 +112,16 @@ async function boot() {
   document.addEventListener('pointerdown', () => unlockAudio(), { capture: true });
   await wait(300);
   $('loading').classList.add('hidden');
-  if (SHOT) window.__shot = async (n, set) => { LEVEL_SET = SETS[set] || 'levels'; await startLevel(n); };
+  if (SHOT) {
+    // no render loop: physics is stepped by hand and one frame is drawn per shot (CI renders WebGL on the CPU)
+    const draw = game.frame.bind(game); game.frame = () => { };
+    window.__shot = async (n, set) => {
+      LEVEL_SET = SETS[set] || 'levels'; await startLevel(n);
+      game.paused = true;
+      for (let i = 0; i < 75 && game.world; i++) game.step(0.02);   // 1.5 s for loose items to settle
+      game.interpolate(1); game.last = performance.now(); draw();
+    };
+  }
   const q = parseInt(params.get('level'));
   if (q > 0) startLevel(q); else showHome();
 }

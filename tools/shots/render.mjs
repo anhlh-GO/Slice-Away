@@ -74,13 +74,13 @@ if (todo.length) {
   page.on('pageerror', e => console.log('  page error:', e.message));
   await page.goto(url);
   await page.waitForFunction(() => window.__shot, null, { timeout: 120000 });
-  let i = 0;
+  let i = 0; const t0 = Date.now();
   for (const j of todo) {
     await page.evaluate(([n, set]) => window.__shot(n, set), [j.n, j.set]);
-    await page.waitForTimeout(2000);           // let loose items settle and the level label fade
+    await page.waitForTimeout(50);
     await page.screenshot({ path: join(OUT, j.file), type: 'jpeg', quality: 80 });
     manifest[j.file] = j.hash;
-    if (++i % 25 === 0 || i === todo.length) console.log(`  ${i}/${todo.length}`);
+    if (++i % 25 === 0 || i === todo.length) console.log(`  ${i}/${todo.length}  ${((Date.now() - t0) / i / 1000).toFixed(2)} s/shot`);
   }
   await ctx.close();
   await browser.close();
