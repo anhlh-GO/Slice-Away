@@ -443,13 +443,13 @@
  },
  "35": {
   "name": "Twin Lifts",
-  "items": 51,
+  "items": 46,
   "obstacles": 7,
   "idea": "HARD, MOVING. Two lift cups ride up and down out of step beside a central tower; each holds a watermelon over a 0.7 slot and only drops pieces as it rides. The tower cup holds kiwis behind a mango across its mouth.",
   "bot": {
    "won": true,
-   "used": 20,
-   "final": 0.997,
+   "used": 19,
+   "final": 0.999,
    "wins": 4,
    "runs": 4
   }
